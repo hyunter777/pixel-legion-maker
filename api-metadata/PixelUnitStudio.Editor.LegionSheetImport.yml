@@ -1,0 +1,1184 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.Editor.LegionSheetImport
+  commentId: T:PixelUnitStudio.Editor.LegionSheetImport
+  id: LegionSheetImport
+  parent: PixelUnitStudio.Editor
+  children:
+  - PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  - PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  - PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  - PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  - PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  - PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  - PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  - PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  - PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  - PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  - PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)
+  - PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: LegionSheetImport
+  nameWithType: LegionSheetImport
+  fullName: PixelUnitStudio.Editor.LegionSheetImport
+  type: Class
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Imports an exported frame sheet (.png + .json) into a project without the hero rig: texture import settings, one
+    sprite per frame,\n            an AnimationClip per motion with hit/cast/end events, an AnimatorController with one state
+    per motion (default: idle), and a prefab that has the\n            SpriteRenderer, the Animator and LegionSheetEvents
+    (returnToIdle on) ready to drop into a scene.\n            Everything is written next to the sheet into &lt;name&gt;_Animations/.
+    Importing again updates the same assets in place: sprite names, clips, the\n            controller, the prefab and the
+    settings changed on the prefab keep their IDs, so nothing is duplicated and references survive.\n            Use Assets
+    &gt; Pixel Legion Maker &gt; Import Frame Sheet on the .json or the .png (or Import Frame Sheet From File… for a sheet
+    outside the\n            project, which is copied into Assets/ first), or call Import / ImportExternal from a build script.\n
+    \           A looping clip repeats its first frame at the end with a key at the clip length, so the last frame stays on
+    screen for a full 1/fps.\n            The clips animate the sprite of the object the Animator drives, so the SpriteRenderer
+    has to be on the Animator's GameObject."
+  example: []
+  syntax:
+    content: public static class LegionSheetImport
+    content.vb: Public Module LegionSheetImport
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  commentId: F:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  id: PixelsPerUnitAtScaleOne
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: PixelsPerUnitAtScaleOne
+  nameWithType: LegionSheetImport.PixelsPerUnitAtScaleOne
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Pixels per unit of a frame sheet at scale 1. The rig uses the same unit, so 1:1 pixel art keeps its size.
+  example: []
+  syntax:
+    content: public const int PixelsPerUnitAtScaleOne = 32
+    return:
+      type: System.Int32
+    content.vb: Public Const PixelsPerUnitAtScaleOne As Integer = 32
+- uid: PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  commentId: F:PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  id: DefaultSheetsFolder
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: DefaultSheetsFolder
+  nameWithType: LegionSheetImport.DefaultSheetsFolder
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Folder that sheets imported from outside the project are copied to by default.
+  example: []
+  syntax:
+    content: public const string DefaultSheetsFolder = "Assets/LegionSheets"
+    return:
+      type: System.String
+    content.vb: Public Const DefaultSheetsFolder As String = "Assets/LegionSheets"
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  id: ImportSelected
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: ImportSelected()
+  nameWithType: LegionSheetImport.ImportSelected()
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: public static void ImportSelected()
+    content.vb: Public Shared Sub ImportSelected()
+  overload: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  id: ImportFromFile
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: ImportFromFile()
+  nameWithType: LegionSheetImport.ImportFromFile()
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: public static void ImportFromFile()
+    content.vb: Public Shared Sub ImportFromFile()
+  overload: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)
+  id: SheetJsonPath(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: SheetJsonPath(string)
+  nameWithType: LegionSheetImport.SheetJsonPath(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: The .json that belongs to a selected .json or .png path (an empty result when there is none).
+  example: []
+  syntax:
+    content: public static string SheetJsonPath(string assetPath)
+    parameters:
+    - id: assetPath
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function SheetJsonPath(assetPath As String) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath*
+  nameWithType.vb: LegionSheetImport.SheetJsonPath(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(String)
+  name.vb: SheetJsonPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)
+  id: ReadSheet(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: ReadSheet(string)
+  nameWithType: LegionSheetImport.ReadSheet(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Reads and checks the sheet description at a project path (e.g. Assets/Sheets/HERO.png's .json).
+  example: []
+  syntax:
+    content: public static LegionSheet ReadSheet(string jsonPath)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    return:
+      type: PixelUnitStudio.Editor.LegionSheet
+    content.vb: Public Shared Function ReadSheet(jsonPath As String) As LegionSheet
+  overload: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet*
+  nameWithType.vb: LegionSheetImport.ReadSheet(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(String)
+  name.vb: ReadSheet(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)
+  id: Parse(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: Parse(string)
+  nameWithType: LegionSheetImport.Parse(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Parse(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Parses the sheet description. Fills frameWidth/frameHeight from frameSize for sheets written before 1.1.0 and rejects
+    unusable descriptions.
+  example: []
+  syntax:
+    content: public static LegionSheet Parse(string json)
+    parameters:
+    - id: json
+      type: System.String
+    return:
+      type: PixelUnitStudio.Editor.LegionSheet
+    content.vb: Public Shared Function Parse(json As String) As LegionSheet
+  overload: PixelUnitStudio.Editor.LegionSheetImport.Parse*
+  nameWithType.vb: LegionSheetImport.Parse(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Parse(String)
+  name.vb: Parse(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  id: PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: PixelsPerUnit(LegionSheet)
+  nameWithType: LegionSheetImport.PixelsPerUnit(LegionSheet)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Pixels per unit the sprites get. A sheet exported at scale N has N times as many pixels, so this keeps the world
+    size the same.
+  example: []
+  syntax:
+    content: public static int PixelsPerUnit(LegionSheet sheet)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function PixelsPerUnit(sheet As LegionSheet) As Integer
+  overload: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  id: Pivot(PixelUnitStudio.Editor.LegionSheet)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: Pivot(LegionSheet)
+  nameWithType: LegionSheetImport.Pivot(LegionSheet)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: 'Pivot of every frame, normalized inside the frame: the origin (originX from the left, groundPx from the bottom).'
+  example: []
+  syntax:
+    content: public static Vector2 Pivot(LegionSheet sheet)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    return:
+      type: UnityEngine.Vector2
+    content.vb: Public Shared Function Pivot(sheet As LegionSheet) As Vector2
+  overload: PixelUnitStudio.Editor.LegionSheetImport.Pivot*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  id: SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: SpriteName(LegionSheetClip, int)
+  nameWithType: LegionSheetImport.SpriteName(LegionSheetClip, int)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Name of the sprite of a frame ("attack_10"). Stable across re-imports, so references to it survive.
+  example: []
+  syntax:
+    content: public static string SpriteName(LegionSheetClip clip, int index)
+    parameters:
+    - id: clip
+      type: PixelUnitStudio.Editor.LegionSheetClip
+    - id: index
+      type: System.Int32
+    return:
+      type: System.String
+    content.vb: Public Shared Function SpriteName(clip As LegionSheetClip, index As Integer) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.SpriteName*
+  nameWithType.vb: LegionSheetImport.SpriteName(LegionSheetClip, Integer)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip, Integer)
+  name.vb: SpriteName(LegionSheetClip, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  id: FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: FrameRect(LegionSheet, int, LegionSheetClip, int)
+  nameWithType: LegionSheetImport.FrameRect(LegionSheet, int, LegionSheetClip, int)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet, int, PixelUnitStudio.Editor.LegionSheetClip,
+    int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Cell of a frame inside the sheet texture, in px from the left and from the bottom of the texture (row 0 is the
+    top row of the PNG).
+  example: []
+  syntax:
+    content: public static Rect FrameRect(LegionSheet sheet, int textureHeight, LegionSheetClip clip, int index)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    - id: textureHeight
+      type: System.Int32
+    - id: clip
+      type: PixelUnitStudio.Editor.LegionSheetClip
+    - id: index
+      type: System.Int32
+    return:
+      type: UnityEngine.Rect
+    content.vb: Public Shared Function FrameRect(sheet As LegionSheet, textureHeight As Integer, clip As LegionSheetClip,
+      index As Integer) As Rect
+  overload: PixelUnitStudio.Editor.LegionSheetImport.FrameRect*
+  nameWithType.vb: LegionSheetImport.FrameRect(LegionSheet, Integer, LegionSheetClip, Integer)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet, Integer, PixelUnitStudio.Editor.LegionSheetClip,
+    Integer)
+  name.vb: FrameRect(LegionSheet, Integer, LegionSheetClip, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  id: ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: ClipLength(LegionSheet, LegionSheetClip)
+  nameWithType: LegionSheetImport.ClipLength(LegionSheet, LegionSheetClip)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet, PixelUnitStudio.Editor.LegionSheetClip)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Length of a clip in seconds. Every frame, including the last one, holds 1/fps.
+  example: []
+  syntax:
+    content: public static float ClipLength(LegionSheet sheet, LegionSheetClip clip)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    - id: clip
+      type: PixelUnitStudio.Editor.LegionSheetClip
+    return:
+      type: System.Single
+    content.vb: Public Shared Function ClipLength(sheet As LegionSheet, clip As LegionSheetClip) As Single
+  overload: PixelUnitStudio.Editor.LegionSheetImport.ClipLength*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  id: EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: EventTime(LegionSheet, LegionSheetClip, LegionSheetEvent)
+  nameWithType: LegionSheetImport.EventTime(LegionSheet, LegionSheetClip, LegionSheetEvent)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet, PixelUnitStudio.Editor.LegionSheetClip,
+    PixelUnitStudio.Editor.LegionSheetEvent)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Time of a clip event in seconds. The frame is clamped into the clip, so an event past the last frame still gets
+    a valid time.
+  example: []
+  syntax:
+    content: public static float EventTime(LegionSheet sheet, LegionSheetClip clip, LegionSheetEvent motionEvent)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    - id: clip
+      type: PixelUnitStudio.Editor.LegionSheetClip
+    - id: motionEvent
+      type: PixelUnitStudio.Editor.LegionSheetEvent
+    return:
+      type: System.Single
+    content.vb: Public Shared Function EventTime(sheet As LegionSheet, clip As LegionSheetClip, motionEvent As LegionSheetEvent)
+      As Single
+  overload: PixelUnitStudio.Editor.LegionSheetImport.EventTime*
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  id: Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: Validate(LegionSheet, int, int)
+  nameWithType: LegionSheetImport.Validate(LegionSheet, int, int)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet, int, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Checks that every clip fits into the sheet texture. Throws InvalidOperationException naming the first clip that
+    does not.
+  example: []
+  syntax:
+    content: public static void Validate(LegionSheet sheet, int textureWidth, int textureHeight)
+    parameters:
+    - id: sheet
+      type: PixelUnitStudio.Editor.LegionSheet
+    - id: textureWidth
+      type: System.Int32
+    - id: textureHeight
+      type: System.Int32
+    content.vb: Public Shared Sub Validate(sheet As LegionSheet, textureWidth As Integer, textureHeight As Integer)
+  overload: PixelUnitStudio.Editor.LegionSheetImport.Validate*
+  nameWithType.vb: LegionSheetImport.Validate(LegionSheet, Integer, Integer)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet, Integer, Integer)
+  name.vb: Validate(LegionSheet, Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)
+  id: Import(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: Import(string)
+  nameWithType: LegionSheetImport.Import(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Import(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Imports the sheet next to a .json and returns the path of the AnimatorController. Running it again updates the
+    same assets.
+  example: []
+  syntax:
+    content: public static string Import(string jsonPath)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function Import(jsonPath As String) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.Import*
+  nameWithType.vb: LegionSheetImport.Import(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Import(String)
+  name.vb: Import(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)
+  id: ImportExternal(System.String,System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: ImportExternal(string, string)
+  nameWithType: LegionSheetImport.ImportExternal(string, string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(string, string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Imports a frame sheet from anywhere on disk, for example straight from the Exports/Heroes folder of another project.\n
+    \           The .png and the .json are copied into targetAssetsFolder (empty: Assets/LegionSheets/&lt;name&gt;/) and imported
+    from there, so the sheet,\n            the sprites, the clips, the controller and the prefab end up inside Assets/ where
+    Unity can use them. pngPath may be either file of the pair.\n            Importing the same file again overwrites the
+    copies and updates the assets in place. Returns the path of the AnimatorController."
+  example: []
+  syntax:
+    content: public static string ImportExternal(string pngPath, string targetAssetsFolder = null)
+    parameters:
+    - id: pngPath
+      type: System.String
+    - id: targetAssetsFolder
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function ImportExternal(pngPath As String, targetAssetsFolder As String = Nothing) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal*
+  nameWithType.vb: LegionSheetImport.ImportExternal(String, String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(String, String)
+  name.vb: ImportExternal(String, String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)
+  id: SheetFiles(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: SheetFiles(string)
+  nameWithType: LegionSheetImport.SheetFiles(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: The .png and the .json of a frame sheet file (either one of the pair, anywhere on disk).
+  example: []
+  syntax:
+    content: public static (string png, string json) SheetFiles(string path)
+    parameters:
+    - id: path
+      type: System.String
+    return:
+      type: System.ValueTuple{System.String,System.String}
+    content.vb: Public Shared Function SheetFiles(path As String) As (png As String, json As String)
+  overload: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles*
+  nameWithType.vb: LegionSheetImport.SheetFiles(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(String)
+  name.vb: SheetFiles(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)
+  id: TargetFolder(System.String,System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: TargetFolder(string, string)
+  nameWithType: LegionSheetImport.TargetFolder(string, string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(string, string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Folder a sheet imported from outside the project is copied to: targetAssetsFolder, or DefaultSheetsFolder/&lt;name&gt;
+    when it is empty.\n            Takes a path from the project root and only accepts Assets/ (and the Assets folder itself)."
+  example: []
+  syntax:
+    content: public static string TargetFolder(string sheetName, string targetAssetsFolder)
+    parameters:
+    - id: sheetName
+      type: System.String
+    - id: targetAssetsFolder
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function TargetFolder(sheetName As String, targetAssetsFolder As String) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder*
+  nameWithType.vb: LegionSheetImport.TargetFolder(String, String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(String, String)
+  name.vb: TargetFolder(String, String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)
+  id: AnimationsFolderPath(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: AnimationsFolderPath(string)
+  nameWithType: LegionSheetImport.AnimationsFolderPath(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: 'Folder of the imported animations for a sheet: &lt;name&gt;_Animations next to it.'
+  example: []
+  syntax:
+    content: public static string AnimationsFolderPath(string jsonPath)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function AnimationsFolderPath(jsonPath As String) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath*
+  nameWithType.vb: LegionSheetImport.AnimationsFolderPath(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(String)
+  name.vb: AnimationsFolderPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)
+  id: PrefabPath(System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: PrefabPath(string)
+  nameWithType: LegionSheetImport.PrefabPath(string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: 'Prefab the import generates for a sheet: &lt;name&gt;_Animations/&lt;name&gt;.prefab, ready to drop into a scene.'
+  example: []
+  syntax:
+    content: public static string PrefabPath(string jsonPath)
+    parameters:
+    - id: jsonPath
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function PrefabPath(jsonPath As String) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath*
+  nameWithType.vb: LegionSheetImport.PrefabPath(String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(String)
+  name.vb: PrefabPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)
+  id: PrefabPathFor(System.String,System.String)
+  parent: PixelUnitStudio.Editor.LegionSheetImport
+  langs:
+  - csharp
+  - vb
+  name: PrefabPathFor(string, string)
+  nameWithType: LegionSheetImport.PrefabPathFor(string, string)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(string, string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Prefab that importing a sheet file (from anywhere on disk, see ImportExternal) generates at targetAssetsFolder.
+  example: []
+  syntax:
+    content: public static string PrefabPathFor(string sourcePath, string targetAssetsFolder = null)
+    parameters:
+    - id: sourcePath
+      type: System.String
+    - id: targetAssetsFolder
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function PrefabPathFor(sourcePath As String, targetAssetsFolder As String = Nothing) As String
+  overload: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor*
+  nameWithType.vb: LegionSheetImport.PrefabPathFor(String, String)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(String, String)
+  name.vb: PrefabPathFor(String, String)
+references:
+- uid: PixelUnitStudio.Editor
+  commentId: N:PixelUnitStudio.Editor
+  isExternal: true
+  name: PixelUnitStudio.Editor
+  nameWithType: PixelUnitStudio.Editor
+  fullName: PixelUnitStudio.Editor
+  spec.csharp:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+  spec.vb:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportSelected
+  name: ImportSelected
+  nameWithType: LegionSheetImport.ImportSelected
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportFromFile
+  name: ImportFromFile
+  nameWithType: LegionSheetImport.ImportFromFile
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetJsonPath_System_String_
+  name: SheetJsonPath
+  nameWithType: LegionSheetImport.SheetJsonPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ReadSheet
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ReadSheet_System_String_
+  name: ReadSheet
+  nameWithType: LegionSheetImport.ReadSheet
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet
+- uid: PixelUnitStudio.Editor.LegionSheet
+  commentId: T:PixelUnitStudio.Editor.LegionSheet
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheet.html
+  name: LegionSheet
+  nameWithType: LegionSheet
+  fullName: PixelUnitStudio.Editor.LegionSheet
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Parse*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Parse
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Parse_System_String_
+  name: Parse
+  nameWithType: LegionSheetImport.Parse
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Parse
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnit_PixelUnitStudio_Editor_LegionSheet_
+  name: PixelsPerUnit
+  nameWithType: LegionSheetImport.PixelsPerUnit
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Pivot*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Pivot
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Pivot_PixelUnitStudio_Editor_LegionSheet_
+  name: Pivot
+  nameWithType: LegionSheetImport.Pivot
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Pivot
+- uid: UnityEngine.Vector2
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SpriteName*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SpriteName
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SpriteName_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_
+  name: SpriteName
+  nameWithType: LegionSheetImport.SpriteName
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SpriteName
+- uid: PixelUnitStudio.Editor.LegionSheetClip
+  commentId: T:PixelUnitStudio.Editor.LegionSheetClip
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetClip.html
+  name: LegionSheetClip
+  nameWithType: LegionSheetClip
+  fullName: PixelUnitStudio.Editor.LegionSheetClip
+- uid: PixelUnitStudio.Editor.LegionSheetImport.FrameRect*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.FrameRect
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_FrameRect_PixelUnitStudio_Editor_LegionSheet_System_Int32_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_
+  name: FrameRect
+  nameWithType: LegionSheetImport.FrameRect
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.FrameRect
+- uid: UnityEngine.Rect
+  commentId: '!:UnityEngine.Rect'
+  isExternal: true
+  name: Rect
+  nameWithType: Rect
+  fullName: UnityEngine.Rect
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ClipLength*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ClipLength
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ClipLength_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_
+  name: ClipLength
+  nameWithType: LegionSheetImport.ClipLength
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ClipLength
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
+- uid: PixelUnitStudio.Editor.LegionSheetImport.EventTime*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.EventTime
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_EventTime_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_PixelUnitStudio_Editor_LegionSheetEvent_
+  name: EventTime
+  nameWithType: LegionSheetImport.EventTime
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.EventTime
+- uid: PixelUnitStudio.Editor.LegionSheetEvent
+  commentId: T:PixelUnitStudio.Editor.LegionSheetEvent
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetEvent.html
+  name: LegionSheetEvent
+  nameWithType: LegionSheetEvent
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Validate*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Validate
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Validate_PixelUnitStudio_Editor_LegionSheet_System_Int32_System_Int32_
+  name: Validate
+  nameWithType: LegionSheetImport.Validate
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Validate
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Import*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Import
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Import_System_String_
+  name: Import
+  nameWithType: LegionSheetImport.Import
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Import
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportExternal
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportExternal_System_String_System_String_
+  name: ImportExternal
+  nameWithType: LegionSheetImport.ImportExternal
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SheetFiles
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetFiles_System_String_
+  name: SheetFiles
+  nameWithType: LegionSheetImport.SheetFiles
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles
+- uid: System.ValueTuple{System.String,System.String}
+  commentId: T:System.ValueTuple{System.String,System.String}
+  parent: System
+  definition: System.ValueTuple`2
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: (string png, string json)
+  nameWithType: (string png, string json)
+  fullName: (string png, string json)
+  nameWithType.vb: (png As String, json As String)
+  fullName.vb: (png As String, json As String)
+  name.vb: (png As String, json As String)
+  spec.csharp:
+  - name: (
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ' '
+  - uid: System.ValueTuple{System.String,System.String}.png
+    name: png
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.png
+  - name: ','
+  - name: ' '
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ' '
+  - uid: System.ValueTuple{System.String,System.String}.json
+    name: json
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.json
+  - name: )
+  spec.vb:
+  - name: (
+  - uid: System.ValueTuple{System.String,System.String}.png
+    name: png
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.png
+  - name: ' '
+  - name: As
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: ','
+  - name: ' '
+  - uid: System.ValueTuple{System.String,System.String}.json
+    name: json
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.json
+  - name: ' '
+  - name: As
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.ValueTuple`2
+  commentId: T:System.ValueTuple`2
+  name: (T1, T2)
+  nameWithType: (T1, T2)
+  fullName: (T1, T2)
+  spec.csharp:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: ' '
+  - name: T2
+  - name: )
+  spec.vb:
+  - name: (
+  - name: T1
+  - name: ','
+  - name: ' '
+  - name: T2
+  - name: )
+- uid: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.TargetFolder
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_TargetFolder_System_String_System_String_
+  name: TargetFolder
+  nameWithType: LegionSheetImport.TargetFolder
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder
+- uid: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_AnimationsFolderPath_System_String_
+  name: AnimationsFolderPath
+  nameWithType: LegionSheetImport.AnimationsFolderPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PrefabPath
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPath_System_String_
+  name: PrefabPath
+  nameWithType: LegionSheetImport.PrefabPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor*
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPathFor_System_String_System_String_
+  name: PrefabPathFor
+  nameWithType: LegionSheetImport.PrefabPathFor
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor

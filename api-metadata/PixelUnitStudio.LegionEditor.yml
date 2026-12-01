@@ -22,34 +22,57 @@ items:
   - PixelUnitStudio.LegionEditor.EditAction(PixelUnitStudio.LegionAction)
   - PixelUnitStudio.LegionEditor.EditAction(System.String)
   - PixelUnitStudio.LegionEditor.Export
+  - PixelUnitStudio.LegionEditor.FavoritesKey
+  - PixelUnitStudio.LegionEditor.FavoritesOnly
   - PixelUnitStudio.LegionEditor.Flip
+  - PixelUnitStudio.LegionEditor.IsFavorite(System.String)
+  - PixelUnitStudio.LegionEditor.IsLocked(System.String)
   - PixelUnitStudio.LegionEditor.LibraryOpen
   - PixelUnitStudio.LegionEditor.Load(PixelUnitStudio.LegionUnit)
   - PixelUnitStudio.LegionEditor.LoadedCode
+  - PixelUnitStudio.LegionEditor.LockedSlots
+  - PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
   - PixelUnitStudio.LegionEditor.MotionTitle(System.String)
   - PixelUnitStudio.LegionEditor.NewHero
+  - PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
   - PixelUnitStudio.LegionEditor.OpenActions
   - PixelUnitStudio.LegionEditor.OpenLibrary
+  - PixelUnitStudio.LegionEditor.OpenThemes
   - PixelUnitStudio.LegionEditor.OptionTitle(System.String)
   - PixelUnitStudio.LegionEditor.PackActions
+  - PixelUnitStudio.LegionEditor.Palettes
+  - PixelUnitStudio.LegionEditor.ParseFavorites(System.String)
   - PixelUnitStudio.LegionEditor.PasteRecipe(System.String)
   - PixelUnitStudio.LegionEditor.Play(PixelUnitStudio.LegionCatalog.Motion)
   - PixelUnitStudio.LegionEditor.PlayAction(PixelUnitStudio.LegionAction)
   - PixelUnitStudio.LegionEditor.Randomize
+  - PixelUnitStudio.LegionEditor.RemovePreset
   - PixelUnitStudio.LegionEditor.RemoveStep(System.Int32)
+  - PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
   - PixelUnitStudio.LegionEditor.Save
   - PixelUnitStudio.LegionEditor.SaveAction
+  - PixelUnitStudio.LegionEditor.SavePreset
+  - PixelUnitStudio.LegionEditor.Search(System.String)
+  - PixelUnitStudio.LegionEditor.SearchText
   - PixelUnitStudio.LegionEditor.Seek(System.Single)
   - PixelUnitStudio.LegionEditor.SelectSlot(System.String)
   - PixelUnitStudio.LegionEditor.SelectedSlot
+  - PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)
   - PixelUnitStudio.LegionEditor.SetPaused(System.Boolean)
   - PixelUnitStudio.LegionEditor.SetRepeat(System.Int32,System.Int32)
   - PixelUnitStudio.LegionEditor.SetSkin(System.String)
+  - PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
   - PixelUnitStudio.LegionEditor.SetZoom(System.Int32)
   - PixelUnitStudio.LegionEditor.SlotTitle(System.String)
+  - PixelUnitStudio.LegionEditor.Theme
+  - PixelUnitStudio.LegionEditor.ThemesOpen
+  - PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)
+  - PixelUnitStudio.LegionEditor.ToggleLock(System.String)
   - PixelUnitStudio.LegionEditor.Undo
   - PixelUnitStudio.LegionEditor.WeaponKind(System.String)
+  - PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
   - PixelUnitStudio.LegionEditor.catalog
+  - PixelUnitStudio.LegionEditor.themes
   - PixelUnitStudio.LegionEditor.unitFolder
   langs:
   - csharp
@@ -66,7 +89,9 @@ items:
     of the chosen slot.\n            UI text is in English. An option is applied with one click, and the first cell \"None\"
     removes it. Randomize, undo, hero list and save are in the top bar.\n            For dyeable parts, a row of dye swatches
     appears above the options (the first cell is the original color).\n            The preview is rendered 1:1 in pixels by
-    a separate camera and shown scaled up by an integer factor."
+    a separate camera and shown scaled up by an integer factor.\n            Options can be searched and starred (favorites
+    are kept per project in PlayerPrefs). A slot can be locked so Randomize keeps it,\n            and Randomize can follow
+    a theme (LegionTheme). Custom dye colors can be saved as presets in the save folder (LegionPaletteStore)."
   example: []
   syntax:
     content: 'public sealed class LegionEditor : MonoBehaviour'
@@ -111,6 +136,46 @@ items:
     return:
       type: System.String
     content.vb: Public unitFolder As String
+- uid: PixelUnitStudio.LegionEditor.themes
+  commentId: F:PixelUnitStudio.LegionEditor.themes
+  id: themes
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: themes
+  nameWithType: LegionEditor.themes
+  fullName: PixelUnitStudio.LegionEditor.themes
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public List<LegionTheme> themes
+    return:
+      type: System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+    content.vb: Public themes As List(Of LegionTheme)
+- uid: PixelUnitStudio.LegionEditor.FavoritesKey
+  commentId: F:PixelUnitStudio.LegionEditor.FavoritesKey
+  id: FavoritesKey
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: FavoritesKey
+  nameWithType: LegionEditor.FavoritesKey
+  fullName: PixelUnitStudio.LegionEditor.FavoritesKey
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: PlayerPrefs key of the starred options (option names, one per line).
+  example: []
+  syntax:
+    content: public const string FavoritesKey = "PixelLegionMaker.Favorites"
+    return:
+      type: System.String
+    content.vb: Public Const FavoritesKey As String = "PixelLegionMaker.Favorites"
 - uid: PixelUnitStudio.LegionEditor.Choose(System.String,System.Int32)
   commentId: M:PixelUnitStudio.LegionEditor.Choose(System.String,System.Int32)
   id: Choose(System.String,System.Int32)
@@ -249,7 +314,8 @@ items:
   assemblies:
   - PixelUnitStudio.Runtime
   namespace: PixelUnitStudio
-  summary: Shuffles all slots at once. Slots that can be cleared are sometimes cleared.
+  summary: "Shuffles every unlocked slot at once, in the style of the chosen theme (LegionRecipe.Random, the same rules as
+    at game runtime).\n            Locked slots keep their option and dye. Records an undo step."
   example: []
   syntax:
     content: public void Randomize()
@@ -433,6 +499,404 @@ items:
     content: public void OpenLibrary()
     content.vb: Public Sub OpenLibrary()
   overload: PixelUnitStudio.LegionEditor.OpenLibrary*
+- uid: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
+  commentId: M:PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
+  id: Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable<string>)
+  nameWithType: LegionEditor.Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable<string>)
+  fullName: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random,
+    PixelUnitStudio.LegionRecipe, System.Collections.Generic.IEnumerable<string>)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "A random combination in the style of a theme (null: any) in which the locked slots keep the option and dye of
+    current.\n            The skin is rolled like the other slots."
+  example: []
+  syntax:
+    content: public static LegionRecipe Reroll(LegionCatalog catalog, LegionTheme theme, Random random, LegionRecipe current,
+      IEnumerable<string> locked)
+    parameters:
+    - id: catalog
+      type: PixelUnitStudio.LegionCatalog
+    - id: theme
+      type: PixelUnitStudio.LegionTheme
+    - id: random
+      type: System.Random
+    - id: current
+      type: PixelUnitStudio.LegionRecipe
+    - id: locked
+      type: System.Collections.Generic.IEnumerable{System.String}
+    return:
+      type: PixelUnitStudio.LegionRecipe
+    content.vb: Public Shared Function Reroll(catalog As LegionCatalog, theme As LegionTheme, random As Random, current As
+      LegionRecipe, locked As IEnumerable(Of String)) As LegionRecipe
+  overload: PixelUnitStudio.LegionEditor.Reroll*
+  nameWithType.vb: LegionEditor.Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable(Of String))
+  fullName.vb: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random,
+    PixelUnitStudio.LegionRecipe, System.Collections.Generic.IEnumerable(Of String))
+  name.vb: Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable(Of String))
+- uid: PixelUnitStudio.LegionEditor.OpenThemes
+  commentId: M:PixelUnitStudio.LegionEditor.OpenThemes
+  id: OpenThemes
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: OpenThemes()
+  nameWithType: LegionEditor.OpenThemes()
+  fullName: PixelUnitStudio.LegionEditor.OpenThemes()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Opens and closes the theme list in the right panel.
+  example: []
+  syntax:
+    content: public void OpenThemes()
+    content.vb: Public Sub OpenThemes()
+  overload: PixelUnitStudio.LegionEditor.OpenThemes*
+- uid: PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  commentId: M:PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  id: SetTheme(PixelUnitStudio.LegionTheme)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: SetTheme(LegionTheme)
+  nameWithType: LegionEditor.SetTheme(LegionTheme)
+  fullName: PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Chooses the theme Randomize follows (null: any combination).'
+  example: []
+  syntax:
+    content: public void SetTheme(LegionTheme value)
+    parameters:
+    - id: value
+      type: PixelUnitStudio.LegionTheme
+    content.vb: Public Sub SetTheme(value As LegionTheme)
+  overload: PixelUnitStudio.LegionEditor.SetTheme*
+- uid: PixelUnitStudio.LegionEditor.IsLocked(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.IsLocked(System.String)
+  id: IsLocked(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: IsLocked(string)
+  nameWithType: LegionEditor.IsLocked(string)
+  fullName: PixelUnitStudio.LegionEditor.IsLocked(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public bool IsLocked(string slotName)
+    parameters:
+    - id: slotName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsLocked(slotName As String) As Boolean
+  overload: PixelUnitStudio.LegionEditor.IsLocked*
+  nameWithType.vb: LegionEditor.IsLocked(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.IsLocked(String)
+  name.vb: IsLocked(String)
+- uid: PixelUnitStudio.LegionEditor.ToggleLock(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.ToggleLock(System.String)
+  id: ToggleLock(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: ToggleLock(string)
+  nameWithType: LegionEditor.ToggleLock(string)
+  fullName: PixelUnitStudio.LegionEditor.ToggleLock(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Locks or unlocks a slot. Randomize leaves a locked slot (option and dye) as it is.
+  example: []
+  syntax:
+    content: public void ToggleLock(string slotName)
+    parameters:
+    - id: slotName
+      type: System.String
+    content.vb: Public Sub ToggleLock(slotName As String)
+  overload: PixelUnitStudio.LegionEditor.ToggleLock*
+  nameWithType.vb: LegionEditor.ToggleLock(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.ToggleLock(String)
+  name.vb: ToggleLock(String)
+- uid: PixelUnitStudio.LegionEditor.Search(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.Search(System.String)
+  id: Search(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: Search(string)
+  nameWithType: LegionEditor.Search(string)
+  fullName: PixelUnitStudio.LegionEditor.Search(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Shows only options whose name, card name or pack contains the text (ignoring case). Empty shows all.
+  example: []
+  syntax:
+    content: public void Search(string text)
+    parameters:
+    - id: text
+      type: System.String
+    content.vb: Public Sub Search(text As String)
+  overload: PixelUnitStudio.LegionEditor.Search*
+  nameWithType.vb: LegionEditor.Search(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.Search(String)
+  name.vb: Search(String)
+- uid: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
+  id: MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: MatchesSearch(Option, string)
+  nameWithType: LegionEditor.MatchesSearch(LegionCatalog.Option, string)
+  fullName: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option, string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Whether an option matches a search text: its file name, card name or content pack contains every word (ignoring
+    case).'
+  example: []
+  syntax:
+    content: public static bool MatchesSearch(LegionCatalog.Option option, string text)
+    parameters:
+    - id: option
+      type: PixelUnitStudio.LegionCatalog.Option
+    - id: text
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Shared Function MatchesSearch([option] As LegionCatalog.Option, text As String) As Boolean
+  overload: PixelUnitStudio.LegionEditor.MatchesSearch*
+  nameWithType.vb: LegionEditor.MatchesSearch(LegionCatalog.Option, String)
+  fullName.vb: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option, String)
+  name.vb: MatchesSearch(Option, String)
+- uid: PixelUnitStudio.LegionEditor.IsFavorite(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.IsFavorite(System.String)
+  id: IsFavorite(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: IsFavorite(string)
+  nameWithType: LegionEditor.IsFavorite(string)
+  fullName: PixelUnitStudio.LegionEditor.IsFavorite(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public bool IsFavorite(string optionName)
+    parameters:
+    - id: optionName
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function IsFavorite(optionName As String) As Boolean
+  overload: PixelUnitStudio.LegionEditor.IsFavorite*
+  nameWithType.vb: LegionEditor.IsFavorite(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.IsFavorite(String)
+  name.vb: IsFavorite(String)
+- uid: PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)
+  id: ToggleFavorite(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: ToggleFavorite(string)
+  nameWithType: LegionEditor.ToggleFavorite(string)
+  fullName: PixelUnitStudio.LegionEditor.ToggleFavorite(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Stars or unstars an option (by option name, so a starred weapon is starred in both hands). Saved in PlayerPrefs
+    at once.
+  example: []
+  syntax:
+    content: public void ToggleFavorite(string optionName)
+    parameters:
+    - id: optionName
+      type: System.String
+    content.vb: Public Sub ToggleFavorite(optionName As String)
+  overload: PixelUnitStudio.LegionEditor.ToggleFavorite*
+  nameWithType.vb: LegionEditor.ToggleFavorite(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.ToggleFavorite(String)
+  name.vb: ToggleFavorite(String)
+- uid: PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)
+  commentId: M:PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)
+  id: SetFavoritesOnly(System.Boolean)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: SetFavoritesOnly(bool)
+  nameWithType: LegionEditor.SetFavoritesOnly(bool)
+  fullName: PixelUnitStudio.LegionEditor.SetFavoritesOnly(bool)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Shows only starred options (and None) in the option grid.
+  example: []
+  syntax:
+    content: public void SetFavoritesOnly(bool value)
+    parameters:
+    - id: value
+      type: System.Boolean
+    content.vb: Public Sub SetFavoritesOnly(value As Boolean)
+  overload: PixelUnitStudio.LegionEditor.SetFavoritesOnly*
+  nameWithType.vb: LegionEditor.SetFavoritesOnly(Boolean)
+  fullName.vb: PixelUnitStudio.LegionEditor.SetFavoritesOnly(Boolean)
+  name.vb: SetFavoritesOnly(Boolean)
+- uid: PixelUnitStudio.LegionEditor.ParseFavorites(System.String)
+  commentId: M:PixelUnitStudio.LegionEditor.ParseFavorites(System.String)
+  id: ParseFavorites(System.String)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: ParseFavorites(string)
+  nameWithType: LegionEditor.ParseFavorites(string)
+  fullName: PixelUnitStudio.LegionEditor.ParseFavorites(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Reads the stored favorites text: one option name per line. Blank lines and repeats are ignored.'
+  example: []
+  syntax:
+    content: public static HashSet<string> ParseFavorites(string text)
+    parameters:
+    - id: text
+      type: System.String
+    return:
+      type: System.Collections.Generic.HashSet{System.String}
+    content.vb: Public Shared Function ParseFavorites(text As String) As HashSet(Of String)
+  overload: PixelUnitStudio.LegionEditor.ParseFavorites*
+  nameWithType.vb: LegionEditor.ParseFavorites(String)
+  fullName.vb: PixelUnitStudio.LegionEditor.ParseFavorites(String)
+  name.vb: ParseFavorites(String)
+- uid: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
+  commentId: M:PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
+  id: WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: WriteFavorites(IEnumerable<string>)
+  nameWithType: LegionEditor.WriteFavorites(IEnumerable<string>)
+  fullName: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable<string>)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Writes favorites as text, sorted so the stored value does not change with set order.
+  example: []
+  syntax:
+    content: public static string WriteFavorites(IEnumerable<string> names)
+    parameters:
+    - id: names
+      type: System.Collections.Generic.IEnumerable{System.String}
+    return:
+      type: System.String
+    content.vb: Public Shared Function WriteFavorites(names As IEnumerable(Of String)) As String
+  overload: PixelUnitStudio.LegionEditor.WriteFavorites*
+  nameWithType.vb: LegionEditor.WriteFavorites(IEnumerable(Of String))
+  fullName.vb: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable(Of String))
+  name.vb: WriteFavorites(IEnumerable(Of String))
+- uid: PixelUnitStudio.LegionEditor.SavePreset
+  commentId: M:PixelUnitStudio.LegionEditor.SavePreset
+  id: SavePreset
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: SavePreset()
+  nameWithType: LegionEditor.SavePreset()
+  fullName: PixelUnitStudio.LegionEditor.SavePreset()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Saves the selected slot's custom color as a preset (\"Color 1\", \"Color 2\", ...). False if the slot has no custom
+    color,\n            the color is already saved, or presets cannot be saved (outside the Unity Editor)."
+  example: []
+  syntax:
+    content: public bool SavePreset()
+    return:
+      type: System.Boolean
+    content.vb: Public Function SavePreset() As Boolean
+  overload: PixelUnitStudio.LegionEditor.SavePreset*
+- uid: PixelUnitStudio.LegionEditor.RemovePreset
+  commentId: M:PixelUnitStudio.LegionEditor.RemovePreset
+  id: RemovePreset
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: RemovePreset()
+  nameWithType: LegionEditor.RemovePreset()
+  fullName: PixelUnitStudio.LegionEditor.RemovePreset()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Deletes the preset with the selected slot's custom color. The slot keeps the color. False if there is no such preset.
+  example: []
+  syntax:
+    content: public bool RemovePreset()
+    return:
+      type: System.Boolean
+    content.vb: Public Function RemovePreset() As Boolean
+  overload: PixelUnitStudio.LegionEditor.RemovePreset*
+- uid: PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  commentId: M:PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  id: NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: NextPresetName(LegionPaletteStore)
+  nameWithType: LegionEditor.NextPresetName(LegionPaletteStore)
+  fullName: PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: First free "Color N" name of a preset store.
+  example: []
+  syntax:
+    content: public static string NextPresetName(LegionPaletteStore store)
+    parameters:
+    - id: store
+      type: PixelUnitStudio.LegionPaletteStore
+    return:
+      type: System.String
+    content.vb: Public Shared Function NextPresetName(store As LegionPaletteStore) As String
+  overload: PixelUnitStudio.LegionEditor.NextPresetName*
 - uid: PixelUnitStudio.LegionEditor.OpenActions
   commentId: M:PixelUnitStudio.LegionEditor.OpenActions
   id: OpenActions
@@ -1073,6 +1537,117 @@ items:
       type: System.Boolean
     content.vb: Public ReadOnly Property ActionsOpen As Boolean
   overload: PixelUnitStudio.LegionEditor.ActionsOpen*
+- uid: PixelUnitStudio.LegionEditor.ThemesOpen
+  commentId: P:PixelUnitStudio.LegionEditor.ThemesOpen
+  id: ThemesOpen
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: ThemesOpen
+  nameWithType: LegionEditor.ThemesOpen
+  fullName: PixelUnitStudio.LegionEditor.ThemesOpen
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public bool ThemesOpen { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property ThemesOpen As Boolean
+  overload: PixelUnitStudio.LegionEditor.ThemesOpen*
+- uid: PixelUnitStudio.LegionEditor.Theme
+  commentId: P:PixelUnitStudio.LegionEditor.Theme
+  id: Theme
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: Theme
+  nameWithType: LegionEditor.Theme
+  fullName: PixelUnitStudio.LegionEditor.Theme
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Theme Randomize follows. Null: any combination.'
+  example: []
+  syntax:
+    content: public LegionTheme Theme { get; }
+    parameters: []
+    return:
+      type: PixelUnitStudio.LegionTheme
+    content.vb: Public ReadOnly Property Theme As LegionTheme
+  overload: PixelUnitStudio.LegionEditor.Theme*
+- uid: PixelUnitStudio.LegionEditor.SearchText
+  commentId: P:PixelUnitStudio.LegionEditor.SearchText
+  id: SearchText
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: SearchText
+  nameWithType: LegionEditor.SearchText
+  fullName: PixelUnitStudio.LegionEditor.SearchText
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Current option search text.
+  example: []
+  syntax:
+    content: public string SearchText { get; }
+    parameters: []
+    return:
+      type: System.String
+    content.vb: Public ReadOnly Property SearchText As String
+  overload: PixelUnitStudio.LegionEditor.SearchText*
+- uid: PixelUnitStudio.LegionEditor.FavoritesOnly
+  commentId: P:PixelUnitStudio.LegionEditor.FavoritesOnly
+  id: FavoritesOnly
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: FavoritesOnly
+  nameWithType: LegionEditor.FavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.FavoritesOnly
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public bool FavoritesOnly { get; }
+    parameters: []
+    return:
+      type: System.Boolean
+    content.vb: Public ReadOnly Property FavoritesOnly As Boolean
+  overload: PixelUnitStudio.LegionEditor.FavoritesOnly*
+- uid: PixelUnitStudio.LegionEditor.LockedSlots
+  commentId: P:PixelUnitStudio.LegionEditor.LockedSlots
+  id: LockedSlots
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: LockedSlots
+  nameWithType: LegionEditor.LockedSlots
+  fullName: PixelUnitStudio.LegionEditor.LockedSlots
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Slots Randomize leaves as they are.
+  example: []
+  syntax:
+    content: public IReadOnlyCollection<string> LockedSlots { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyCollection{System.String}
+    content.vb: Public ReadOnly Property LockedSlots As IReadOnlyCollection(Of String)
+  overload: PixelUnitStudio.LegionEditor.LockedSlots*
 - uid: PixelUnitStudio.LegionEditor.Draft
   commentId: P:PixelUnitStudio.LegionEditor.Draft
   id: Draft
@@ -1096,6 +1671,29 @@ items:
       type: PixelUnitStudio.LegionAction
     content.vb: Public ReadOnly Property Draft As LegionAction
   overload: PixelUnitStudio.LegionEditor.Draft*
+- uid: PixelUnitStudio.LegionEditor.Palettes
+  commentId: P:PixelUnitStudio.LegionEditor.Palettes
+  id: Palettes
+  parent: PixelUnitStudio.LegionEditor
+  langs:
+  - csharp
+  - vb
+  name: Palettes
+  nameWithType: LegionEditor.Palettes
+  fullName: PixelUnitStudio.LegionEditor.Palettes
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Saved dye presets of the save folder (LegionPaletteStore). Null until the first preset is saved.
+  example: []
+  syntax:
+    content: public LegionPaletteStore Palettes { get; }
+    parameters: []
+    return:
+      type: PixelUnitStudio.LegionPaletteStore
+    content.vb: Public ReadOnly Property Palettes As LegionPaletteStore
+  overload: PixelUnitStudio.LegionEditor.Palettes*
 - uid: PixelUnitStudio.LegionEditor.ActionLibrary
   commentId: P:PixelUnitStudio.LegionEditor.ActionLibrary
   id: ActionLibrary
@@ -1163,6 +1761,106 @@ references:
   nameWithType.vb: String
   fullName.vb: String
   name.vb: String
+- uid: System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+  commentId: T:System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<LegionTheme>
+  nameWithType: List<LegionTheme>
+  fullName: System.Collections.Generic.List<PixelUnitStudio.LegionTheme>
+  nameWithType.vb: List(Of LegionTheme)
+  fullName.vb: System.Collections.Generic.List(Of PixelUnitStudio.LegionTheme)
+  name.vb: List(Of LegionTheme)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
 - uid: PixelUnitStudio.LegionEditor.Choose*
   commentId: Overload:PixelUnitStudio.LegionEditor.Choose
   isExternal: true
@@ -1291,6 +1989,297 @@ references:
   name: OpenLibrary
   nameWithType: LegionEditor.OpenLibrary
   fullName: PixelUnitStudio.LegionEditor.OpenLibrary
+- uid: PixelUnitStudio.LegionEditor.Reroll*
+  commentId: Overload:PixelUnitStudio.LegionEditor.Reroll
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Reroll_PixelUnitStudio_LegionCatalog_PixelUnitStudio_LegionTheme_System_Random_PixelUnitStudio_LegionRecipe_System_Collections_Generic_IEnumerable_System_String__
+  name: Reroll
+  nameWithType: LegionEditor.Reroll
+  fullName: PixelUnitStudio.LegionEditor.Reroll
+- uid: PixelUnitStudio.LegionTheme
+  commentId: T:PixelUnitStudio.LegionTheme
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionTheme.html
+  name: LegionTheme
+  nameWithType: LegionTheme
+  fullName: PixelUnitStudio.LegionTheme
+- uid: System.Random
+  commentId: T:System.Random
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.random
+  name: Random
+  nameWithType: Random
+  fullName: System.Random
+- uid: PixelUnitStudio.LegionRecipe
+  commentId: T:PixelUnitStudio.LegionRecipe
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionRecipe.html
+  name: LegionRecipe
+  nameWithType: LegionRecipe
+  fullName: PixelUnitStudio.LegionRecipe
+- uid: System.Collections.Generic.IEnumerable{System.String}
+  commentId: T:System.Collections.Generic.IEnumerable{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<string>
+  nameWithType: IEnumerable<string>
+  fullName: System.Collections.Generic.IEnumerable<string>
+  nameWithType.vb: IEnumerable(Of String)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of String)
+  name.vb: IEnumerable(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: PixelUnitStudio.LegionEditor.OpenThemes*
+  commentId: Overload:PixelUnitStudio.LegionEditor.OpenThemes
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_OpenThemes
+  name: OpenThemes
+  nameWithType: LegionEditor.OpenThemes
+  fullName: PixelUnitStudio.LegionEditor.OpenThemes
+- uid: PixelUnitStudio.LegionEditor.SetTheme*
+  commentId: Overload:PixelUnitStudio.LegionEditor.SetTheme
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetTheme_PixelUnitStudio_LegionTheme_
+  name: SetTheme
+  nameWithType: LegionEditor.SetTheme
+  fullName: PixelUnitStudio.LegionEditor.SetTheme
+- uid: PixelUnitStudio.LegionEditor.IsLocked*
+  commentId: Overload:PixelUnitStudio.LegionEditor.IsLocked
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsLocked_System_String_
+  name: IsLocked
+  nameWithType: LegionEditor.IsLocked
+  fullName: PixelUnitStudio.LegionEditor.IsLocked
+- uid: PixelUnitStudio.LegionEditor.ToggleLock*
+  commentId: Overload:PixelUnitStudio.LegionEditor.ToggleLock
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleLock_System_String_
+  name: ToggleLock
+  nameWithType: LegionEditor.ToggleLock
+  fullName: PixelUnitStudio.LegionEditor.ToggleLock
+- uid: PixelUnitStudio.LegionEditor.Search*
+  commentId: Overload:PixelUnitStudio.LegionEditor.Search
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Search_System_String_
+  name: Search
+  nameWithType: LegionEditor.Search
+  fullName: PixelUnitStudio.LegionEditor.Search
+- uid: PixelUnitStudio.LegionEditor.MatchesSearch*
+  commentId: Overload:PixelUnitStudio.LegionEditor.MatchesSearch
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_MatchesSearch_PixelUnitStudio_LegionCatalog_Option_System_String_
+  name: MatchesSearch
+  nameWithType: LegionEditor.MatchesSearch
+  fullName: PixelUnitStudio.LegionEditor.MatchesSearch
+- uid: PixelUnitStudio.LegionCatalog.Option
+  commentId: T:PixelUnitStudio.LegionCatalog.Option
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCatalog.html
+  name: LegionCatalog.Option
+  nameWithType: LegionCatalog.Option
+  fullName: PixelUnitStudio.LegionCatalog.Option
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionCatalog
+    name: LegionCatalog
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.html
+  - name: .
+  - uid: PixelUnitStudio.LegionCatalog.Option
+    name: Option
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.Option.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionCatalog
+    name: LegionCatalog
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.html
+  - name: .
+  - uid: PixelUnitStudio.LegionCatalog.Option
+    name: Option
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.Option.html
+- uid: PixelUnitStudio.LegionEditor.IsFavorite*
+  commentId: Overload:PixelUnitStudio.LegionEditor.IsFavorite
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsFavorite_System_String_
+  name: IsFavorite
+  nameWithType: LegionEditor.IsFavorite
+  fullName: PixelUnitStudio.LegionEditor.IsFavorite
+- uid: PixelUnitStudio.LegionEditor.ToggleFavorite*
+  commentId: Overload:PixelUnitStudio.LegionEditor.ToggleFavorite
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleFavorite_System_String_
+  name: ToggleFavorite
+  nameWithType: LegionEditor.ToggleFavorite
+  fullName: PixelUnitStudio.LegionEditor.ToggleFavorite
+- uid: PixelUnitStudio.LegionEditor.SetFavoritesOnly*
+  commentId: Overload:PixelUnitStudio.LegionEditor.SetFavoritesOnly
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetFavoritesOnly_System_Boolean_
+  name: SetFavoritesOnly
+  nameWithType: LegionEditor.SetFavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.SetFavoritesOnly
+- uid: PixelUnitStudio.LegionEditor.ParseFavorites*
+  commentId: Overload:PixelUnitStudio.LegionEditor.ParseFavorites
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ParseFavorites_System_String_
+  name: ParseFavorites
+  nameWithType: LegionEditor.ParseFavorites
+  fullName: PixelUnitStudio.LegionEditor.ParseFavorites
+- uid: System.Collections.Generic.HashSet{System.String}
+  commentId: T:System.Collections.Generic.HashSet{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.HashSet`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  name: HashSet<string>
+  nameWithType: HashSet<string>
+  fullName: System.Collections.Generic.HashSet<string>
+  nameWithType.vb: HashSet(Of String)
+  fullName.vb: System.Collections.Generic.HashSet(Of String)
+  name.vb: HashSet(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.HashSet`1
+  commentId: T:System.Collections.Generic.HashSet`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  name: HashSet<T>
+  nameWithType: HashSet<T>
+  fullName: System.Collections.Generic.HashSet<T>
+  nameWithType.vb: HashSet(Of T)
+  fullName.vb: System.Collections.Generic.HashSet(Of T)
+  name.vb: HashSet(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.HashSet`1
+    name: HashSet
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: PixelUnitStudio.LegionEditor.WriteFavorites*
+  commentId: Overload:PixelUnitStudio.LegionEditor.WriteFavorites
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_WriteFavorites_System_Collections_Generic_IEnumerable_System_String__
+  name: WriteFavorites
+  nameWithType: LegionEditor.WriteFavorites
+  fullName: PixelUnitStudio.LegionEditor.WriteFavorites
+- uid: PixelUnitStudio.LegionEditor.SavePreset*
+  commentId: Overload:PixelUnitStudio.LegionEditor.SavePreset
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SavePreset
+  name: SavePreset
+  nameWithType: LegionEditor.SavePreset
+  fullName: PixelUnitStudio.LegionEditor.SavePreset
+- uid: PixelUnitStudio.LegionEditor.RemovePreset*
+  commentId: Overload:PixelUnitStudio.LegionEditor.RemovePreset
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_RemovePreset
+  name: RemovePreset
+  nameWithType: LegionEditor.RemovePreset
+  fullName: PixelUnitStudio.LegionEditor.RemovePreset
+- uid: PixelUnitStudio.LegionEditor.NextPresetName*
+  commentId: Overload:PixelUnitStudio.LegionEditor.NextPresetName
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_NextPresetName_PixelUnitStudio_LegionPaletteStore_
+  name: NextPresetName
+  nameWithType: LegionEditor.NextPresetName
+  fullName: PixelUnitStudio.LegionEditor.NextPresetName
+- uid: PixelUnitStudio.LegionPaletteStore
+  commentId: T:PixelUnitStudio.LegionPaletteStore
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html
+  name: LegionPaletteStore
+  nameWithType: LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore
 - uid: PixelUnitStudio.LegionEditor.OpenActions*
   commentId: Overload:PixelUnitStudio.LegionEditor.OpenActions
   isExternal: true
@@ -1437,71 +2426,6 @@ references:
   - name: )
   - name: )
   - name: )
-- uid: System.Collections.Generic.List`1
-  commentId: T:System.Collections.Generic.List`1
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  name: List<T>
-  nameWithType: List<T>
-  fullName: System.Collections.Generic.List<T>
-  nameWithType.vb: List(Of T)
-  fullName.vb: System.Collections.Generic.List(Of T)
-  name.vb: List(Of T)
-  spec.csharp:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: <
-  - name: T
-  - name: '>'
-  spec.vb:
-  - uid: System.Collections.Generic.List`1
-    name: List
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
-  - name: (
-  - name: Of
-  - name: ' '
-  - name: T
-  - name: )
-- uid: System.Collections.Generic
-  commentId: N:System.Collections.Generic
-  isExternal: true
-  href: https://learn.microsoft.com/dotnet/api/system
-  name: System.Collections.Generic
-  nameWithType: System.Collections.Generic
-  fullName: System.Collections.Generic
-  spec.csharp:
-  - uid: System
-    name: System
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system
-  - name: .
-  - uid: System.Collections
-    name: Collections
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections
-  - name: .
-  - uid: System.Collections.Generic
-    name: Generic
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
-  spec.vb:
-  - uid: System
-    name: System
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system
-  - name: .
-  - uid: System.Collections
-    name: Collections
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections
-  - name: .
-  - uid: System.Collections.Generic
-    name: Generic
-    isExternal: true
-    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
 - uid: PixelUnitStudio.LegionEditor.PlayAction*
   commentId: Overload:PixelUnitStudio.LegionEditor.PlayAction
   isExternal: true
@@ -1692,6 +2616,104 @@ references:
   name: ActionsOpen
   nameWithType: LegionEditor.ActionsOpen
   fullName: PixelUnitStudio.LegionEditor.ActionsOpen
+- uid: PixelUnitStudio.LegionEditor.ThemesOpen*
+  commentId: Overload:PixelUnitStudio.LegionEditor.ThemesOpen
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ThemesOpen
+  name: ThemesOpen
+  nameWithType: LegionEditor.ThemesOpen
+  fullName: PixelUnitStudio.LegionEditor.ThemesOpen
+- uid: PixelUnitStudio.LegionEditor.Theme*
+  commentId: Overload:PixelUnitStudio.LegionEditor.Theme
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Theme
+  name: Theme
+  nameWithType: LegionEditor.Theme
+  fullName: PixelUnitStudio.LegionEditor.Theme
+- uid: PixelUnitStudio.LegionEditor.SearchText*
+  commentId: Overload:PixelUnitStudio.LegionEditor.SearchText
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SearchText
+  name: SearchText
+  nameWithType: LegionEditor.SearchText
+  fullName: PixelUnitStudio.LegionEditor.SearchText
+- uid: PixelUnitStudio.LegionEditor.FavoritesOnly*
+  commentId: Overload:PixelUnitStudio.LegionEditor.FavoritesOnly
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_FavoritesOnly
+  name: FavoritesOnly
+  nameWithType: LegionEditor.FavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.FavoritesOnly
+- uid: PixelUnitStudio.LegionEditor.LockedSlots*
+  commentId: Overload:PixelUnitStudio.LegionEditor.LockedSlots
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_LockedSlots
+  name: LockedSlots
+  nameWithType: LegionEditor.LockedSlots
+  fullName: PixelUnitStudio.LegionEditor.LockedSlots
+- uid: System.Collections.Generic.IReadOnlyCollection{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyCollection{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyCollection`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  name: IReadOnlyCollection<string>
+  nameWithType: IReadOnlyCollection<string>
+  fullName: System.Collections.Generic.IReadOnlyCollection<string>
+  nameWithType.vb: IReadOnlyCollection(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyCollection(Of String)
+  name.vb: IReadOnlyCollection(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyCollection`1
+    name: IReadOnlyCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyCollection`1
+    name: IReadOnlyCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyCollection`1
+  commentId: T:System.Collections.Generic.IReadOnlyCollection`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  name: IReadOnlyCollection<T>
+  nameWithType: IReadOnlyCollection<T>
+  fullName: System.Collections.Generic.IReadOnlyCollection<T>
+  nameWithType.vb: IReadOnlyCollection(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyCollection(Of T)
+  name.vb: IReadOnlyCollection(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyCollection`1
+    name: IReadOnlyCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyCollection`1
+    name: IReadOnlyCollection
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
 - uid: PixelUnitStudio.LegionEditor.Draft*
   commentId: Overload:PixelUnitStudio.LegionEditor.Draft
   isExternal: true
@@ -1699,6 +2721,13 @@ references:
   name: Draft
   nameWithType: LegionEditor.Draft
   fullName: PixelUnitStudio.LegionEditor.Draft
+- uid: PixelUnitStudio.LegionEditor.Palettes*
+  commentId: Overload:PixelUnitStudio.LegionEditor.Palettes
+  isExternal: true
+  href: PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Palettes
+  name: Palettes
+  nameWithType: LegionEditor.Palettes
+  fullName: PixelUnitStudio.LegionEditor.Palettes
 - uid: PixelUnitStudio.LegionEditor.ActionLibrary*
   commentId: Overload:PixelUnitStudio.LegionEditor.ActionLibrary
   isExternal: true

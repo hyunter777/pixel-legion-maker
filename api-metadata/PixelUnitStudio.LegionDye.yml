@@ -19,6 +19,7 @@ items:
   - PixelUnitStudio.LegionDye.Set(UnityEngine.GameObject,UnityEngine.Color32[],PixelUnitStudio.LegionDye.Palette,PixelUnitStudio.LegionDye.Palette)
   - PixelUnitStudio.LegionDye.SkinRamp
   - PixelUnitStudio.LegionDye.Skins
+  - PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)
   - PixelUnitStudio.LegionDye.from
   - PixelUnitStudio.LegionDye.skin
   - PixelUnitStudio.LegionDye.to
@@ -246,8 +247,9 @@ items:
   - PixelUnitStudio.Runtime
   namespace: PixelUnitStudio
   summary: "A 5-step dye with the \"#RRGGBB\" color as the middle (step 3). The dark side gets a bit more saturation and the
-    light side less, giving the same light-dark range as the base dyes.\n            Null if the format is wrong. The name
-    is normalized to uppercase \"#RRGGBB\"."
+    light side less, giving the same light-dark range as the base dyes.\n            Like the base dyes, the hue shifts along
+    the ramp: the dark steps turn toward blue and the light steps toward yellow (hue shifting,\n            after P.hueRamp
+    in mankidev/codixel, MIT). Null if the format is wrong. The name is normalized to uppercase \"#RRGGBB\"."
   example: []
   syntax:
     content: public static LegionDye.Palette Custom(string hex)
@@ -261,6 +263,38 @@ items:
   nameWithType.vb: LegionDye.Custom(String)
   fullName.vb: PixelUnitStudio.LegionDye.Custom(String)
   name.vb: Custom(String)
+- uid: PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)
+  commentId: M:PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)
+  id: Toward(System.Single,System.Single,System.Single)
+  parent: PixelUnitStudio.LegionDye
+  langs:
+  - csharp
+  - vb
+  name: Toward(float, float, float)
+  nameWithType: LegionDye.Toward(float, float, float)
+  fullName: PixelUnitStudio.LegionDye.Toward(float, float, float)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Moves a hue (0..1) toward a target hue by at most degrees, the short way around the color wheel.
+  example: []
+  syntax:
+    content: public static float Toward(float hue, float target, float degrees)
+    parameters:
+    - id: hue
+      type: System.Single
+    - id: target
+      type: System.Single
+    - id: degrees
+      type: System.Single
+    return:
+      type: System.Single
+    content.vb: Public Shared Function Toward(hue As Single, target As Single, degrees As Single) As Single
+  overload: PixelUnitStudio.LegionDye.Toward*
+  nameWithType.vb: LegionDye.Toward(Single, Single, Single)
+  fullName.vb: PixelUnitStudio.LegionDye.Toward(Single, Single, Single)
+  name.vb: Toward(Single, Single, Single)
 - uid: PixelUnitStudio.LegionDye.HexOf(UnityEngine.Color)
   commentId: M:PixelUnitStudio.LegionDye.HexOf(UnityEngine.Color)
   id: HexOf(UnityEngine.Color)
@@ -672,6 +706,24 @@ references:
   name: Custom
   nameWithType: LegionDye.Custom
   fullName: PixelUnitStudio.LegionDye.Custom
+- uid: PixelUnitStudio.LegionDye.Toward*
+  commentId: Overload:PixelUnitStudio.LegionDye.Toward
+  isExternal: true
+  href: PixelUnitStudio.LegionDye.html#PixelUnitStudio_LegionDye_Toward_System_Single_System_Single_System_Single_
+  name: Toward
+  nameWithType: LegionDye.Toward
+  fullName: PixelUnitStudio.LegionDye.Toward
+- uid: System.Single
+  commentId: T:System.Single
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.single
+  name: float
+  nameWithType: float
+  fullName: float
+  nameWithType.vb: Single
+  fullName.vb: Single
+  name.vb: Single
 - uid: PixelUnitStudio.LegionDye.HexOf*
   commentId: Overload:PixelUnitStudio.LegionDye.HexOf
   isExternal: true
@@ -680,7 +732,6 @@ references:
   nameWithType: LegionDye.HexOf
   fullName: PixelUnitStudio.LegionDye.HexOf
 - uid: UnityEngine.Color
-  commentId: '!:UnityEngine.Color'
   isExternal: true
   name: Color
   nameWithType: Color

@@ -51,11 +51,14 @@ nav:
       - Quick start: quick-start.md
   - Build heroes:
       - The hero editor: hero-editor.md
+      - Themed random heroes and dye palettes: themes-and-palettes.md
       - Custom actions: custom-actions.md
   - Use them in your game:
       - Heroes in code: using-heroes.md
       - Runtime recipes: recipes.md
       - Frame sheets and camera: sheets-and-camera.md
+      - Batch and command-line export: batch-export.md
+      - Importing frame sheets: sheet-import.md
   - Extend:
       - Your own parts and weapons: custom-art.md
       - Content packs: content-packs.md
@@ -63,6 +66,7 @@ nav:
       - Slots, dyes and content: reference.md
       - API reference: reference/api.md
       - FAQ: faq.md
+      - Known limitations: known-limitations.md
       - Release notes: changelog.md
       - Support and licenses: support-license.md
 validation:

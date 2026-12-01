@@ -6,10 +6,12 @@ items:
   parent: PixelUnitStudio.Editor
   children:
   - PixelUnitStudio.Editor.LegionEditorScene.Build
+  - PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
   - PixelUnitStudio.Editor.LegionEditorScene.Open
   - PixelUnitStudio.Editor.LegionEditorScene.OpenAssemblySample
   - PixelUnitStudio.Editor.LegionEditorScene.OpenSample
   - PixelUnitStudio.Editor.LegionEditorScene.ScenePath
+  - PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
   langs:
   - csharp
   - vb
@@ -55,6 +57,27 @@ items:
     return:
       type: System.String
     content.vb: Public Const ScenePath As String = "Assets/PixelUnitStudio/Scenes/LegionEditor.unity"
+- uid: PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  commentId: F:PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  id: ThemeFolder
+  parent: PixelUnitStudio.Editor.LegionEditorScene
+  langs:
+  - csharp
+  - vb
+  name: ThemeFolder
+  nameWithType: LegionEditorScene.ThemeFolder
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Folder of the built-in theme assets (LegionTheme.CreateDefaults).
+  example: []
+  syntax:
+    content: public const string ThemeFolder = "Assets/PixelUnitStudio/Generated/Themes"
+    return:
+      type: System.String
+    content.vb: Public Const ThemeFolder As String = "Assets/PixelUnitStudio/Generated/Themes"
 - uid: PixelUnitStudio.Editor.LegionEditorScene.Build
   commentId: M:PixelUnitStudio.Editor.LegionEditorScene.Build
   id: Build
@@ -75,6 +98,29 @@ items:
       type: System.String
     content.vb: Public Shared Function Build() As String
   overload: PixelUnitStudio.Editor.LegionEditorScene.Build*
+- uid: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  commentId: M:PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  id: BuildThemes
+  parent: PixelUnitStudio.Editor.LegionEditorScene
+  langs:
+  - csharp
+  - vb
+  name: BuildThemes()
+  nameWithType: LegionEditorScene.BuildThemes()
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Writes the built-in themes as assets in Generated/Themes (Knight.asset, ...) and returns them in LegionTheme.DefaultNames
+    order.\n            Existing assets are overwritten in place, so their GUIDs (and scene references) stay."
+  example: []
+  syntax:
+    content: public static List<LegionTheme> BuildThemes()
+    return:
+      type: System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+    content.vb: Public Shared Function BuildThemes() As List(Of LegionTheme)
+  overload: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes*
 - uid: PixelUnitStudio.Editor.LegionEditorScene.Open
   commentId: M:PixelUnitStudio.Editor.LegionEditorScene.Open
   id: Open
@@ -414,6 +460,113 @@ references:
   name: Build
   nameWithType: LegionEditorScene.Build
   fullName: PixelUnitStudio.Editor.LegionEditorScene.Build
+- uid: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes*
+  commentId: Overload:PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionEditorScene.html#PixelUnitStudio_Editor_LegionEditorScene_BuildThemes
+  name: BuildThemes
+  nameWithType: LegionEditorScene.BuildThemes
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+- uid: System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+  commentId: T:System.Collections.Generic.List{PixelUnitStudio.LegionTheme}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<LegionTheme>
+  nameWithType: List<LegionTheme>
+  fullName: System.Collections.Generic.List<PixelUnitStudio.LegionTheme>
+  nameWithType.vb: List(Of LegionTheme)
+  fullName.vb: System.Collections.Generic.List(Of PixelUnitStudio.LegionTheme)
+  name.vb: List(Of LegionTheme)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
 - uid: PixelUnitStudio.Editor.LegionEditorScene.Open*
   commentId: Overload:PixelUnitStudio.Editor.LegionEditorScene.Open
   isExternal: true

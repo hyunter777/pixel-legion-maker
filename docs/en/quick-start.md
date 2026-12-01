@@ -29,5 +29,8 @@ Open them with **Tools > Pixel Legion Maker > Open Game Sample** and **Open Asse
 | Open Game Sample / Open Assembly Sample | Opens a sample scene |
 | Online Documentation | Opens this manual |
 | Build Catalog | Rebuilds the part catalog by hand (it also rebuilds by itself, see [Your own parts and weapons](custom-art.md)) |
-| Export Saved Hero Sheets | Writes frame sheets for every saved hero ([Frame sheets](sheets-and-camera.md)) |
-| Build Animations, Build Editor Scene, Import Rig and Open Preview | Regenerate the clips, the editor scene and the rig preview |
+| Export Saved Heroes (Batch)… | Writes frame sheets, PNG sequences and GIFs for every saved hero without the editor ([Batch export](batch-export.md)) |
+
+The animation clips, the editor scene, the rig and the six theme assets in `Generated/` come ready-made. If one of them is deleted or broken, import the package again to restore it.
+
+Sheet import lives under the Assets menu: **Assets > Pixel Legion Maker > Import Frame Sheet** ([Importing frame sheets](sheet-import.md)).

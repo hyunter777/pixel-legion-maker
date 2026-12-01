@@ -1,0 +1,118 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.Editor.LegionExportQuality
+  commentId: T:PixelUnitStudio.Editor.LegionExportQuality
+  id: LegionExportQuality
+  parent: PixelUnitStudio.Editor
+  children:
+  - PixelUnitStudio.Editor.LegionExportQuality.Default
+  - PixelUnitStudio.Editor.LegionExportQuality.Raw
+  langs:
+  - csharp
+  - vb
+  name: LegionExportQuality
+  nameWithType: LegionExportQuality
+  fullName: PixelUnitStudio.Editor.LegionExportQuality
+  type: Enum
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: How the exporter rasterises a hero.
+  example: []
+  syntax:
+    content: public enum LegionExportQuality
+    content.vb: Public Enum LegionExportQuality
+- uid: PixelUnitStudio.Editor.LegionExportQuality.Default
+  commentId: F:PixelUnitStudio.Editor.LegionExportQuality.Default
+  id: Default
+  parent: PixelUnitStudio.Editor.LegionExportQuality
+  langs:
+  - csharp
+  - vb
+  name: Default
+  nameWithType: LegionExportQuality.Default
+  fullName: PixelUnitStudio.Editor.LegionExportQuality.Default
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Clean pass: rotated parts use clean pre-rotated art (<xref href=\"PixelUnitStudio.LegionCleanRotation\" data-throw-if-not-resolved=\"false\"></xref>)
+    and part outlines inside the silhouette take\n            a dark tone of their own part instead of black (<xref href=\"PixelUnitStudio.LegionSelOut\"
+    data-throw-if-not-resolved=\"false\"></xref>)."
+  example: []
+  syntax:
+    content: Default = 0
+    return:
+      type: PixelUnitStudio.Editor.LegionExportQuality
+- uid: PixelUnitStudio.Editor.LegionExportQuality.Raw
+  commentId: F:PixelUnitStudio.Editor.LegionExportQuality.Raw
+  id: Raw
+  parent: PixelUnitStudio.Editor.LegionExportQuality
+  langs:
+  - csharp
+  - vb
+  name: Raw
+  nameWithType: LegionExportQuality.Raw
+  fullName: PixelUnitStudio.Editor.LegionExportQuality.Raw
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: 'The plain rig render of 1.0: parts rotated by the GPU, black outlines everywhere. For comparisons.'
+  example: []
+  syntax:
+    content: Raw = 1
+    return:
+      type: PixelUnitStudio.Editor.LegionExportQuality
+references:
+- uid: PixelUnitStudio.Editor
+  commentId: N:PixelUnitStudio.Editor
+  isExternal: true
+  name: PixelUnitStudio.Editor
+  nameWithType: PixelUnitStudio.Editor
+  fullName: PixelUnitStudio.Editor
+  spec.csharp:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+  spec.vb:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+- uid: PixelUnitStudio.LegionCleanRotation
+  commentId: T:PixelUnitStudio.LegionCleanRotation
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCleanRotation.html
+  name: LegionCleanRotation
+  nameWithType: LegionCleanRotation
+  fullName: PixelUnitStudio.LegionCleanRotation
+- uid: PixelUnitStudio.LegionSelOut
+  commentId: T:PixelUnitStudio.LegionSelOut
+  isExternal: true
+  href: PixelUnitStudio.LegionSelOut.html
+  name: LegionSelOut
+  nameWithType: LegionSelOut
+  fullName: PixelUnitStudio.LegionSelOut
+- uid: PixelUnitStudio.Editor.LegionExportQuality
+  commentId: T:PixelUnitStudio.Editor.LegionExportQuality
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionExportQuality.html
+  name: LegionExportQuality
+  nameWithType: LegionExportQuality
+  fullName: PixelUnitStudio.Editor.LegionExportQuality
+- uid: PixelUnitStudio
+  commentId: N:PixelUnitStudio
+  isExternal: true
+  name: PixelUnitStudio
+  nameWithType: PixelUnitStudio
+  fullName: PixelUnitStudio

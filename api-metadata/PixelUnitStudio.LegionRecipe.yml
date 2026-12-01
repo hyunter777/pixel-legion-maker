@@ -17,6 +17,7 @@ items:
   - PixelUnitStudio.LegionRecipe.OptionFor(System.String)
   - PixelUnitStudio.LegionRecipe.Options
   - PixelUnitStudio.LegionRecipe.Parse(System.String)
+  - PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
   - PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,System.Random)
   - PixelUnitStudio.LegionRecipe.Set(System.String,System.String,System.String)
   - PixelUnitStudio.LegionRecipe.Skin
@@ -345,6 +346,38 @@ items:
     return:
       type: PixelUnitStudio.LegionRecipe
     content.vb: Public Shared Function Random(catalog As LegionCatalog, random As Random) As LegionRecipe
+  overload: PixelUnitStudio.LegionRecipe.Random*
+- uid: PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
+  commentId: M:PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
+  id: Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
+  parent: PixelUnitStudio.LegionRecipe
+  langs:
+  - csharp
+  - vb
+  name: Random(LegionCatalog, LegionTheme, Random)
+  nameWithType: LegionRecipe.Random(LegionCatalog, LegionTheme, Random)
+  fullName: PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Builds a random combination in the style of a theme (LegionTheme): only the options, dyes and skins the theme
+    lists, with its fill chances.\n            Names that the catalog or the dye lists do not have are skipped, so the result
+    is always a usable combination.\n            A null theme gives the same result as Random(catalog, random). The off hand
+    still takes only one-handed weapons and shields, as in Random."
+  example: []
+  syntax:
+    content: public static LegionRecipe Random(LegionCatalog catalog, LegionTheme theme, Random random)
+    parameters:
+    - id: catalog
+      type: PixelUnitStudio.LegionCatalog
+    - id: theme
+      type: PixelUnitStudio.LegionTheme
+    - id: random
+      type: System.Random
+    return:
+      type: PixelUnitStudio.LegionRecipe
+    content.vb: Public Shared Function Random(catalog As LegionCatalog, theme As LegionTheme, random As Random) As LegionRecipe
   overload: PixelUnitStudio.LegionRecipe.Random*
 - uid: PixelUnitStudio.LegionRecipe.Missing(PixelUnitStudio.LegionCatalog)
   commentId: M:PixelUnitStudio.LegionRecipe.Missing(PixelUnitStudio.LegionCatalog)
@@ -967,6 +1000,14 @@ references:
   name: Random
   nameWithType: Random
   fullName: System.Random
+- uid: PixelUnitStudio.LegionTheme
+  commentId: T:PixelUnitStudio.LegionTheme
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionTheme.html
+  name: LegionTheme
+  nameWithType: LegionTheme
+  fullName: PixelUnitStudio.LegionTheme
 - uid: PixelUnitStudio.LegionRecipe.Missing*
   commentId: Overload:PixelUnitStudio.LegionRecipe.Missing
   isExternal: true

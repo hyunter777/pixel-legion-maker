@@ -13,7 +13,7 @@ Please include:
 
 ## License
 
-Pixel Legion Maker is licensed under the Standard Unity Asset Store EULA. The package includes no third-party code, art, fonts or audio; see `Documentation/ThirdPartyNotices.md` in the package.
+Pixel Legion Maker is licensed under the Standard Unity Asset Store EULA. The package ports MIT-licensed helper code from [Codixel](https://github.com/mankidev/codixel): the cleanup of rotated parts in `LegionRotSprite` and the custom dye hue shift in `LegionDye`. The full notice and license text are in `Documentation/ThirdPartyNotices.md` in the package. All art, fonts and audio are original; no font files are included.
 
 Some AI assistance was used during development.
 

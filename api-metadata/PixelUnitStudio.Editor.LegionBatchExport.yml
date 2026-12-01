@@ -1,0 +1,882 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.Editor.LegionBatchExport
+  commentId: T:PixelUnitStudio.Editor.LegionBatchExport
+  id: LegionBatchExport
+  parent: PixelUnitStudio.Editor
+  children:
+  - PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  - PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  - PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  - PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  - PixelUnitStudio.Editor.LegionBatchExport.Run
+  - PixelUnitStudio.Editor.LegionBatchExport.Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  langs:
+  - csharp
+  - vb
+  name: LegionBatchExport
+  nameWithType: LegionBatchExport
+  fullName: PixelUnitStudio.Editor.LegionBatchExport
+  type: Class
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Exports saved heroes without opening the editor: for content pipelines and engines that want the motion as files.\n
+    \           Works from the command line (-executeMethod PixelUnitStudio.Editor.LegionBatchExport.Run) and from the menu
+    item below.\n            Command line: -legionOut &lt;dir&gt; -legionHeroes A,B|all -legionFolder &lt;save folder&gt;
+    -legionNoWeapon -legionNoOffHand -legionRaw\n            -legionScale 1..4 -legionFormat sheet,frames,gif -legionMotionSet
+    &lt;set|none&gt; -legionPadding &lt;0..64 px&gt;.\n            The default render is the 1.1.0 clean pass; -legionRaw
+    writes the plain 1.0 frames instead.\n            A hero is exported either from its saved prefab as-is, or - when weapon
+    or off-hand are stripped - assembled again in memory from its\n            recipe (the saved prefab and its data are never
+    changed)."
+  example: []
+  syntax:
+    content: public static class LegionBatchExport
+    content.vb: Public Module LegionBatchExport
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  id: ExportSavedHeroesFromMenu
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: ExportSavedHeroesFromMenu()
+  nameWithType: LegionBatchExport.ExportSavedHeroesFromMenu()
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Exports every saved hero with default settings: the same sheet PNG and JSON as Tools &gt; Pixel Legion Maker &gt;\n
+    \           Export Saved Hero Sheets writes, without opening a window."
+  example: []
+  syntax:
+    content: public static void ExportSavedHeroesFromMenu()
+    content.vb: Public Shared Sub ExportSavedHeroesFromMenu()
+  overload: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu*
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Run
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Run
+  id: Run
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: Run()
+  nameWithType: LegionBatchExport.Run()
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Run()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Command line entry: -executeMethod PixelUnitStudio.Editor.LegionBatchExport.Run. Logs one line per hero and exits
+    with 0\n            when every requested hero was written, 1 otherwise (batch mode only; in the editor the code is logged
+    instead)."
+  example: []
+  syntax:
+    content: public static void Run()
+    content.vb: Public Shared Sub Run()
+  overload: PixelUnitStudio.Editor.LegionBatchExport.Run*
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  id: Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  nameWithType: LegionBatchExport.Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable<PixelUnitStudio.LegionUnit>,
+    PixelUnitStudio.Editor.LegionExportOptions)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Exports heroes with the given options. A hero that fails is logged and recorded in the result; the others are still
+    exported.
+  example: []
+  syntax:
+    content: public static LegionExportResult Export(IEnumerable<LegionUnit> heroes, LegionExportOptions options)
+    parameters:
+    - id: heroes
+      type: System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit}
+    - id: options
+      type: PixelUnitStudio.Editor.LegionExportOptions
+    return:
+      type: PixelUnitStudio.Editor.LegionExportResult
+    content.vb: Public Shared Function Export(heroes As IEnumerable(Of LegionUnit), options As LegionExportOptions) As LegionExportResult
+  overload: PixelUnitStudio.Editor.LegionBatchExport.Export*
+  nameWithType.vb: LegionBatchExport.Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable(Of PixelUnitStudio.LegionUnit),
+    PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  id: ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: ExportHero(LegionUnit, LegionCatalog, LegionExportOptions)
+  nameWithType: LegionBatchExport.ExportHero(LegionUnit, LegionCatalog, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit, PixelUnitStudio.LegionCatalog,
+    PixelUnitStudio.Editor.LegionExportOptions)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Exports one saved hero and returns the sheet PNG path. See <xref href="PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable%7bPixelUnitStudio.LegionUnit%7d%2cPixelUnitStudio.Editor.LegionExportOptions)"
+    data-throw-if-not-resolved="false"></xref> for the failure behaviour of a batch.
+  example: []
+  syntax:
+    content: public static string ExportHero(LegionUnit unit, LegionCatalog catalog, LegionExportOptions options)
+    parameters:
+    - id: unit
+      type: PixelUnitStudio.LegionUnit
+    - id: catalog
+      type: PixelUnitStudio.LegionCatalog
+    - id: options
+      type: PixelUnitStudio.Editor.LegionExportOptions
+    return:
+      type: System.String
+    content.vb: Public Shared Function ExportHero(unit As LegionUnit, catalog As LegionCatalog, options As LegionExportOptions)
+      As String
+  overload: PixelUnitStudio.Editor.LegionBatchExport.ExportHero*
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  id: Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: Select(string, IReadOnlyList<string>, out List<string>)
+  nameWithType: LegionBatchExport.Select(string, IReadOnlyList<string>, out List<string>)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Select(string, System.Collections.Generic.IReadOnlyList<string>, out
+    System.Collections.Generic.List<string>)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Saved heroes of a folder, restricted to the given codes (\"HERO_\" prefix optional, case-insensitive). An empty
+    list keeps\n            every hero. Codes that match no saved hero are returned in missing so the caller can report them."
+  example: []
+  syntax:
+    content: public static List<LegionUnit> Select(string folder, IReadOnlyList<string> names, out List<string> missing)
+    parameters:
+    - id: folder
+      type: System.String
+    - id: names
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    - id: missing
+      type: System.Collections.Generic.List{System.String}
+    return:
+      type: System.Collections.Generic.List{PixelUnitStudio.LegionUnit}
+    content.vb: Public Shared Function [Select](folder As String, names As IReadOnlyList(Of String), missing As List(Of String))
+      As List(Of LegionUnit)
+  overload: PixelUnitStudio.Editor.LegionBatchExport.Select*
+  nameWithType.vb: LegionBatchExport.Select(String, IReadOnlyList(Of String), List(Of String))
+  fullName.vb: PixelUnitStudio.Editor.LegionBatchExport.Select(String, System.Collections.Generic.IReadOnlyList(Of String),
+    System.Collections.Generic.List(Of String))
+  name.vb: Select(String, IReadOnlyList(Of String), List(Of String))
+- uid: PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  id: CodeOf(PixelUnitStudio.LegionUnit)
+  parent: PixelUnitStudio.Editor.LegionBatchExport
+  langs:
+  - csharp
+  - vb
+  name: CodeOf(LegionUnit)
+  nameWithType: LegionBatchExport.CodeOf(LegionUnit)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: 'File name of a hero: its saved code, or the object name for a hero without one.'
+  example: []
+  syntax:
+    content: public static string CodeOf(LegionUnit unit)
+    parameters:
+    - id: unit
+      type: PixelUnitStudio.LegionUnit
+    return:
+      type: System.String
+    content.vb: Public Shared Function CodeOf(unit As LegionUnit) As String
+  overload: PixelUnitStudio.Editor.LegionBatchExport.CodeOf*
+references:
+- uid: PixelUnitStudio.Editor
+  commentId: N:PixelUnitStudio.Editor
+  isExternal: true
+  name: PixelUnitStudio.Editor
+  nameWithType: PixelUnitStudio.Editor
+  fullName: PixelUnitStudio.Editor
+  spec.csharp:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+  spec.vb:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportSavedHeroesFromMenu
+  name: ExportSavedHeroesFromMenu
+  nameWithType: LegionBatchExport.ExportSavedHeroesFromMenu
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Run*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Run
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Run
+  name: Run
+  nameWithType: LegionBatchExport.Run
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Run
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Export*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Export
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_System_Collections_Generic_IEnumerable_PixelUnitStudio_LegionUnit__PixelUnitStudio_Editor_LegionExportOptions_
+  name: Export
+  nameWithType: LegionBatchExport.Export
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Export
+- uid: System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit}
+  commentId: T:System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IEnumerable`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<LegionUnit>
+  nameWithType: IEnumerable<LegionUnit>
+  fullName: System.Collections.Generic.IEnumerable<PixelUnitStudio.LegionUnit>
+  nameWithType.vb: IEnumerable(Of LegionUnit)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of PixelUnitStudio.LegionUnit)
+  name.vb: IEnumerable(Of LegionUnit)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+  - name: )
+- uid: PixelUnitStudio.Editor.LegionExportOptions
+  commentId: T:PixelUnitStudio.Editor.LegionExportOptions
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionExportOptions.html
+  name: LegionExportOptions
+  nameWithType: LegionExportOptions
+  fullName: PixelUnitStudio.Editor.LegionExportOptions
+- uid: PixelUnitStudio.Editor.LegionExportResult
+  commentId: T:PixelUnitStudio.Editor.LegionExportResult
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionExportResult.html
+  name: LegionExportResult
+  nameWithType: LegionExportResult
+  fullName: PixelUnitStudio.Editor.LegionExportResult
+- uid: System.Collections.Generic.IEnumerable`1
+  commentId: T:System.Collections.Generic.IEnumerable`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  name: IEnumerable<T>
+  nameWithType: IEnumerable<T>
+  fullName: System.Collections.Generic.IEnumerable<T>
+  nameWithType.vb: IEnumerable(Of T)
+  fullName.vb: System.Collections.Generic.IEnumerable(Of T)
+  name.vb: IEnumerable(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_System_Collections_Generic_IEnumerable_PixelUnitStudio_LegionUnit__PixelUnitStudio_Editor_LegionExportOptions_
+  name: Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  nameWithType: LegionBatchExport.Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable<PixelUnitStudio.LegionUnit>,
+    PixelUnitStudio.Editor.LegionExportOptions)
+  nameWithType.vb: LegionBatchExport.Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable(Of PixelUnitStudio.LegionUnit),
+    PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+  spec.csharp:
+  - uid: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+    name: Export
+    isExternal: true
+    href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_System_Collections_Generic_IEnumerable_PixelUnitStudio_LegionUnit__PixelUnitStudio_Editor_LegionExportOptions_
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+  - name: '>'
+  - name: ','
+  - name: ' '
+  - uid: PixelUnitStudio.Editor.LegionExportOptions
+    name: LegionExportOptions
+    isExternal: true
+    href: PixelUnitStudio.Editor.LegionExportOptions.html
+  - name: )
+  spec.vb:
+  - uid: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+    name: Export
+    isExternal: true
+    href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_System_Collections_Generic_IEnumerable_PixelUnitStudio_LegionUnit__PixelUnitStudio_Editor_LegionExportOptions_
+  - name: (
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+  - name: )
+  - name: ','
+  - name: ' '
+  - uid: PixelUnitStudio.Editor.LegionExportOptions
+    name: LegionExportOptions
+    isExternal: true
+    href: PixelUnitStudio.Editor.LegionExportOptions.html
+  - name: )
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportHero*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.ExportHero
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportHero_PixelUnitStudio_LegionUnit_PixelUnitStudio_LegionCatalog_PixelUnitStudio_Editor_LegionExportOptions_
+  name: ExportHero
+  nameWithType: LegionBatchExport.ExportHero
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportHero
+- uid: PixelUnitStudio.LegionUnit
+  commentId: T:PixelUnitStudio.LegionUnit
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionUnit.html
+  name: LegionUnit
+  nameWithType: LegionUnit
+  fullName: PixelUnitStudio.LegionUnit
+- uid: PixelUnitStudio.LegionCatalog
+  commentId: T:PixelUnitStudio.LegionCatalog
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCatalog.html
+  name: LegionCatalog
+  nameWithType: LegionCatalog
+  fullName: PixelUnitStudio.LegionCatalog
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: PixelUnitStudio
+  commentId: N:PixelUnitStudio
+  isExternal: true
+  name: PixelUnitStudio
+  nameWithType: PixelUnitStudio
+  fullName: PixelUnitStudio
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Select*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Select
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Select_System_String_System_Collections_Generic_IReadOnlyList_System_String__System_Collections_Generic_List_System_String___
+  name: Select
+  nameWithType: LegionBatchExport.Select
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Select
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.List{System.String}
+  commentId: T:System.Collections.Generic.List{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<string>
+  nameWithType: List<string>
+  fullName: System.Collections.Generic.List<string>
+  nameWithType.vb: List(Of String)
+  fullName.vb: System.Collections.Generic.List(Of String)
+  name.vb: List(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.List{PixelUnitStudio.LegionUnit}
+  commentId: T:System.Collections.Generic.List{PixelUnitStudio.LegionUnit}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<LegionUnit>
+  nameWithType: List<LegionUnit>
+  fullName: System.Collections.Generic.List<PixelUnitStudio.LegionUnit>
+  nameWithType.vb: List(Of LegionUnit)
+  fullName.vb: System.Collections.Generic.List(Of PixelUnitStudio.LegionUnit)
+  name.vb: List(Of LegionUnit)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+    href: PixelUnitStudio.LegionUnit.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionUnit
+    name: LegionUnit
+    isExternal: true
+    href: PixelUnitStudio.LegionUnit.html
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: PixelUnitStudio.Editor.LegionBatchExport.CodeOf*
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.CodeOf
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_CodeOf_PixelUnitStudio_LegionUnit_
+  name: CodeOf
+  nameWithType: LegionBatchExport.CodeOf
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.CodeOf

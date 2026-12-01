@@ -7,9 +7,13 @@ items:
   children:
   - PixelUnitStudio.Editor.LegionAnimation.BuildClips
   - PixelUnitStudio.Editor.LegionAnimation.ControllerPath
+  - PixelUnitStudio.Editor.LegionAnimation.ExportFolder
   - PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit,System.String)
   - PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
-  - PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
+  - PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  - PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  - PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  - PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
   langs:
   - csharp
   - vb
@@ -55,6 +59,25 @@ items:
     return:
       type: System.String
     content.vb: Public Const ControllerPath As String = "Assets/PixelUnitStudio/Generated/Animations/Legion.controller"
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  commentId: F:PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  id: ExportFolder
+  parent: PixelUnitStudio.Editor.LegionAnimation
+  langs:
+  - csharp
+  - vb
+  name: ExportFolder
+  nameWithType: LegionAnimation.ExportFolder
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: public const string ExportFolder = "Exports/Heroes"
+    return:
+      type: System.String
+    content.vb: Public Const ExportFolder As String = "Exports/Heroes"
 - uid: PixelUnitStudio.Editor.LegionAnimation.BuildClips
   commentId: M:PixelUnitStudio.Editor.LegionAnimation.BuildClips
   id: BuildClips
@@ -73,17 +96,17 @@ items:
     content: public static void BuildClips()
     content.vb: Public Shared Sub BuildClips()
   overload: PixelUnitStudio.Editor.LegionAnimation.BuildClips*
-- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
-  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
-  id: ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  id: ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
   parent: PixelUnitStudio.Editor.LegionAnimation
   langs:
   - csharp
   - vb
-  name: ExportSheet(GameObject, string, Dictionary<string, int>, string)
-  nameWithType: LegionAnimation.ExportSheet(GameObject, string, Dictionary<string, int>, string)
+  name: ExportSheet(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  nameWithType: LegionAnimation.ExportSheet(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
   fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, string, System.Collections.Generic.Dictionary<string,
-    int>, string)
+    int>, string, PixelUnitStudio.Editor.LegionExportOptions)
   type: Method
   assemblies:
   - PixelUnitStudio.Editor
@@ -92,11 +115,13 @@ items:
     a motionSet (spear, heavy, bow, etc.) it exports that weapon type's motions; left empty it exports the default (sword,
     axe, blunt) motions.\n            Frames are 64×64 by default (origin: horizontal center, ground 2px from the bottom);
     if big or long weapons have pixels outside that,\n            all frames are widened to fit (in steps of 8px horizontally
-    and vertically). The origin is at the same spot in every frame, and size and origin are written to the .json."
+    and vertically). The origin is at the same spot in every frame, and size and origin are written to the .json.\n            options
+    add the batch export's extras (scale, padding, PNG sequences, GIFs); the defaults write the same sheet PNG and JSON as
+    before."
   example: []
   syntax:
     content: public static string ExportSheet(GameObject prefab, string outputPng, Dictionary<string, int> sortOverrides =
-      null, string motionSet = null)
+      null, string motionSet = null, LegionExportOptions options = null)
     parameters:
     - id: prefab
       type: UnityEngine.GameObject
@@ -106,15 +131,59 @@ items:
       type: System.Collections.Generic.Dictionary{System.String,System.Int32}
     - id: motionSet
       type: System.String
+    - id: options
+      type: PixelUnitStudio.Editor.LegionExportOptions
     return:
       type: System.String
     content.vb: Public Shared Function ExportSheet(prefab As GameObject, outputPng As String, sortOverrides As Dictionary(Of
-      String, Integer) = Nothing, motionSet As String = Nothing) As String
+      String, Integer) = Nothing, motionSet As String = Nothing, options As LegionExportOptions = Nothing) As String
   overload: PixelUnitStudio.Editor.LegionAnimation.ExportSheet*
-  nameWithType.vb: LegionAnimation.ExportSheet(GameObject, String, Dictionary(Of String, Integer), String)
+  nameWithType.vb: LegionAnimation.ExportSheet(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
   fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, String, System.Collections.Generic.Dictionary(Of
-    String, Integer), String)
-  name.vb: ExportSheet(GameObject, String, Dictionary(Of String, Integer), String)
+    String, Integer), String, PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: ExportSheet(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  id: ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  parent: PixelUnitStudio.Editor.LegionAnimation
+  langs:
+  - csharp
+  - vb
+  name: ExportSheetFromInstance(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  nameWithType: LegionAnimation.ExportSheetFromInstance(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject, string, System.Collections.Generic.Dictionary<string,
+    int>, string, PixelUnitStudio.Editor.LegionExportOptions)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Exports a hero root that is already instantiated, such as one LegionBuilder assembled from a temporary recipe
+    (stripped weapon\n            or off-hand). The root is hidden while rendering and left as it was, so the caller still
+    has to destroy it."
+  example: []
+  syntax:
+    content: public static string ExportSheetFromInstance(GameObject root, string outputPng, Dictionary<string, int> sortOverrides
+      = null, string motionSet = null, LegionExportOptions options = null)
+    parameters:
+    - id: root
+      type: UnityEngine.GameObject
+    - id: outputPng
+      type: System.String
+    - id: sortOverrides
+      type: System.Collections.Generic.Dictionary{System.String,System.Int32}
+    - id: motionSet
+      type: System.String
+    - id: options
+      type: PixelUnitStudio.Editor.LegionExportOptions
+    return:
+      type: System.String
+    content.vb: Public Shared Function ExportSheetFromInstance(root As GameObject, outputPng As String, sortOverrides As Dictionary(Of
+      String, Integer) = Nothing, motionSet As String = Nothing, options As LegionExportOptions = Nothing) As String
+  overload: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance*
+  nameWithType.vb: LegionAnimation.ExportSheetFromInstance(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject, String, System.Collections.Generic.Dictionary(Of
+    String, Integer), String, PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: ExportSheetFromInstance(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit,System.String)
   commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit,System.String)
   id: ExportHero(PixelUnitStudio.LegionUnit,System.String)
@@ -146,6 +215,56 @@ items:
   nameWithType.vb: LegionAnimation.ExportHero(LegionUnit, String)
   fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit, String)
   name.vb: ExportHero(LegionUnit, String)
+- uid: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  id: LoadCatalog
+  parent: PixelUnitStudio.Editor.LegionAnimation
+  langs:
+  - csharp
+  - vb
+  name: LoadCatalog()
+  nameWithType: LegionAnimation.LoadCatalog()
+  fullName: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Loads the built catalog. Throws when Build Catalog has not been run.
+  example: []
+  syntax:
+    content: public static LegionCatalog LoadCatalog()
+    return:
+      type: PixelUnitStudio.LegionCatalog
+    content.vb: Public Shared Function LoadCatalog() As LegionCatalog
+  overload: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog*
+- uid: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
+  id: MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
+  parent: PixelUnitStudio.Editor.LegionAnimation
+  langs:
+  - csharp
+  - vb
+  name: MotionSetOf(LegionUnit, LegionCatalog)
+  nameWithType: LegionAnimation.MotionSetOf(LegionUnit, LegionCatalog)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit, PixelUnitStudio.LegionCatalog)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Motion set of a saved hero's back-hand weapon (spear, heavy, bow, ...). Empty for the default (sword) motions,
+    which is also\n            what a hero without that weapon, or with a weapon name the catalog does not know, gets."
+  example: []
+  syntax:
+    content: public static string MotionSetOf(LegionUnit unit, LegionCatalog catalog)
+    parameters:
+    - id: unit
+      type: PixelUnitStudio.LegionUnit
+    - id: catalog
+      type: PixelUnitStudio.LegionCatalog
+    return:
+      type: System.String
+    content.vb: Public Shared Function MotionSetOf(unit As LegionUnit, catalog As LegionCatalog) As String
+  overload: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf*
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
   commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
   id: ExportSavedHeroes
@@ -449,7 +568,7 @@ references:
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet*
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSheet
   isExternal: true
-  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_
+  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_
   name: ExportSheet
   nameWithType: LegionAnimation.ExportSheet
   fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheet
@@ -505,6 +624,14 @@ references:
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.int32
   - name: )
+- uid: PixelUnitStudio.Editor.LegionExportOptions
+  commentId: T:PixelUnitStudio.Editor.LegionExportOptions
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionExportOptions.html
+  name: LegionExportOptions
+  nameWithType: LegionExportOptions
+  fullName: PixelUnitStudio.Editor.LegionExportOptions
 - uid: System.Collections.Generic.Dictionary`2
   commentId: T:System.Collections.Generic.Dictionary`2
   isExternal: true
@@ -576,6 +703,13 @@ references:
     name: Generic
     isExternal: true
     href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance*
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheetFromInstance_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_
+  name: ExportSheetFromInstance
+  nameWithType: LegionAnimation.ExportSheetFromInstance
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportHero*
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportHero
   isExternal: true
@@ -597,6 +731,28 @@ references:
   name: PixelUnitStudio
   nameWithType: PixelUnitStudio
   fullName: PixelUnitStudio
+- uid: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog*
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_LoadCatalog
+  name: LoadCatalog
+  nameWithType: LegionAnimation.LoadCatalog
+  fullName: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+- uid: PixelUnitStudio.LegionCatalog
+  commentId: T:PixelUnitStudio.LegionCatalog
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCatalog.html
+  name: LegionCatalog
+  nameWithType: LegionCatalog
+  fullName: PixelUnitStudio.LegionCatalog
+- uid: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf*
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.MotionSetOf
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_MotionSetOf_PixelUnitStudio_LegionUnit_PixelUnitStudio_LegionCatalog_
+  name: MotionSetOf
+  nameWithType: LegionAnimation.MotionSetOf
+  fullName: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes*
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
   isExternal: true

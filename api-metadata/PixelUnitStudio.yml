@@ -15,16 +15,25 @@ items:
   - PixelUnitStudio.LegionCatalog.Piece
   - PixelUnitStudio.LegionCatalog.Projectile
   - PixelUnitStudio.LegionCatalog.Slot
+  - PixelUnitStudio.LegionCleanRotation
   - PixelUnitStudio.LegionContentPack
   - PixelUnitStudio.LegionContentPack.Title
   - PixelUnitStudio.LegionDye
   - PixelUnitStudio.LegionDye.Palette
   - PixelUnitStudio.LegionEditor
   - PixelUnitStudio.LegionEvents
+  - PixelUnitStudio.LegionPaletteStore
+  - PixelUnitStudio.LegionPaletteStore.Preset
   - PixelUnitStudio.LegionPixelCamera
   - PixelUnitStudio.LegionProjectile
   - PixelUnitStudio.LegionRecipe
+  - PixelUnitStudio.LegionRotSprite
+  - PixelUnitStudio.LegionSelOut
+  - PixelUnitStudio.LegionSheetEvents
   - PixelUnitStudio.LegionStore
+  - PixelUnitStudio.LegionTheme
+  - PixelUnitStudio.LegionTheme.Choice
+  - PixelUnitStudio.LegionTheme.SlotRule
   - PixelUnitStudio.LegionTurns
   - PixelUnitStudio.LegionUnit
   - PixelUnitStudio.LegionUnit.Choice
@@ -251,6 +260,14 @@ references:
     name: Projectile
     isExternal: true
     href: PixelUnitStudio.LegionCatalog.Projectile.html
+- uid: PixelUnitStudio.LegionCleanRotation
+  commentId: T:PixelUnitStudio.LegionCleanRotation
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCleanRotation.html
+  name: LegionCleanRotation
+  nameWithType: LegionCleanRotation
+  fullName: PixelUnitStudio.LegionCleanRotation
 - uid: PixelUnitStudio.LegionContentPack
   commentId: T:PixelUnitStudio.LegionContentPack
   parent: PixelUnitStudio
@@ -336,6 +353,42 @@ references:
   name: LegionEvents
   nameWithType: LegionEvents
   fullName: PixelUnitStudio.LegionEvents
+- uid: PixelUnitStudio.LegionPaletteStore
+  commentId: T:PixelUnitStudio.LegionPaletteStore
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html
+  name: LegionPaletteStore
+  nameWithType: LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore
+- uid: PixelUnitStudio.LegionPaletteStore.Preset
+  commentId: T:PixelUnitStudio.LegionPaletteStore.Preset
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html
+  name: LegionPaletteStore.Preset
+  nameWithType: LegionPaletteStore.Preset
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
 - uid: PixelUnitStudio.LegionPixelCamera
   commentId: T:PixelUnitStudio.LegionPixelCamera
   isExternal: true
@@ -359,6 +412,90 @@ references:
   name: LegionRecipe
   nameWithType: LegionRecipe
   fullName: PixelUnitStudio.LegionRecipe
+- uid: PixelUnitStudio.LegionRotSprite
+  commentId: T:PixelUnitStudio.LegionRotSprite
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html
+  name: LegionRotSprite
+  nameWithType: LegionRotSprite
+  fullName: PixelUnitStudio.LegionRotSprite
+- uid: PixelUnitStudio.LegionSelOut
+  commentId: T:PixelUnitStudio.LegionSelOut
+  isExternal: true
+  href: PixelUnitStudio.LegionSelOut.html
+  name: LegionSelOut
+  nameWithType: LegionSelOut
+  fullName: PixelUnitStudio.LegionSelOut
+- uid: PixelUnitStudio.LegionSheetEvents
+  commentId: T:PixelUnitStudio.LegionSheetEvents
+  isExternal: true
+  href: PixelUnitStudio.LegionSheetEvents.html
+  name: LegionSheetEvents
+  nameWithType: LegionSheetEvents
+  fullName: PixelUnitStudio.LegionSheetEvents
+- uid: PixelUnitStudio.LegionTheme
+  commentId: T:PixelUnitStudio.LegionTheme
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionTheme.html
+  name: LegionTheme
+  nameWithType: LegionTheme
+  fullName: PixelUnitStudio.LegionTheme
+- uid: PixelUnitStudio.LegionTheme.Choice
+  commentId: T:PixelUnitStudio.LegionTheme.Choice
+  isExternal: true
+  href: PixelUnitStudio.LegionTheme.html
+  name: LegionTheme.Choice
+  nameWithType: LegionTheme.Choice
+  fullName: PixelUnitStudio.LegionTheme.Choice
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: .
+  - uid: PixelUnitStudio.LegionTheme.Choice
+    name: Choice
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.Choice.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: .
+  - uid: PixelUnitStudio.LegionTheme.Choice
+    name: Choice
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.Choice.html
+- uid: PixelUnitStudio.LegionTheme.SlotRule
+  commentId: T:PixelUnitStudio.LegionTheme.SlotRule
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionTheme.html
+  name: LegionTheme.SlotRule
+  nameWithType: LegionTheme.SlotRule
+  fullName: PixelUnitStudio.LegionTheme.SlotRule
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: .
+  - uid: PixelUnitStudio.LegionTheme.SlotRule
+    name: SlotRule
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.SlotRule.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.html
+  - name: .
+  - uid: PixelUnitStudio.LegionTheme.SlotRule
+    name: SlotRule
+    isExternal: true
+    href: PixelUnitStudio.LegionTheme.SlotRule.html
 - uid: PixelUnitStudio.LegionTurns
   commentId: T:PixelUnitStudio.LegionTurns
   isExternal: true

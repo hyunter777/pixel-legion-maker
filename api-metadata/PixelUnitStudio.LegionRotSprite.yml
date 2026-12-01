@@ -1,0 +1,550 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.LegionRotSprite
+  commentId: T:PixelUnitStudio.LegionRotSprite
+  id: LegionRotSprite
+  parent: PixelUnitStudio
+  children:
+  - PixelUnitStudio.LegionRotSprite.CachedCount
+  - PixelUnitStudio.LegionRotSprite.ClearCache
+  - PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  - PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite,System.Int32)
+  - PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  - PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[],System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: LegionRotSprite
+  nameWithType: LegionRotSprite
+  fullName: PixelUnitStudio.LegionRotSprite
+  type: Class
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Rotates pixel art without breaking it (RotSprite): the art is enlarged 8× with Scale2x three times, rotated with
+    nearest sampling\n            about the pivot, and sampled back at 1×. Only colours of the source are used, so dye ramps
+    keep matching.\n            Rotated sprites are cached per (sprite, angle); angle 0 returns the source sprite itself."
+  example: []
+  syntax:
+    content: public static class LegionRotSprite
+    content.vb: Public Module LegionRotSprite
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite,System.Int32)
+  commentId: M:PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite,System.Int32)
+  id: Rotated(UnityEngine.Sprite,System.Int32)
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: Rotated(Sprite, int)
+  nameWithType: LegionRotSprite.Rotated(Sprite, int)
+  fullName: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: The sprite rotated counter-clockwise by angle degrees about its pivot. The result keeps the pivot and pixels per
+    unit.
+  example: []
+  syntax:
+    content: public static Sprite Rotated(Sprite sprite, int angle)
+    parameters:
+    - id: sprite
+      type: UnityEngine.Sprite
+    - id: angle
+      type: System.Int32
+    return:
+      type: UnityEngine.Sprite
+    content.vb: Public Shared Function Rotated(sprite As Sprite, angle As Integer) As Sprite
+  overload: PixelUnitStudio.LegionRotSprite.Rotated*
+  nameWithType.vb: LegionRotSprite.Rotated(Sprite, Integer)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite, Integer)
+  name.vb: Rotated(Sprite, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.ClearCache
+  commentId: M:PixelUnitStudio.LegionRotSprite.ClearCache
+  id: ClearCache
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: ClearCache()
+  nameWithType: LegionRotSprite.ClearCache()
+  fullName: PixelUnitStudio.LegionRotSprite.ClearCache()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Drops every cached rotation (for example after part art changed on disk).
+  example: []
+  syntax:
+    content: public static void ClearCache()
+    content.vb: Public Shared Sub ClearCache()
+  overload: PixelUnitStudio.LegionRotSprite.ClearCache*
+- uid: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  commentId: M:PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  id: Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: Rotate(Color32[], int, int, Vector2, int, out int)
+  nameWithType: LegionRotSprite.Rotate(Color32[], int, int, Vector2, int, out int)
+  fullName: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[], int, int, UnityEngine.Vector2, int, out int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Rotates a cell (rw×rh, rows bottom-up) counter-clockwise about pivot (in cell pixels). The output is a square
+    of size×size\n            with the pivot at its centre (size is even, pivot at size/2)."
+  example: []
+  syntax:
+    content: public static Color32[] Rotate(Color32[] cell, int rw, int rh, Vector2 pivot, int angle, out int size)
+    parameters:
+    - id: cell
+      type: UnityEngine.Color32[]
+    - id: rw
+      type: System.Int32
+    - id: rh
+      type: System.Int32
+    - id: pivot
+      type: UnityEngine.Vector2
+    - id: angle
+      type: System.Int32
+    - id: size
+      type: System.Int32
+    return:
+      type: UnityEngine.Color32[]
+    content.vb: Public Shared Function Rotate(cell As Color32(), rw As Integer, rh As Integer, pivot As Vector2, angle As
+      Integer, size As Integer) As Color32()
+  overload: PixelUnitStudio.LegionRotSprite.Rotate*
+  nameWithType.vb: LegionRotSprite.Rotate(Color32(), Integer, Integer, Vector2, Integer, Integer)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32(), Integer, Integer, UnityEngine.Vector2, Integer,
+    Integer)
+  name.vb: Rotate(Color32(), Integer, Integer, Vector2, Integer, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[],System.Int32)
+  commentId: M:PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[],System.Int32)
+  id: Tidy(UnityEngine.Color32[],System.Int32)
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: Tidy(Color32[], int)
+  nameWithType: LegionRotSprite.Tidy(Color32[], int)
+  fullName: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[], int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Removes rotation debris from a rotated cell (size×size, rows bottom-up) and returns the number of pixels changed.\n
+    \           Ported from P.pixelPerfect and P.smoothEdge in mankidev/codixel (MIT), reduced so thin parts survive:\n            1)
+    the corner pixel of an L step on a 1 px line is cleared, so diagonals run corner to corner;\n            2) a 1 px bump
+    on a flat edge (one neighbour, which sits on a wall, nothing beside it) is cleared;\n            3) a 1 px hole is filled,
+    and a 1 px dent too when the pixels around it are mostly solid; the fill takes the most common neighbour colour.\n            Line
+    ends and 1 px wide shafts are kept (the full opening in codixel would erase them)."
+  example: []
+  syntax:
+    content: public static int Tidy(Color32[] px, int size)
+    parameters:
+    - id: px
+      type: UnityEngine.Color32[]
+    - id: size
+      type: System.Int32
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function Tidy(px As Color32(), size As Integer) As Integer
+  overload: PixelUnitStudio.LegionRotSprite.Tidy*
+  nameWithType.vb: LegionRotSprite.Tidy(Color32(), Integer)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32(), Integer)
+  name.vb: Tidy(Color32(), Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  commentId: M:PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  id: Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: Scale2x(Color32[], int, int)
+  nameWithType: LegionRotSprite.Scale2x(Color32[], int, int)
+  fullName: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[], int, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Scale2x (EPX) on rows stored bottom-up. Corners take a neighbour colour only where two neighbours agree, so edges
+    stay crisp.
+  example: []
+  syntax:
+    content: public static Color32[] Scale2x(Color32[] source, int width, int height)
+    parameters:
+    - id: source
+      type: UnityEngine.Color32[]
+    - id: width
+      type: System.Int32
+    - id: height
+      type: System.Int32
+    return:
+      type: UnityEngine.Color32[]
+    content.vb: Public Shared Function Scale2x(source As Color32(), width As Integer, height As Integer) As Color32()
+  overload: PixelUnitStudio.LegionRotSprite.Scale2x*
+  nameWithType.vb: LegionRotSprite.Scale2x(Color32(), Integer, Integer)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32(), Integer, Integer)
+  name.vb: Scale2x(Color32(), Integer, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.CachedCount
+  commentId: P:PixelUnitStudio.LegionRotSprite.CachedCount
+  id: CachedCount
+  parent: PixelUnitStudio.LegionRotSprite
+  langs:
+  - csharp
+  - vb
+  name: CachedCount
+  nameWithType: LegionRotSprite.CachedCount
+  fullName: PixelUnitStudio.LegionRotSprite.CachedCount
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Number of rotated sprites currently cached.
+  example: []
+  syntax:
+    content: public static int CachedCount { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Shared ReadOnly Property CachedCount As Integer
+  overload: PixelUnitStudio.LegionRotSprite.CachedCount*
+references:
+- uid: PixelUnitStudio
+  commentId: N:PixelUnitStudio
+  isExternal: true
+  name: PixelUnitStudio
+  nameWithType: PixelUnitStudio
+  fullName: PixelUnitStudio
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: PixelUnitStudio.LegionRotSprite.Rotated*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Rotated
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotated_UnityEngine_Sprite_System_Int32_
+  name: Rotated
+  nameWithType: LegionRotSprite.Rotated
+  fullName: PixelUnitStudio.LegionRotSprite.Rotated
+- uid: UnityEngine.Sprite
+  isExternal: true
+  name: Sprite
+  nameWithType: Sprite
+  fullName: UnityEngine.Sprite
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: PixelUnitStudio.LegionRotSprite.ClearCache*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.ClearCache
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_ClearCache
+  name: ClearCache
+  nameWithType: LegionRotSprite.ClearCache
+  fullName: PixelUnitStudio.LegionRotSprite.ClearCache
+- uid: PixelUnitStudio.LegionRotSprite.Rotate*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Rotate
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotate_UnityEngine_Color32___System_Int32_System_Int32_UnityEngine_Vector2_System_Int32_System_Int32__
+  name: Rotate
+  nameWithType: LegionRotSprite.Rotate
+  fullName: PixelUnitStudio.LegionRotSprite.Rotate
+- uid: UnityEngine.Color32[]
+  isExternal: true
+  name: Color32[]
+  nameWithType: Color32[]
+  fullName: UnityEngine.Color32[]
+  nameWithType.vb: Color32()
+  fullName.vb: UnityEngine.Color32()
+  name.vb: Color32()
+  spec.csharp:
+  - uid: UnityEngine.Color32
+    name: Color32
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Color32
+    name: Color32
+    isExternal: true
+  - name: (
+  - name: )
+- uid: UnityEngine.Vector2
+  isExternal: true
+  name: Vector2
+  nameWithType: Vector2
+  fullName: UnityEngine.Vector2
+- uid: PixelUnitStudio.LegionRotSprite.Tidy*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Tidy
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Tidy_UnityEngine_Color32___System_Int32_
+  name: Tidy
+  nameWithType: LegionRotSprite.Tidy
+  fullName: PixelUnitStudio.LegionRotSprite.Tidy
+- uid: PixelUnitStudio.LegionRotSprite.Scale2x*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Scale2x
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Scale2x_UnityEngine_Color32___System_Int32_System_Int32_
+  name: Scale2x
+  nameWithType: LegionRotSprite.Scale2x
+  fullName: PixelUnitStudio.LegionRotSprite.Scale2x
+- uid: PixelUnitStudio.LegionRotSprite.CachedCount*
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.CachedCount
+  isExternal: true
+  href: PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_CachedCount
+  name: CachedCount
+  nameWithType: LegionRotSprite.CachedCount
+  fullName: PixelUnitStudio.LegionRotSprite.CachedCount

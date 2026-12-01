@@ -30,7 +30,7 @@ Glow colors of the glowing eyes are kept when other parts are dyed, and change w
 | Parts | 187 (Armor 14, Back 15, Top 19, Eyes 16, Beard 10, Hair 34, Helmet 27, Mask 18, Ornament 10, Pants 24) |
 | Weapons and shields | 85 |
 | Example heroes | 55 |
-| Motions | 12 per weapon style, 9 weapon styles |
+| Motions | 16 per weapon style, 9 weapon styles |
 | Dye palettes | 11, plus any custom color |
 | Skin tones | 8 |
 | Projectiles | 4 |
@@ -41,7 +41,7 @@ Glow colors of the glowing eyes are kept when other parts are dyed, and change w
 |---|---|
 | `Documentation/` | License, notices and a link to this manual |
 | `Editor/` | Catalog, animation and export tools (editor only) |
-| `Generated/` | Catalog, animator controller and clips, icons, prebuilt weapon turns, dye material |
+| `Generated/` | Catalog, animator controller and clips, icons, prebuilt weapon turns, built-in theme assets, dye material |
 | `Parts/`, `Weapons/`, `Projectiles/` | Part, weapon and projectile images |
 | `Rig/` | Rig definition (`rig.json`), base body, guides, motion data |
 | `Runtime/` | Runtime scripts (`PixelUnitStudio.Runtime` assembly) |
@@ -49,5 +49,5 @@ Glow colors of the glowing eyes are kept when other parts are dyed, and change w
 | `Scenes/` | Hero editor scene and rig preview |
 | `Shaders/` | Dye sprite shader |
 | `Tests/` | Edit mode tests (needs the Test Framework package) |
-| `Units/` | Saved heroes and the custom action library (your saves go here too) |
+| `Units/` | Saved heroes, the custom action library and saved dye palettes (your saves go here too) |
 | `LegionBasePack.asset` | The package's [content pack](content-packs.md) |

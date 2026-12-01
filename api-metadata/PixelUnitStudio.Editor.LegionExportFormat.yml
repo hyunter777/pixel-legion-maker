@@ -1,0 +1,165 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.Editor.LegionExportFormat
+  commentId: T:PixelUnitStudio.Editor.LegionExportFormat
+  id: LegionExportFormat
+  parent: PixelUnitStudio.Editor
+  children:
+  - PixelUnitStudio.Editor.LegionExportFormat.All
+  - PixelUnitStudio.Editor.LegionExportFormat.Frames
+  - PixelUnitStudio.Editor.LegionExportFormat.Gif
+  - PixelUnitStudio.Editor.LegionExportFormat.None
+  - PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  langs:
+  - csharp
+  - vb
+  name: LegionExportFormat
+  nameWithType: LegionExportFormat
+  fullName: PixelUnitStudio.Editor.LegionExportFormat
+  type: Enum
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Extra formats the batch export can write next to the sheet. The sheet PNG and its JSON are always written, because
+    the other\n            formats are cut from it and the JSON describes the clip layout (rows, frame size, origin, events)."
+  example: []
+  syntax:
+    content: '[Flags]
+
+      public enum LegionExportFormat'
+    content.vb: '<Flags>
+
+      Public Enum LegionExportFormat'
+  attributes:
+  - type: System.FlagsAttribute
+    ctor: System.FlagsAttribute.#ctor
+    arguments: []
+- uid: PixelUnitStudio.Editor.LegionExportFormat.None
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.None
+  id: None
+  parent: PixelUnitStudio.Editor.LegionExportFormat
+  langs:
+  - csharp
+  - vb
+  name: None
+  nameWithType: LegionExportFormat.None
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.None
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: None = 0
+    return:
+      type: PixelUnitStudio.Editor.LegionExportFormat
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  id: Sheet
+  parent: PixelUnitStudio.Editor.LegionExportFormat
+  langs:
+  - csharp
+  - vb
+  name: Sheet
+  nameWithType: LegionExportFormat.Sheet
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: '&lt;out&gt;/&lt;hero&gt;.png + .json: every motion, one per row. Always written.'
+  example: []
+  syntax:
+    content: Sheet = 1
+    return:
+      type: PixelUnitStudio.Editor.LegionExportFormat
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Frames
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Frames
+  id: Frames
+  parent: PixelUnitStudio.Editor.LegionExportFormat
+  langs:
+  - csharp
+  - vb
+  name: Frames
+  nameWithType: LegionExportFormat.Frames
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Frames
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: '&lt;out&gt;/&lt;hero&gt;/&lt;clip&gt;/&lt;clip&gt;_000.png: one PNG per frame, for engines that want a numbered
+    sequence.'
+  example: []
+  syntax:
+    content: Frames = 2
+    return:
+      type: PixelUnitStudio.Editor.LegionExportFormat
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Gif
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Gif
+  id: Gif
+  parent: PixelUnitStudio.Editor.LegionExportFormat
+  langs:
+  - csharp
+  - vb
+  name: Gif
+  nameWithType: LegionExportFormat.Gif
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Gif
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: '&lt;out&gt;/&lt;hero&gt;/&lt;clip&gt;.gif: one looping GIF per motion, for the store page and previews.'
+  example: []
+  syntax:
+    content: Gif = 4
+    return:
+      type: PixelUnitStudio.Editor.LegionExportFormat
+- uid: PixelUnitStudio.Editor.LegionExportFormat.All
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.All
+  id: All
+  parent: PixelUnitStudio.Editor.LegionExportFormat
+  langs:
+  - csharp
+  - vb
+  name: All
+  nameWithType: LegionExportFormat.All
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.All
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: All = Sheet | Frames | Gif
+    return:
+      type: PixelUnitStudio.Editor.LegionExportFormat
+    content.vb: All = Sheet Or Frames Or Gif
+references:
+- uid: PixelUnitStudio.Editor
+  commentId: N:PixelUnitStudio.Editor
+  isExternal: true
+  name: PixelUnitStudio.Editor
+  nameWithType: PixelUnitStudio.Editor
+  fullName: PixelUnitStudio.Editor
+  spec.csharp:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+  spec.vb:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+- uid: PixelUnitStudio.Editor.LegionExportFormat
+  commentId: T:PixelUnitStudio.Editor.LegionExportFormat
+  parent: PixelUnitStudio.Editor
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionExportFormat.html
+  name: LegionExportFormat
+  nameWithType: LegionExportFormat
+  fullName: PixelUnitStudio.Editor.LegionExportFormat

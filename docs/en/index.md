@@ -9,7 +9,7 @@ Every hero stands about 44 pixels tall (32 pixels per unit) on one shared bone r
 ## What you can do
 
 - **Build heroes** from 187 parts and 85 weapons and shields, 8 skin tones, 11 dye palettes and any custom color. [The hero editor](hero-editor.md)
-- **Play them** with 12 motions for each of 9 weapon styles, animation events for hit, cast and end, and projectiles. [Heroes in code](using-heroes.md)
+- **Play them** with 16 motions for each of 9 weapon styles, animation events for hit, cast and end, and projectiles. [Heroes in code](using-heroes.md)
 - **Chain motions** into named actions such as a three-hit combo, played by every hero with its own weapon style. [Custom actions](custom-actions.md)
 - **Assemble heroes at runtime** from recipes or random seeds. [Runtime recipes](recipes.md)
 - **Export frame sheets** with JSON metadata, and render crisp pixels with the included camera. [Frame sheets and camera](sheets-and-camera.md)

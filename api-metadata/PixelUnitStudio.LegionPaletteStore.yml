@@ -1,0 +1,858 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.LegionPaletteStore
+  commentId: T:PixelUnitStudio.LegionPaletteStore
+  id: LegionPaletteStore
+  parent: PixelUnitStudio
+  children:
+  - PixelUnitStudio.LegionPaletteStore.#ctor
+  - PixelUnitStudio.LegionPaletteStore.All
+  - PixelUnitStudio.LegionPaletteStore.Count
+  - PixelUnitStudio.LegionPaletteStore.FileName
+  - PixelUnitStudio.LegionPaletteStore.Find(System.String)
+  - PixelUnitStudio.LegionPaletteStore.HexOf(System.String)
+  - PixelUnitStudio.LegionPaletteStore.Names
+  - PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)
+  - PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)
+  - PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)
+  - PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)
+  - PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)
+  - PixelUnitStudio.LegionPaletteStore.Remove(System.String)
+  - PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  - PixelUnitStudio.LegionPaletteStore.presets
+  langs:
+  - csharp
+  - vb
+  name: LegionPaletteStore
+  nameWithType: LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore
+  type: Class
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "User dye presets of one hero save folder: a name plus a \"#RRGGBB\" color. The edit screen offers them next to
+    the built-in dyes,\n            and a colored entrance saves the color picked with the sliders here. Stored in LegionPalettes.asset
+    in the hero save folder,\n            next to LegionActions.asset (LegionStore.Actions keeps its file the same way).\n
+    \           A preset becomes a normal dye with LegionDye.Custom, so it can be put in a recipe like any other dye name."
+  example: []
+  syntax:
+    content: 'public sealed class LegionPaletteStore : ScriptableObject'
+    content.vb: Public NotInheritable Class LegionPaletteStore Inherits ScriptableObject
+  inheritance:
+  - System.Object
+- uid: PixelUnitStudio.LegionPaletteStore.FileName
+  commentId: F:PixelUnitStudio.LegionPaletteStore.FileName
+  id: FileName
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: FileName
+  nameWithType: LegionPaletteStore.FileName
+  fullName: PixelUnitStudio.LegionPaletteStore.FileName
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: File name inside the hero save folder.
+  example: []
+  syntax:
+    content: public const string FileName = "LegionPalettes.asset"
+    return:
+      type: System.String
+    content.vb: Public Const FileName As String = "LegionPalettes.asset"
+- uid: PixelUnitStudio.LegionPaletteStore.presets
+  commentId: F:PixelUnitStudio.LegionPaletteStore.presets
+  id: presets
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: presets
+  nameWithType: LegionPaletteStore.presets
+  fullName: PixelUnitStudio.LegionPaletteStore.presets
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public List<LegionPaletteStore.Preset> presets
+    return:
+      type: System.Collections.Generic.List{PixelUnitStudio.LegionPaletteStore.Preset}
+    content.vb: Public presets As List(Of LegionPaletteStore.Preset)
+- uid: PixelUnitStudio.LegionPaletteStore.All
+  commentId: M:PixelUnitStudio.LegionPaletteStore.All
+  id: All
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: All()
+  nameWithType: LegionPaletteStore.All()
+  fullName: PixelUnitStudio.LegionPaletteStore.All()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Presets as dyes in list order. Entries that are not a valid hex color are skipped.
+  example: []
+  syntax:
+    content: public List<LegionDye.Palette> All()
+    return:
+      type: System.Collections.Generic.List{PixelUnitStudio.LegionDye.Palette}
+    content.vb: Public Function All() As List(Of LegionDye.Palette)
+  overload: PixelUnitStudio.LegionPaletteStore.All*
+- uid: PixelUnitStudio.LegionPaletteStore.Find(System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Find(System.String)
+  id: Find(System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Find(string)
+  nameWithType: LegionPaletteStore.Find(string)
+  fullName: PixelUnitStudio.LegionPaletteStore.Find(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Preset with this name. The name is compared without regard to case. Null if there is none.
+  example: []
+  syntax:
+    content: public LegionPaletteStore.Preset Find(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: PixelUnitStudio.LegionPaletteStore.Preset
+    content.vb: Public Function Find(name As String) As LegionPaletteStore.Preset
+  overload: PixelUnitStudio.LegionPaletteStore.Find*
+  nameWithType.vb: LegionPaletteStore.Find(String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Find(String)
+  name.vb: Find(String)
+- uid: PixelUnitStudio.LegionPaletteStore.HexOf(System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.HexOf(System.String)
+  id: HexOf(System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: HexOf(string)
+  nameWithType: LegionPaletteStore.HexOf(string)
+  fullName: PixelUnitStudio.LegionPaletteStore.HexOf(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Stored color of a preset ("#RRGGBB"), otherwise null.
+  example: []
+  syntax:
+    content: public string HexOf(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Function HexOf(name As String) As String
+  overload: PixelUnitStudio.LegionPaletteStore.HexOf*
+  nameWithType.vb: LegionPaletteStore.HexOf(String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.HexOf(String)
+  name.vb: HexOf(String)
+- uid: PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)
+  id: PaletteOf(System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: PaletteOf(string)
+  nameWithType: LegionPaletteStore.PaletteOf(string)
+  fullName: PixelUnitStudio.LegionPaletteStore.PaletteOf(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: The preset as a dye, otherwise null.
+  example: []
+  syntax:
+    content: public LegionDye.Palette PaletteOf(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: PixelUnitStudio.LegionDye.Palette
+    content.vb: Public Function PaletteOf(name As String) As LegionDye.Palette
+  overload: PixelUnitStudio.LegionPaletteStore.PaletteOf*
+  nameWithType.vb: LegionPaletteStore.PaletteOf(String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.PaletteOf(String)
+  name.vb: PaletteOf(String)
+- uid: PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)
+  id: Put(System.String,System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Put(string, string)
+  nameWithType: LegionPaletteStore.Put(string, string)
+  fullName: PixelUnitStudio.LegionPaletteStore.Put(string, string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Adds a preset, or updates the color of the preset with the same name (compared without regard to case).\n            The
+    name is trimmed and the color is normalized to \"#RRGGBB\" (LegionDye.Custom). False for an empty name or a malformed
+    color; nothing changes then."
+  example: []
+  syntax:
+    content: public bool Put(string name, string hex)
+    parameters:
+    - id: name
+      type: System.String
+    - id: hex
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function Put(name As String, hex As String) As Boolean
+  overload: PixelUnitStudio.LegionPaletteStore.Put*
+  nameWithType.vb: LegionPaletteStore.Put(String, String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Put(String, String)
+  name.vb: Put(String, String)
+- uid: PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)
+  id: Put(System.String,UnityEngine.Color)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Put(string, Color)
+  nameWithType: LegionPaletteStore.Put(string, Color)
+  fullName: PixelUnitStudio.LegionPaletteStore.Put(string, UnityEngine.Color)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Adds a preset from a color (LegionDye.HexOf). False if the name is empty.
+  example: []
+  syntax:
+    content: public bool Put(string name, Color color)
+    parameters:
+    - id: name
+      type: System.String
+    - id: color
+      type: UnityEngine.Color
+    return:
+      type: System.Boolean
+    content.vb: Public Function Put(name As String, color As Color) As Boolean
+  overload: PixelUnitStudio.LegionPaletteStore.Put*
+  nameWithType.vb: LegionPaletteStore.Put(String, Color)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Put(String, UnityEngine.Color)
+  name.vb: Put(String, Color)
+- uid: PixelUnitStudio.LegionPaletteStore.Remove(System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Remove(System.String)
+  id: Remove(System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Remove(string)
+  nameWithType: LegionPaletteStore.Remove(string)
+  fullName: PixelUnitStudio.LegionPaletteStore.Remove(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Deletes the preset with this name (compared without regard to case). True if one was deleted.
+  example: []
+  syntax:
+    content: public bool Remove(string name)
+    parameters:
+    - id: name
+      type: System.String
+    return:
+      type: System.Boolean
+    content.vb: Public Function Remove(name As String) As Boolean
+  overload: PixelUnitStudio.LegionPaletteStore.Remove*
+  nameWithType.vb: LegionPaletteStore.Remove(String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Remove(String)
+  name.vb: Remove(String)
+- uid: PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)
+  id: PalettesPath(System.String)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: PalettesPath(string)
+  nameWithType: LegionPaletteStore.PalettesPath(string)
+  fullName: PixelUnitStudio.LegionPaletteStore.PalettesPath(string)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Path of the store of a hero save folder (folder/LegionPalettes.asset). Throws ArgumentException for a path outside
+    the project's Assets.
+  example: []
+  syntax:
+    content: public static string PalettesPath(string folder)
+    parameters:
+    - id: folder
+      type: System.String
+    return:
+      type: System.String
+    content.vb: Public Shared Function PalettesPath(folder As String) As String
+  overload: PixelUnitStudio.LegionPaletteStore.PalettesPath*
+  nameWithType.vb: LegionPaletteStore.PalettesPath(String)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.PalettesPath(String)
+  name.vb: PalettesPath(String)
+- uid: PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)
+  id: Palettes(System.String,System.Boolean)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Palettes(string, bool)
+  nameWithType: LegionPaletteStore.Palettes(string, bool)
+  fullName: PixelUnitStudio.LegionPaletteStore.Palettes(string, bool)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Loads the preset store of a hero save folder, creating it if create is true and it does not exist yet.\n            Null
+    if there is none (or outside the Unity Editor). Saving the asset works only in the Unity Editor."
+  example: []
+  syntax:
+    content: public static LegionPaletteStore Palettes(string folder, bool create)
+    parameters:
+    - id: folder
+      type: System.String
+    - id: create
+      type: System.Boolean
+    return:
+      type: PixelUnitStudio.LegionPaletteStore
+    content.vb: Public Shared Function Palettes(folder As String, create As Boolean) As LegionPaletteStore
+  overload: PixelUnitStudio.LegionPaletteStore.Palettes*
+  nameWithType.vb: LegionPaletteStore.Palettes(String, Boolean)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Palettes(String, Boolean)
+  name.vb: Palettes(String, Boolean)
+- uid: PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  commentId: M:PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  id: SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: SavePalettes(LegionPaletteStore)
+  nameWithType: LegionPaletteStore.SavePalettes(LegionPaletteStore)
+  fullName: PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Writes changes to a preset store to disk (Unity Editor only).
+  example: []
+  syntax:
+    content: public static void SavePalettes(LegionPaletteStore store)
+    parameters:
+    - id: store
+      type: PixelUnitStudio.LegionPaletteStore
+    content.vb: Public Shared Sub SavePalettes(store As LegionPaletteStore)
+  overload: PixelUnitStudio.LegionPaletteStore.SavePalettes*
+- uid: PixelUnitStudio.LegionPaletteStore.#ctor
+  commentId: M:PixelUnitStudio.LegionPaletteStore.#ctor
+  id: '#ctor'
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: LegionPaletteStore()
+  nameWithType: LegionPaletteStore.LegionPaletteStore()
+  fullName: PixelUnitStudio.LegionPaletteStore.LegionPaletteStore()
+  type: Constructor
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public LegionPaletteStore()
+    content.vb: Public Sub New()
+  overload: PixelUnitStudio.LegionPaletteStore.#ctor*
+  nameWithType.vb: LegionPaletteStore.New()
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.New()
+  name.vb: New()
+- uid: PixelUnitStudio.LegionPaletteStore.Count
+  commentId: P:PixelUnitStudio.LegionPaletteStore.Count
+  id: Count
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Count
+  nameWithType: LegionPaletteStore.Count
+  fullName: PixelUnitStudio.LegionPaletteStore.Count
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public int Count { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public ReadOnly Property Count As Integer
+  overload: PixelUnitStudio.LegionPaletteStore.Count*
+- uid: PixelUnitStudio.LegionPaletteStore.Names
+  commentId: P:PixelUnitStudio.LegionPaletteStore.Names
+  id: Names
+  parent: PixelUnitStudio.LegionPaletteStore
+  langs:
+  - csharp
+  - vb
+  name: Names
+  nameWithType: LegionPaletteStore.Names
+  fullName: PixelUnitStudio.LegionPaletteStore.Names
+  type: Property
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Preset names in list order, for the dye list of the edit screen.
+  example: []
+  syntax:
+    content: public IReadOnlyList<string> Names { get; }
+    parameters: []
+    return:
+      type: System.Collections.Generic.IReadOnlyList{System.String}
+    content.vb: Public ReadOnly Property Names As IReadOnlyList(Of String)
+  overload: PixelUnitStudio.LegionPaletteStore.Names*
+references:
+- uid: PixelUnitStudio
+  commentId: N:PixelUnitStudio
+  isExternal: true
+  name: PixelUnitStudio
+  nameWithType: PixelUnitStudio
+  fullName: PixelUnitStudio
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Collections.Generic.List{PixelUnitStudio.LegionPaletteStore.Preset}
+  commentId: T:System.Collections.Generic.List{PixelUnitStudio.LegionPaletteStore.Preset}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<LegionPaletteStore.Preset>
+  nameWithType: List<LegionPaletteStore.Preset>
+  fullName: System.Collections.Generic.List<PixelUnitStudio.LegionPaletteStore.Preset>
+  nameWithType.vb: List(Of LegionPaletteStore.Preset)
+  fullName.vb: System.Collections.Generic.List(Of PixelUnitStudio.LegionPaletteStore.Preset)
+  name.vb: List(Of LegionPaletteStore.Preset)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
+  - name: )
+- uid: System.Collections.Generic.List`1
+  commentId: T:System.Collections.Generic.List`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<T>
+  nameWithType: List<T>
+  fullName: System.Collections.Generic.List<T>
+  nameWithType.vb: List(Of T)
+  fullName.vb: System.Collections.Generic.List(Of T)
+  name.vb: List(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )
+- uid: System.Collections.Generic
+  commentId: N:System.Collections.Generic
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Collections.Generic
+  nameWithType: System.Collections.Generic
+  fullName: System.Collections.Generic
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Collections
+    name: Collections
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections
+  - name: .
+  - uid: System.Collections.Generic
+    name: Generic
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic
+- uid: PixelUnitStudio.LegionPaletteStore.All*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.All
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_All
+  name: All
+  nameWithType: LegionPaletteStore.All
+  fullName: PixelUnitStudio.LegionPaletteStore.All
+- uid: System.Collections.Generic.List{PixelUnitStudio.LegionDye.Palette}
+  commentId: T:System.Collections.Generic.List{PixelUnitStudio.LegionDye.Palette}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.List`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  name: List<LegionDye.Palette>
+  nameWithType: List<LegionDye.Palette>
+  fullName: System.Collections.Generic.List<PixelUnitStudio.LegionDye.Palette>
+  nameWithType.vb: List(Of LegionDye.Palette)
+  fullName.vb: System.Collections.Generic.List(Of PixelUnitStudio.LegionDye.Palette)
+  name.vb: List(Of LegionDye.Palette)
+  spec.csharp:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: <
+  - uid: PixelUnitStudio.LegionDye
+    name: LegionDye
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.html
+  - name: .
+  - uid: PixelUnitStudio.LegionDye.Palette
+    name: Palette
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.Palette.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.List`1
+    name: List
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: PixelUnitStudio.LegionDye
+    name: LegionDye
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.html
+  - name: .
+  - uid: PixelUnitStudio.LegionDye.Palette
+    name: Palette
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.Palette.html
+  - name: )
+- uid: PixelUnitStudio.LegionPaletteStore.Find*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Find
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Find_System_String_
+  name: Find
+  nameWithType: LegionPaletteStore.Find
+  fullName: PixelUnitStudio.LegionPaletteStore.Find
+- uid: PixelUnitStudio.LegionPaletteStore.Preset
+  commentId: T:PixelUnitStudio.LegionPaletteStore.Preset
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html
+  name: LegionPaletteStore.Preset
+  nameWithType: LegionPaletteStore.Preset
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.html
+  - name: .
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: Preset
+    isExternal: true
+    href: PixelUnitStudio.LegionPaletteStore.Preset.html
+- uid: PixelUnitStudio.LegionPaletteStore.HexOf*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.HexOf
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_HexOf_System_String_
+  name: HexOf
+  nameWithType: LegionPaletteStore.HexOf
+  fullName: PixelUnitStudio.LegionPaletteStore.HexOf
+- uid: PixelUnitStudio.LegionPaletteStore.PaletteOf*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.PaletteOf
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PaletteOf_System_String_
+  name: PaletteOf
+  nameWithType: LegionPaletteStore.PaletteOf
+  fullName: PixelUnitStudio.LegionPaletteStore.PaletteOf
+- uid: PixelUnitStudio.LegionDye.Palette
+  commentId: T:PixelUnitStudio.LegionDye.Palette
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionDye.html
+  name: LegionDye.Palette
+  nameWithType: LegionDye.Palette
+  fullName: PixelUnitStudio.LegionDye.Palette
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionDye
+    name: LegionDye
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.html
+  - name: .
+  - uid: PixelUnitStudio.LegionDye.Palette
+    name: Palette
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.Palette.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionDye
+    name: LegionDye
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.html
+  - name: .
+  - uid: PixelUnitStudio.LegionDye.Palette
+    name: Palette
+    isExternal: true
+    href: PixelUnitStudio.LegionDye.Palette.html
+- uid: PixelUnitStudio.LegionPaletteStore.Put*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Put
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Put_System_String_System_String_
+  name: Put
+  nameWithType: LegionPaletteStore.Put
+  fullName: PixelUnitStudio.LegionPaletteStore.Put
+- uid: System.Boolean
+  commentId: T:System.Boolean
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.boolean
+  name: bool
+  nameWithType: bool
+  fullName: bool
+  nameWithType.vb: Boolean
+  fullName.vb: Boolean
+  name.vb: Boolean
+- uid: UnityEngine.Color
+  isExternal: true
+  name: Color
+  nameWithType: Color
+  fullName: UnityEngine.Color
+- uid: PixelUnitStudio.LegionPaletteStore.Remove*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Remove
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Remove_System_String_
+  name: Remove
+  nameWithType: LegionPaletteStore.Remove
+  fullName: PixelUnitStudio.LegionPaletteStore.Remove
+- uid: PixelUnitStudio.LegionPaletteStore.PalettesPath*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.PalettesPath
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PalettesPath_System_String_
+  name: PalettesPath
+  nameWithType: LegionPaletteStore.PalettesPath
+  fullName: PixelUnitStudio.LegionPaletteStore.PalettesPath
+- uid: PixelUnitStudio.LegionPaletteStore.Palettes*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Palettes
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Palettes_System_String_System_Boolean_
+  name: Palettes
+  nameWithType: LegionPaletteStore.Palettes
+  fullName: PixelUnitStudio.LegionPaletteStore.Palettes
+- uid: PixelUnitStudio.LegionPaletteStore
+  commentId: T:PixelUnitStudio.LegionPaletteStore
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html
+  name: LegionPaletteStore
+  nameWithType: LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore
+- uid: PixelUnitStudio.LegionPaletteStore.SavePalettes*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.SavePalettes
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_SavePalettes_PixelUnitStudio_LegionPaletteStore_
+  name: SavePalettes
+  nameWithType: LegionPaletteStore.SavePalettes
+  fullName: PixelUnitStudio.LegionPaletteStore.SavePalettes
+- uid: PixelUnitStudio.LegionPaletteStore.#ctor*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.#ctor
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore__ctor
+  name: LegionPaletteStore
+  nameWithType: LegionPaletteStore.LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore.LegionPaletteStore
+  nameWithType.vb: LegionPaletteStore.New
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.New
+  name.vb: New
+- uid: PixelUnitStudio.LegionPaletteStore.Count*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Count
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Count
+  name: Count
+  nameWithType: LegionPaletteStore.Count
+  fullName: PixelUnitStudio.LegionPaletteStore.Count
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: PixelUnitStudio.LegionPaletteStore.Names*
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Names
+  isExternal: true
+  href: PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Names
+  name: Names
+  nameWithType: LegionPaletteStore.Names
+  fullName: PixelUnitStudio.LegionPaletteStore.Names
+- uid: System.Collections.Generic.IReadOnlyList{System.String}
+  commentId: T:System.Collections.Generic.IReadOnlyList{System.String}
+  parent: System.Collections.Generic
+  definition: System.Collections.Generic.IReadOnlyList`1
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<string>
+  nameWithType: IReadOnlyList<string>
+  fullName: System.Collections.Generic.IReadOnlyList<string>
+  nameWithType.vb: IReadOnlyList(Of String)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of String)
+  name.vb: IReadOnlyList(Of String)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System.Collections.Generic.IReadOnlyList`1
+  commentId: T:System.Collections.Generic.IReadOnlyList`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  name: IReadOnlyList<T>
+  nameWithType: IReadOnlyList<T>
+  fullName: System.Collections.Generic.IReadOnlyList<T>
+  nameWithType.vb: IReadOnlyList(Of T)
+  fullName.vb: System.Collections.Generic.IReadOnlyList(Of T)
+  name.vb: IReadOnlyList(Of T)
+  spec.csharp:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: <
+  - name: T
+  - name: '>'
+  spec.vb:
+  - uid: System.Collections.Generic.IReadOnlyList`1
+    name: IReadOnlyList
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1
+  - name: (
+  - name: Of
+  - name: ' '
+  - name: T
+  - name: )

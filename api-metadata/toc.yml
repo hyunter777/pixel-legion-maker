@@ -37,6 +37,9 @@ items:
   - uid: PixelUnitStudio.LegionCatalog.Slot
     name: LegionCatalog.Slot
     type: Class
+  - uid: PixelUnitStudio.LegionCleanRotation
+    name: LegionCleanRotation
+    type: Class
   - uid: PixelUnitStudio.LegionContentPack
     name: LegionContentPack
     type: Class
@@ -55,6 +58,12 @@ items:
   - uid: PixelUnitStudio.LegionEvents
     name: LegionEvents
     type: Class
+  - uid: PixelUnitStudio.LegionPaletteStore
+    name: LegionPaletteStore
+    type: Class
+  - uid: PixelUnitStudio.LegionPaletteStore.Preset
+    name: LegionPaletteStore.Preset
+    type: Class
   - uid: PixelUnitStudio.LegionPixelCamera
     name: LegionPixelCamera
     type: Class
@@ -64,8 +73,26 @@ items:
   - uid: PixelUnitStudio.LegionRecipe
     name: LegionRecipe
     type: Class
+  - uid: PixelUnitStudio.LegionRotSprite
+    name: LegionRotSprite
+    type: Class
+  - uid: PixelUnitStudio.LegionSelOut
+    name: LegionSelOut
+    type: Class
+  - uid: PixelUnitStudio.LegionSheetEvents
+    name: LegionSheetEvents
+    type: Class
   - uid: PixelUnitStudio.LegionStore
     name: LegionStore
+    type: Class
+  - uid: PixelUnitStudio.LegionTheme
+    name: LegionTheme
+    type: Class
+  - uid: PixelUnitStudio.LegionTheme.Choice
+    name: LegionTheme.Choice
+    type: Class
+  - uid: PixelUnitStudio.LegionTheme.SlotRule
+    name: LegionTheme.SlotRule
     type: Class
   - uid: PixelUnitStudio.LegionTurns
     name: LegionTurns
@@ -86,16 +113,52 @@ items:
   - uid: PixelUnitStudio.Editor.LegionAnimation
     name: LegionAnimation
     type: Class
+  - uid: PixelUnitStudio.Editor.LegionBatchExport
+    name: LegionBatchExport
+    type: Class
   - uid: PixelUnitStudio.Editor.LegionCatalogBuilder
     name: LegionCatalogBuilder
     type: Class
+  - uid: PixelUnitStudio.Editor.LegionDocumentation
+    name: LegionDocumentation
+    type: Class
   - uid: PixelUnitStudio.Editor.LegionEditorScene
     name: LegionEditorScene
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionExportArgs
+    name: LegionExportArgs
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionExportFormat
+    name: LegionExportFormat
+    type: Enum
+  - uid: PixelUnitStudio.Editor.LegionExportOptions
+    name: LegionExportOptions
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionExportQuality
+    name: LegionExportQuality
+    type: Enum
+  - uid: PixelUnitStudio.Editor.LegionExportResult
+    name: LegionExportResult
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionGif
+    name: LegionGif
     type: Class
   - uid: PixelUnitStudio.Editor.LegionImporter
     name: LegionImporter
     type: Class
   - uid: PixelUnitStudio.Editor.LegionPacks
     name: LegionPacks
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionSheet
+    name: LegionSheet
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionSheetClip
+    name: LegionSheetClip
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionSheetEvent
+    name: LegionSheetEvent
+    type: Class
+  - uid: PixelUnitStudio.Editor.LegionSheetImport
+    name: LegionSheetImport
     type: Class
 memberLayout: SamePage
