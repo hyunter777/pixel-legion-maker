@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class LegionPaletteStore | Pixel Legion Maker API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class LegionPaletteStore | Pixel Legion Maker API ">
+      
+      <meta name="description" content="User dye presets of one hero save folder: a name plus a &amp;quot;#RRGGBB&amp;quot; color. The edit screen offers them next to the built-in dyes, and a colored entrance saves the color picked with the sliders here. Stored in LegionPalettes.asset in the hero save folder, next to LegionActions.asset (LegionStore.Actions keeps its file the same way). A preset becomes a normal dye with LegionDye.Custom, so it can be put in a recipe like any other dye name.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Pixel Legion Maker API">
+            Pixel Legion Maker API
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="PixelUnitStudio.LegionPaletteStore">
+
+
+
+  <h1 id="PixelUnitStudio_LegionPaletteStore" data-uid="PixelUnitStudio.LegionPaletteStore" class="text-break">
+Class LegionPaletteStore  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="PixelUnitStudio.html">PixelUnitStudio</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>PixelUnitStudio.Runtime.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>User dye presets of one hero save folder: a name plus a &quot;#RRGGBB&quot; color. The edit screen offers them next to the built-in dyes,
+and a colored entrance saves the color picked with the sliders here. Stored in LegionPalettes.asset in the hero save folder,
+next to LegionActions.asset (LegionStore.Actions keeps its file the same way).
+A preset becomes a normal dye with LegionDye.Custom, so it can be put in a recipe like any other dye name.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class LegionPaletteStore : ScriptableObject</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">LegionPaletteStore</span></div>
+    </dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore__ctor_" data-uid="PixelUnitStudio.LegionPaletteStore.#ctor*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore__ctor" data-uid="PixelUnitStudio.LegionPaletteStore.#ctor">
+  LegionPaletteStore()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LegionPaletteStore()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_FileName" data-uid="PixelUnitStudio.LegionPaletteStore.FileName">
+  FileName
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>File name inside the hero save folder.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string FileName = &quot;LegionPalettes.asset&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_presets" data-uid="PixelUnitStudio.LegionPaletteStore.presets">
+  presets
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;LegionPaletteStore.Preset&gt; presets</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a>.<a class="xref" href="PixelUnitStudio.LegionPaletteStore.Preset.html">Preset</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Count_" data-uid="PixelUnitStudio.LegionPaletteStore.Count*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Count" data-uid="PixelUnitStudio.LegionPaletteStore.Count">
+  Count
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Count { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Names_" data-uid="PixelUnitStudio.LegionPaletteStore.Names*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Names" data-uid="PixelUnitStudio.LegionPaletteStore.Names">
+  Names
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Preset names in list order, for the dye list of the edit screen.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;string&gt; Names { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_All_" data-uid="PixelUnitStudio.LegionPaletteStore.All*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_All" data-uid="PixelUnitStudio.LegionPaletteStore.All">
+  All()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Presets as dyes in list order. Entries that are not a valid hex color are skipped.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;LegionDye.Palette&gt; All()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="PixelUnitStudio.LegionDye.html">LegionDye</a>.<a class="xref" href="PixelUnitStudio.LegionDye.Palette.html">Palette</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Find_" data-uid="PixelUnitStudio.LegionPaletteStore.Find*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Find_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.Find(System.String)">
+  Find(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Preset with this name. The name is compared without regard to case. Null if there is none.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LegionPaletteStore.Preset Find(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a>.<a class="xref" href="PixelUnitStudio.LegionPaletteStore.Preset.html">Preset</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_HexOf_" data-uid="PixelUnitStudio.LegionPaletteStore.HexOf*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_HexOf_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.HexOf(System.String)">
+  HexOf(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stored color of a preset (&quot;#RRGGBB&quot;), otherwise null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string HexOf(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_PaletteOf_" data-uid="PixelUnitStudio.LegionPaletteStore.PaletteOf*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_PaletteOf_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)">
+  PaletteOf(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The preset as a dye, otherwise null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LegionDye.Palette PaletteOf(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionDye.html">LegionDye</a>.<a class="xref" href="PixelUnitStudio.LegionDye.Palette.html">Palette</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Palettes_" data-uid="PixelUnitStudio.LegionPaletteStore.Palettes*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Palettes_System_String_System_Boolean_" data-uid="PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)">
+  Palettes(string, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Loads the preset store of a hero save folder, creating it if create is true and it does not exist yet.
+Null if there is none (or outside the Unity Editor). Saving the asset works only in the Unity Editor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionPaletteStore Palettes(string folder, bool create)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>folder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>create</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_PalettesPath_" data-uid="PixelUnitStudio.LegionPaletteStore.PalettesPath*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_PalettesPath_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)">
+  PalettesPath(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Path of the store of a hero save folder (folder/LegionPalettes.asset). Throws ArgumentException for a path outside the project's Assets.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string PalettesPath(string folder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>folder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Put_" data-uid="PixelUnitStudio.LegionPaletteStore.Put*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Put_System_String_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)">
+  Put(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds a preset, or updates the color of the preset with the same name (compared without regard to case).
+The name is trimmed and the color is normalized to &quot;#RRGGBB&quot; (LegionDye.Custom). False for an empty name or a malformed color; nothing changes then.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Put(string name, string hex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>hex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Put_" data-uid="PixelUnitStudio.LegionPaletteStore.Put*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Put_System_String_UnityEngine_Color_" data-uid="PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)">
+  Put(string, Color)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Adds a preset from a color (LegionDye.HexOf). False if the name is empty.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Put(string name, Color color)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>color</code> <span class="xref">Color</span></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_Remove_" data-uid="PixelUnitStudio.LegionPaletteStore.Remove*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_Remove_System_String_" data-uid="PixelUnitStudio.LegionPaletteStore.Remove(System.String)">
+  Remove(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the preset with this name (compared without regard to case). True if one was deleted.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Remove(string name)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>name</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionPaletteStore_SavePalettes_" data-uid="PixelUnitStudio.LegionPaletteStore.SavePalettes*"></a>
+
+  <h3 id="PixelUnitStudio_LegionPaletteStore_SavePalettes_PixelUnitStudio_LegionPaletteStore_" data-uid="PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)">
+  SavePalettes(LegionPaletteStore)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Writes changes to a preset store to disk (Unity Editor only).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void SavePalettes(LegionPaletteStore store)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>store</code> <a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Pixel Legion Maker
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

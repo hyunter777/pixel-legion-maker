@@ -136,6 +136,17 @@ Used by the edit screen and save/export, and also for assembling heroes at game 
       <dd></dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionCleanRotation.html">LegionCleanRotation</a></dt>
+      <dd><p>Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines;
+this component instead draws each rotated part with clean pre-rotated art (<a class="xref" href="PixelUnitStudio.LegionRotSprite.html">LegionRotSprite</a>) at 15° steps, held upright
+on screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20°) so breathing and steps
+do not wobble them. Weapons with turn art (<a class="xref" href="PixelUnitStudio.LegionTurns.html">LegionTurns</a>) are left to that component.
+Angle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the
+rounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.
+Put it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="PixelUnitStudio.LegionContentPack.html">LegionContentPack</a></dt>
       <dd><p>A content pack: a folder of parts, weapons, projectiles and heroes that the catalog takes in (LegionCatalogBuilder).
 The base product is one pack (LegionBasePack.asset); an add-on is another pack asset in its own folder, so it holds only art and heroes and needs the base product to work.
@@ -166,7 +177,9 @@ It stays in saved prefabs, so they are repainted the same way.</p>
 The left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot.
 UI text is in English. An option is applied with one click, and the first cell &quot;None&quot; removes it. Randomize, undo, hero list and save are in the top bar.
 For dyeable parts, a row of dye swatches appears above the options (the first cell is the original color).
-The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.</p>
+The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.
+Options can be searched and starred (favorites are kept per project in PlayerPrefs). A slot can be locked so Randomize keeps it,
+and Randomize can follow a theme (LegionTheme). Custom dye colors can be saved as presets in the save folder (LegionPaletteStore).</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -174,6 +187,19 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
       <dd><p>Receives events from motion clips. Attached to a hero root with an Animator (saved prefabs, heroes assembled with LegionBuilder).
 hit: the moment an attack lands (the moment a bow, crossbow or gun fires, or a thrown weapon leaves the hand), cast: the moment a cast goes out, end: end of a one-shot motion.
 The argument is the animator state name (attack, attack@spear, etc.).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a></dt>
+      <dd><p>User dye presets of one hero save folder: a name plus a &quot;#RRGGBB&quot; color. The edit screen offers them next to the built-in dyes,
+and a colored entrance saves the color picked with the sliders here. Stored in LegionPalettes.asset in the hero save folder,
+next to LegionActions.asset (LegionStore.Actions keeps its file the same way).
+A preset becomes a normal dye with LegionDye.Custom, so it can be put in a recipe like any other dye name.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionPaletteStore.Preset.html">LegionPaletteStore.Preset</a></dt>
+      <dd><p>One saved color. name is what the user typed; hex is normalized to uppercase &quot;#RRGGBB&quot;.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -201,8 +227,50 @@ The skin color is written like &quot;Skin=orc&quot; (LegionDye.Skins). If not wr
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionRotSprite.html">LegionRotSprite</a></dt>
+      <dd><p>Rotates pixel art without breaking it (RotSprite): the art is enlarged 8× with Scale2x three times, rotated with nearest sampling
+about the pivot, and sampled back at 1×. Only colours of the source are used, so dye ramps keep matching.
+Rotated sprites are cached per (sprite, angle); angle 0 returns the source sprite itself.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionSelOut.html">LegionSelOut</a></dt>
+      <dd><p>Selective outline (&quot;sel-out&quot;) for stacked parts. Every part is drawn with a dark outline, so where one part lies over another the
+hero shows a black seam inside its silhouette, the double-outline look that hand-made sprites avoid. Hand-made sprites keep the black line only
+on the outer silhouette and draw inner contours in a dark tone of the part itself.
+<a class="xref" href="PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Variant_UnityEngine_Sprite_">Variant(Sprite)</a> makes a copy of a part whose own outer outline takes the darkest tone it touches (a colour of the part, so dyes still map it);
+<a class="xref" href="PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Merge_UnityEngine_Color32___UnityEngine_Color32___System_Int32_System_Int32_System_Single_">Merge(Color32[], Color32[], int, int, float)</a> takes those pixels into a rendered frame only inside the silhouette.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionSheetEvents.html">LegionSheetEvents</a></dt>
+      <dd><p>Receives events from the clips of an imported frame sheet (LegionSheetImport). Add it to the object that has the Animator and the SpriteRenderer.
+It uses the same event names and arguments as LegionEvents, so the two can stand in for each other: hit is the moment an attack lands (the moment a
+bow, crossbow or gun fires, or a thrown weapon leaves the hand), cast is the moment a cast goes out, end is the end of a one-shot motion.
+The argument is the animator state name (the clip name, attack etc.).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="PixelUnitStudio.LegionStore.html">LegionStore</a></dt>
       <dd><p>Saves a hero as a prefab and reads the saved list. Saving works only in the Unity Editor.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a></dt>
+      <dd><p>A ready-made hero look: which options a slot may take, how often slots are filled, and which dyes and skins fit.
+LegionRecipe.Random(catalog, theme, random) builds a combination in this style, so a theme works the same in the edit screen and at game runtime.
+A theme is only a guide: options, dyes and skins it names but the catalog does not have are skipped, so it also works with other content packs.
+The six built-in themes (knight, ranger, mage, rogue, undead, barbarian) are made by code in CreateDefaults and are saved as assets in Generated/Themes.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionTheme.Choice.html">LegionTheme.Choice</a></dt>
+      <dd><p>A name picked with a weight (a dye or a skin color). Entries with a weight of 0 or less are ignored.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.LegionTheme.SlotRule.html">LegionTheme.SlotRule</a></dt>
+      <dd><p>How one catalog slot is dressed in this theme. A negative chance means the built-in value (LegionRecipe.FillChance, LegionRecipe.DyeChance, LegionRecipe.SkinChance).</p>
 </dd>
     </dl>
     <dl class="jumplist">

@@ -16,7 +16,7 @@
         <link rel="prev" href="../reference/api/">
       
       
-        <link rel="next" href="../changelog/">
+        <link rel="next" href="../known-limitations/">
       
       
         
@@ -451,6 +451,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../themes-and-palettes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themed random heroes and dye palettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../custom-actions/" class="md-nav__link">
         
   
@@ -602,6 +630,62 @@
     
   
     Frame sheets and camera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../batch-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch and command-line export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sheet-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Importing frame sheets
   
 
     
@@ -892,6 +976,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../known-limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Known limitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
@@ -988,18 +1100,36 @@
 Use an orthographic camera with <code>LegionPixelCamera</code>, or a camera size that gives an integer pixel scale. Keep sprites on point filtering.</p>
 <p><strong>A part does not show in the editor.</strong>
 Check that the file is in the right <code>Parts/&lt;Slot&gt;/</code> folder of a pack and that its name is not already used (the Console shows a warning), then run <strong>Tools &gt; Pixel Legion Maker &gt; Build Catalog</strong>.</p>
+<p><strong>I cannot find a part.</strong>
+Type into the search field above the part grid; it matches file names, display names and content packs (<a href="../hero-editor/#find-parts">Find parts</a>). The star on a card and the star button next to the search field keep a shortlist (<a href="../hero-editor/#favorites">Favorites</a>).</p>
+<p><strong>Randomize keeps changing a slot I want to keep.</strong>
+Lock the slot with the padlock on its row. Randomize keeps a locked slot's part and dye (<a href="../hero-editor/#slot-locks">Slot locks</a>).</p>
 <p><strong>Heroes face the wrong way.</strong>
 The rig faces left. Set the x scale of the hero root to −1 to face right.</p>
 <p><strong>An attack stays on its last frame.</strong>
 One-shot motions hold their last frame by design. Tick <strong>Return To Idle</strong> on <code>LegionEvents</code>, or play <code>idle</code> from your game code (<a href="../using-heroes/">Heroes in code</a>).</p>
-<p><strong>The editor buttons do not react.</strong>
-The editor adds a UI input module that matches your input settings. If you replaced the EventSystem in the editor scene, keep one in the scene.</p>
+<p><strong>The attack now holds for a moment before the recovery.</strong>
+That is the 1.1.0 impact hold: the contact pose is repeated two frames later, so the hit reads as a three-frame hold. The <code>hit</code> event fires on the same frame as before, so damage timing does not need to change.</p>
+<p><strong>Heroes look different from 1.0, or the sheet is not byte-identical.</strong>
+1.1.0 renders the clean pass by default: clean rotation and, in exports, softened inner outlines (<a href="../sheets-and-camera/#the-clean-pass">The clean pass</a>). Use the batch export's <code>-legionRaw</code> switch or <code>LegionExportQuality.Raw</code> to write the plain frames without the clean pass for a comparison (<a href="../batch-export/#clean-pass-and-legionraw">Clean pass and <code>-legionRaw</code></a>).</p>
+<p><strong>A hero prefab from 1.0 rotates parts coarsely.</strong>
+Heroes saved with 1.0 do not have <code>LegionCleanRotation</code>. Re-save the hero in 1.1, or add the component to the prefab root (<a href="../using-heroes/#clean-rotation-in-game">Clean rotation in game</a>).</p>
+<p><strong>Rotated parts flickered for one frame at the peak of a sway in early 1.1 prototypes.</strong>
+Fixed before release: 1.1.0 ships with hysteresis in the clean rotation, so a part keeps its angle step and pixel until the pose clearly passes the boundary.</p>
+<p><strong>Random heroes changed.</strong>
+Since 1.1.0 random heroes always have eyes (<code>LegionRecipe.FillChance</code> includes <code>Eye = 1</code>). A 1.0 seed that rolled no eyes now gets them; other seeds keep their hero.</p>
+<p><strong>How do I use a theme from code?</strong>
+Load a <code>LegionTheme</code> asset from <code>Generated/Themes/</code> and pass it to <code>LegionRecipe.Random(catalog, theme, random)</code> (<a href="../themes-and-palettes/">Themed random heroes</a>). <code>LegionTheme.CreateDefaults()</code> makes fresh copies of the six built-in themes.</p>
+<p><strong>Where are my saved custom colors?</strong>
+In <code>Units/LegionPalettes.asset</code> in the hero save folder, next to <code>LegionActions.asset</code>. They show as swatches after the dye palettes (<a href="../themes-and-palettes/#saved-dye-palettes">Saved dye palettes</a>).</p>
+<p><strong>Can I use the heroes outside Unity?</strong>
+Yes. <a href="../sheets-and-camera/">Frame sheets</a> are plain PNG files with JSON metadata. <strong>Import Frame Sheet</strong> turns a sheet into animations in another Unity project (<a href="../sheet-import/">Importing frame sheets</a>).</p>
 <p><strong>Does it work with URP?</strong>
 Yes. The dye shader is a plain sprite shader that renders in both the Built-in pipeline and URP, including the 2D renderer. HDRP is not supported.</p>
-<p><strong>Can I use the heroes outside Unity?</strong>
-Yes. <a href="../sheets-and-camera/">Frame sheets</a> are plain PNG files with JSON metadata.</p>
+<p><strong>The editor buttons do not react.</strong>
+The editor adds a UI input module that matches your input settings. If you replaced the EventSystem in the editor scene, keep one in the scene.</p>
 <p><strong>Where do I report a bug?</strong>
-See <a href="../support-license/">Support and licenses</a>.</p>
+See <a href="../support-license/">Support and licenses</a>. Known gaps are listed in <a href="../known-limitations/">Known limitations</a>.</p>
 
 
 
@@ -1052,13 +1182,13 @@ See <a href="../support-license/">Support and licenses</a>.</p>
         
         
           
-          <a href="../changelog/" class="md-footer__link md-footer__link--next" aria-label="Next: Release notes">
+          <a href="../known-limitations/" class="md-footer__link md-footer__link--next" aria-label="Next: Known limitations">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Release notes
+                Known limitations
               </div>
             </div>
             <div class="md-footer__button md-icon">

@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class LegionEditor | Pixel Legion Maker API ">
       
-      <meta name="description" content="Edit screen. It does not use the existing maker screen; the whole screen is built in code. The left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot. UI text is in English. An option is applied with one click, and the first cell &amp;quot;None&amp;quot; removes it. Randomize, undo, hero list and save are in the top bar. For dyeable parts, a row of dye swatches appears above the options (the first cell is the original color). The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.">
+      <meta name="description" content="Edit screen. It does not use the existing maker screen; the whole screen is built in code. The left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot. UI text is in English. An option is applied with one click, and the first cell &amp;quot;None&amp;quot; removes it. Randomize, undo, hero list and save are in the top bar. For dyeable parts, a row of dye swatches appears above the options (the first cell is the original color). The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor. Options can be searched and starred (favorites are kept per project in PlayerPrefs). A slot can be locked so Randomize keeps it, and Randomize can follow a theme (LegionTheme). Custom dye colors can be saved as presets in the save folder (LegionPaletteStore).">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -87,7 +87,9 @@ Class LegionEditor
 The left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot.
 UI text is in English. An option is applied with one click, and the first cell &quot;None&quot; removes it. Randomize, undo, hero list and save are in the top bar.
 For dyeable parts, a row of dye swatches appears above the options (the first cell is the original color).
-The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.</p>
+The preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.
+Options can be searched and starred (favorites are kept per project in PlayerPrefs). A slot can be locked so Randomize keeps it,
+and Randomize can follow a theme (LegionTheme). Custom dye colors can be saved as presets in the save folder (LegionPaletteStore).</p>
 </div>
   <div class="markdown conceptual"></div>
 
@@ -149,6 +151,37 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <h3 id="PixelUnitStudio_LegionEditor_FavoritesKey" data-uid="PixelUnitStudio.LegionEditor.FavoritesKey">
+  FavoritesKey
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>PlayerPrefs key of the starred options (option names, one per line).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string FavoritesKey = &quot;PixelLegionMaker.Favorites&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
   <h3 id="PixelUnitStudio_LegionEditor_catalog" data-uid="PixelUnitStudio.LegionEditor.catalog">
   catalog
   
@@ -167,6 +200,36 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   <h4 class="section">Field Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionEditor_themes" data-uid="PixelUnitStudio.LegionEditor.themes">
+  themes
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public List&lt;LegionTheme&gt; themes</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a>&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -369,6 +432,37 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_FavoritesOnly_" data-uid="PixelUnitStudio.LegionEditor.FavoritesOnly*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_FavoritesOnly" data-uid="PixelUnitStudio.LegionEditor.FavoritesOnly">
+  FavoritesOnly
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool FavoritesOnly { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_LibraryOpen_" data-uid="PixelUnitStudio.LegionEditor.LibraryOpen*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_LibraryOpen" data-uid="PixelUnitStudio.LegionEditor.LibraryOpen">
@@ -431,6 +525,102 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_LockedSlots_" data-uid="PixelUnitStudio.LegionEditor.LockedSlots*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_LockedSlots" data-uid="PixelUnitStudio.LegionEditor.LockedSlots">
+  LockedSlots
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Slots Randomize leaves as they are.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyCollection&lt;string&gt; LockedSlots { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_Palettes_" data-uid="PixelUnitStudio.LegionEditor.Palettes*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_Palettes" data-uid="PixelUnitStudio.LegionEditor.Palettes">
+  Palettes
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Saved dye presets of the save folder (LegionPaletteStore). Null until the first preset is saved.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LegionPaletteStore Palettes { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_SearchText_" data-uid="PixelUnitStudio.LegionEditor.SearchText*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_SearchText" data-uid="PixelUnitStudio.LegionEditor.SearchText">
+  SearchText
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Current option search text.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string SearchText { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_SelectedSlot_" data-uid="PixelUnitStudio.LegionEditor.SelectedSlot*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_SelectedSlot" data-uid="PixelUnitStudio.LegionEditor.SelectedSlot">
@@ -452,6 +642,69 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   <h4 class="section">Property Value</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_Theme_" data-uid="PixelUnitStudio.LegionEditor.Theme*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_Theme" data-uid="PixelUnitStudio.LegionEditor.Theme">
+  Theme
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Theme Randomize follows. Null: any combination.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LegionTheme Theme { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_ThemesOpen_" data-uid="PixelUnitStudio.LegionEditor.ThemesOpen*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_ThemesOpen" data-uid="PixelUnitStudio.LegionEditor.ThemesOpen">
+  ThemesOpen
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ThemesOpen { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
     <dd></dd>
   </dl>
 
@@ -836,6 +1089,78 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_IsFavorite_" data-uid="PixelUnitStudio.LegionEditor.IsFavorite*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_IsFavorite_System_String_" data-uid="PixelUnitStudio.LegionEditor.IsFavorite(System.String)">
+  IsFavorite(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsFavorite(string optionName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>optionName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_IsLocked_" data-uid="PixelUnitStudio.LegionEditor.IsLocked*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_IsLocked_System_String_" data-uid="PixelUnitStudio.LegionEditor.IsLocked(System.String)">
+  IsLocked(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsLocked(string slotName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slotName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_Load_" data-uid="PixelUnitStudio.LegionEditor.Load*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_Load_PixelUnitStudio_LegionUnit_" data-uid="PixelUnitStudio.LegionEditor.Load(PixelUnitStudio.LegionUnit)">
@@ -856,6 +1181,45 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
     <dd></dd>
   </dl>
 
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_MatchesSearch_" data-uid="PixelUnitStudio.LegionEditor.MatchesSearch*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_MatchesSearch_PixelUnitStudio_LegionCatalog_Option_System_String_" data-uid="PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)">
+  MatchesSearch(Option, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Whether an option matches a search text: its file name, card name or content pack contains every word (ignoring case).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool MatchesSearch(LegionCatalog.Option option, string text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>option</code> <a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a>.<a class="xref" href="PixelUnitStudio.LegionCatalog.Option.html">Option</a></dt>
+    <dd></dd>
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
 
 
 
@@ -929,6 +1293,43 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_NextPresetName_" data-uid="PixelUnitStudio.LegionEditor.NextPresetName*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_NextPresetName_PixelUnitStudio_LegionPaletteStore_" data-uid="PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)">
+  NextPresetName(LegionPaletteStore)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>First free &quot;Color N&quot; name of a preset store.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string NextPresetName(LegionPaletteStore store)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>store</code> <a class="xref" href="PixelUnitStudio.LegionPaletteStore.html">LegionPaletteStore</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_OpenActions_" data-uid="PixelUnitStudio.LegionEditor.OpenActions*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_OpenActions" data-uid="PixelUnitStudio.LegionEditor.OpenActions">
@@ -967,6 +1368,33 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
   <div class="codewrapper">
     <pre><code class="lang-csharp hljs">public void OpenLibrary()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_OpenThemes_" data-uid="PixelUnitStudio.LegionEditor.OpenThemes*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_OpenThemes" data-uid="PixelUnitStudio.LegionEditor.OpenThemes">
+  OpenThemes()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Opens and closes the theme list in the right panel.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OpenThemes()</code></pre>
   </div>
 
 
@@ -1037,6 +1465,43 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.collections.generic.list-pixelunitstudio.legionaction--.title">title</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="PixelUnitStudio.LegionAction.html">LegionAction</a>&gt; <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.collections.generic.list-pixelunitstudio.legionaction--.actions">actions</a>)&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_ParseFavorites_" data-uid="PixelUnitStudio.LegionEditor.ParseFavorites*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_ParseFavorites_System_String_" data-uid="PixelUnitStudio.LegionEditor.ParseFavorites(System.String)">
+  ParseFavorites(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the stored favorites text: one option name per line. Blank lines and repeats are ignored.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static HashSet&lt;string&gt; ParseFavorites(string text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset-1">HashSet</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
     <dd></dd>
   </dl>
 
@@ -1157,7 +1622,8 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   
   </h3>
 
-  <div class="markdown level1 summary"><p>Shuffles all slots at once. Slots that can be cleared are sometimes cleared.</p>
+  <div class="markdown level1 summary"><p>Shuffles every unlocked slot at once, in the style of the chosen theme (LegionRecipe.Random, the same rules as at game runtime).
+Locked slots keep their option and dye. Records an undo step.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -1166,6 +1632,38 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   </div>
 
 
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_RemovePreset_" data-uid="PixelUnitStudio.LegionEditor.RemovePreset*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_RemovePreset" data-uid="PixelUnitStudio.LegionEditor.RemovePreset">
+  RemovePreset()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Deletes the preset with the selected slot's custom color. The slot keeps the color. False if there is no such preset.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemovePreset()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
 
 
 
@@ -1197,6 +1695,52 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
     <dd></dd>
   </dl>
 
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_Reroll_" data-uid="PixelUnitStudio.LegionEditor.Reroll*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_Reroll_PixelUnitStudio_LegionCatalog_PixelUnitStudio_LegionTheme_System_Random_PixelUnitStudio_LegionRecipe_System_Collections_Generic_IEnumerable_System_String__" data-uid="PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})">
+  Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>A random combination in the style of a theme (null: any) in which the locked slots keep the option and dye of current.
+The skin is rolled like the other slots.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionRecipe Reroll(LegionCatalog catalog, LegionTheme theme, Random random, LegionRecipe current, IEnumerable&lt;string&gt; locked)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>catalog</code> <a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a></dt>
+    <dd></dd>
+    <dt><code>theme</code> <a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a></dt>
+    <dd></dd>
+    <dt><code>random</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.random">Random</a></dt>
+    <dd></dd>
+    <dt><code>current</code> <a class="xref" href="PixelUnitStudio.LegionRecipe.html">LegionRecipe</a></dt>
+    <dd></dd>
+    <dt><code>locked</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionRecipe.html">LegionRecipe</a></dt>
+    <dd></dd>
+  </dl>
 
 
 
@@ -1271,6 +1815,71 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_SavePreset_" data-uid="PixelUnitStudio.LegionEditor.SavePreset*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_SavePreset" data-uid="PixelUnitStudio.LegionEditor.SavePreset">
+  SavePreset()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Saves the selected slot's custom color as a preset (&quot;Color 1&quot;, &quot;Color 2&quot;, ...). False if the slot has no custom color,
+the color is already saved, or presets cannot be saved (outside the Unity Editor).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool SavePreset()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_Search_" data-uid="PixelUnitStudio.LegionEditor.Search*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_Search_System_String_" data-uid="PixelUnitStudio.LegionEditor.Search(System.String)">
+  Search(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Shows only options whose name, card name or pack contains the text (ignoring case). Empty shows all.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Search(string text)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>text</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_Seek_" data-uid="PixelUnitStudio.LegionEditor.Seek*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_Seek_System_Single_" data-uid="PixelUnitStudio.LegionEditor.Seek(System.Single)">
@@ -1320,6 +1929,38 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>slotName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_SetFavoritesOnly_" data-uid="PixelUnitStudio.LegionEditor.SetFavoritesOnly*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_SetFavoritesOnly_System_Boolean_" data-uid="PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)">
+  SetFavoritesOnly(bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Shows only starred options (and None) in the option grid.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetFavoritesOnly(bool value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
     <dd></dd>
   </dl>
 
@@ -1430,6 +2071,38 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_SetTheme_" data-uid="PixelUnitStudio.LegionEditor.SetTheme*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_SetTheme_PixelUnitStudio_LegionTheme_" data-uid="PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)">
+  SetTheme(LegionTheme)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Chooses the theme Randomize follows (null: any combination).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetTheme(LegionTheme value)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>value</code> <a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_SetZoom_" data-uid="PixelUnitStudio.LegionEditor.SetZoom*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_SetZoom_System_Int32_" data-uid="PixelUnitStudio.LegionEditor.SetZoom(System.Int32)">
@@ -1497,6 +2170,70 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
 
 
 
+  <a id="PixelUnitStudio_LegionEditor_ToggleFavorite_" data-uid="PixelUnitStudio.LegionEditor.ToggleFavorite*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_ToggleFavorite_System_String_" data-uid="PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)">
+  ToggleFavorite(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stars or unstars an option (by option name, so a starred weapon is starred in both hands). Saved in PlayerPrefs at once.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ToggleFavorite(string optionName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>optionName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_ToggleLock_" data-uid="PixelUnitStudio.LegionEditor.ToggleLock*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_ToggleLock_System_String_" data-uid="PixelUnitStudio.LegionEditor.ToggleLock(System.String)">
+  ToggleLock(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Locks or unlocks a slot. Randomize leaves a locked slot (option and dye) as it is.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ToggleLock(string slotName)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>slotName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="PixelUnitStudio_LegionEditor_Undo_" data-uid="PixelUnitStudio.LegionEditor.Undo*"></a>
 
   <h3 id="PixelUnitStudio_LegionEditor_Undo" data-uid="PixelUnitStudio.LegionEditor.Undo">
@@ -1540,6 +2277,43 @@ The preview is rendered 1:1 in pixels by a separate camera and shown scaled up b
   <h4 class="section">Parameters</h4>
   <dl class="parameters">
     <dt><code>option</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionEditor_WriteFavorites_" data-uid="PixelUnitStudio.LegionEditor.WriteFavorites*"></a>
+
+  <h3 id="PixelUnitStudio_LegionEditor_WriteFavorites_System_Collections_Generic_IEnumerable_System_String__" data-uid="PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})">
+  WriteFavorites(IEnumerable&lt;string&gt;)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Writes favorites as text, sorted so the stored value does not change with set order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string WriteFavorites(IEnumerable&lt;string&gt; names)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>names</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1">IEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
     <dd></dd>
   </dl>
 

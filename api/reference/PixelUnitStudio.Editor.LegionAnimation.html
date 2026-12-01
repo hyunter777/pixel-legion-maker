@@ -169,6 +169,36 @@ Class LegionAnimation
 
 
 
+
+  <h3 id="PixelUnitStudio_Editor_LegionAnimation_ExportFolder" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportFolder">
+  ExportFolder
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ExportFolder = &quot;Exports/Heroes&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -272,20 +302,21 @@ Class LegionAnimation
 
   <a id="PixelUnitStudio_Editor_LegionAnimation_ExportSheet_" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportSheet*"></a>
 
-  <h3 id="PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)">
-  ExportSheet(GameObject, string, Dictionary&lt;string, int&gt;, string)
+  <h3 id="PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)">
+  ExportSheet(GameObject, string, Dictionary&lt;string, int&gt;, string, LegionExportOptions)
   
   </h3>
 
   <div class="markdown level1 summary"><p>Renders every motion of the rig prefab frame by frame and saves them as a sheet, one motion per row.
 Given a motionSet (spear, heavy, bow, etc.) it exports that weapon type's motions; left empty it exports the default (sword, axe, blunt) motions.
 Frames are 64×64 by default (origin: horizontal center, ground 2px from the bottom); if big or long weapons have pixels outside that,
-all frames are widened to fit (in steps of 8px horizontally and vertically). The origin is at the same spot in every frame, and size and origin are written to the .json.</p>
+all frames are widened to fit (in steps of 8px horizontally and vertically). The origin is at the same spot in every frame, and size and origin are written to the .json.
+options add the batch export's extras (scale, padding, PNG sequences, GIFs); the defaults write the same sheet PNG and JSON as before.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static string ExportSheet(GameObject prefab, string outputPng, Dictionary&lt;string, int&gt; sortOverrides = null, string motionSet = null)</code></pre>
+    <pre><code class="lang-csharp hljs">public static string ExportSheet(GameObject prefab, string outputPng, Dictionary&lt;string, int&gt; sortOverrides = null, string motionSet = null, LegionExportOptions options = null)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -297,6 +328,126 @@ all frames are widened to fit (in steps of 8px horizontally and vertically). The
     <dt><code>sortOverrides</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
     <dd></dd>
     <dt><code>motionSet</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="PixelUnitStudio.Editor.LegionExportOptions.html">LegionExportOptions</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionAnimation_ExportSheetFromInstance_" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionAnimation_ExportSheetFromInstance_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_" data-uid="PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)">
+  ExportSheetFromInstance(GameObject, string, Dictionary&lt;string, int&gt;, string, LegionExportOptions)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Exports a hero root that is already instantiated, such as one LegionBuilder assembled from a temporary recipe (stripped weapon
+or off-hand). The root is hidden while rendering and left as it was, so the caller still has to destroy it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string ExportSheetFromInstance(GameObject root, string outputPng, Dictionary&lt;string, int&gt; sortOverrides = null, string motionSet = null, LegionExportOptions options = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>root</code> <span class="xref">GameObject</span></dt>
+    <dd></dd>
+    <dt><code>outputPng</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>sortOverrides</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary-2">Dictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>motionSet</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="PixelUnitStudio.Editor.LegionExportOptions.html">LegionExportOptions</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionAnimation_LoadCatalog_" data-uid="PixelUnitStudio.Editor.LegionAnimation.LoadCatalog*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionAnimation_LoadCatalog" data-uid="PixelUnitStudio.Editor.LegionAnimation.LoadCatalog">
+  LoadCatalog()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Loads the built catalog. Throws when Build Catalog has not been run.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionCatalog LoadCatalog()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionAnimation_MotionSetOf_" data-uid="PixelUnitStudio.Editor.LegionAnimation.MotionSetOf*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionAnimation_MotionSetOf_PixelUnitStudio_LegionUnit_PixelUnitStudio_LegionCatalog_" data-uid="PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)">
+  MotionSetOf(LegionUnit, LegionCatalog)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Motion set of a saved hero's back-hand weapon (spear, heavy, bow, ...). Empty for the default (sword) motions, which is also
+what a hero without that weapon, or with a weapon name the catalog does not know, gets.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string MotionSetOf(LegionUnit unit, LegionCatalog catalog)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>unit</code> <a class="xref" href="PixelUnitStudio.LegionUnit.html">LegionUnit</a></dt>
+    <dd></dd>
+    <dt><code>catalog</code> <a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a></dt>
     <dd></dd>
   </dl>
 

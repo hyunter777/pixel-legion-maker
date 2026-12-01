@@ -86,14 +86,56 @@ Classes
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionBatchExport.html">LegionBatchExport</a></dt>
+      <dd><p>Exports saved heroes without opening the editor: for content pipelines and engines that want the motion as files.
+Works from the command line (-executeMethod PixelUnitStudio.Editor.LegionBatchExport.Run) and from the menu item below.
+Command line: -legionOut &lt;dir&gt; -legionHeroes A,B|all -legionFolder &lt;save folder&gt; -legionNoWeapon -legionNoOffHand -legionRaw
+-legionScale 1..4 -legionFormat sheet,frames,gif -legionMotionSet &lt;set|none&gt; -legionPadding &lt;0..64 px&gt;.
+The default render is the 1.1.0 clean pass; -legionRaw writes the plain 1.0 frames instead.
+A hero is exported either from its saved prefab as-is, or - when weapon or off-hand are stripped - assembled again in memory from its
+recipe (the saved prefab and its data are never changed).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="PixelUnitStudio.Editor.LegionCatalogBuilder.html">LegionCatalogBuilder</a></dt>
       <dd><p>Builds the catalog (slots, options, icons, turn art, motion sets) from the art of every content pack in the project (LegionContentPack). The edit screen and save/export use this catalog.
 It used to be an installer that grafted a hero mode into the existing maker scene, but the edit screen now has all of that, so the maker integration was removed.</p>
 </dd>
     </dl>
     <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionDocumentation.html">LegionDocumentation</a></dt>
+      <dd><p>Opens the online manual. The package carries only a short Documentation/Manual.md that links here.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
       <dt><a class="xref" href="PixelUnitStudio.Editor.LegionEditorScene.html">LegionEditorScene</a></dt>
       <dd><p>Builds the edit screen scene. The screen is drawn in code by LegionEditor at play time, so the scene holds only the camera, event system and editor object.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionExportArgs.html">LegionExportArgs</a></dt>
+      <dd><p>Command line arguments of <a class="xref" href="PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Run">Run()</a>: -legionOut &lt;dir&gt;, -legionHeroes A,B|all,
+-legionFolder &lt;save folder&gt;, -legionNoWeapon, -legionNoOffHand, -legionRaw, -legionScale 1..4, -legionFormat sheet,frames,gif,
+-legionMotionSet &lt;set|none&gt; and -legionPadding &lt;px&gt;. Unknown -legion* arguments are an error; Unity's own arguments are ignored.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionExportOptions.html">LegionExportOptions</a></dt>
+      <dd><p>Settings of one batch export. The defaults write exactly the sheet PNG and JSON that Tools &gt; Pixel Legion Maker &gt;
+Export Saved Hero Sheets writes, so an unchanged export stays byte-identical.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionExportResult.html">LegionExportResult</a></dt>
+      <dd><p>Result of a batch export: the sheets that were written and the heroes that failed.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionGif.html">LegionGif</a></dt>
+      <dd><p>GIF89a encoder for the batch export, written here so the package needs no third-party code or image library.
+The palette is built from the frames themselves (one entry is kept for transparency), nothing is dithered, every frame keeps its exact
+colour, the animation loops forever and each frame's delay comes from the motion fps. A GIF holds at most 256 palette entries, so the
+frames may use 255 colours plus transparency; more than that fails with a clear message instead of silently shifting colours.</p>
 </dd>
     </dl>
     <dl class="jumplist">
@@ -105,6 +147,50 @@ It used to be an installer that grafted a hero mode into the existing maker scen
       <dt><a class="xref" href="PixelUnitStudio.Editor.LegionPacks.html">LegionPacks</a></dt>
       <dd><p>Finds the content packs in the project (LegionContentPack) and resolves their folders.
 The base product is one pack; add-ons are more packs in their own folders, read after it.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+      <dd><p>Frame sheet description: the .json that LegionAnimation.ExportSheet writes next to the sheet PNG.
+Frames are frameWidth×frameHeight; the origin is originX px from the left of a frame and the ground is groundPx px from its bottom.
+clips[i].row counts rows from the top of the PNG (row 0 is the top row) and frames run left to right.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheetClip.html">LegionSheetClip</a></dt>
+      <dd><p>One motion of a frame sheet: one row of the PNG.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheetEvent.html">LegionSheetEvent</a></dt>
+      <dd><p>A clip event at a frame index of its motion.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheetImport.html">LegionSheetImport</a></dt>
+      <dd><p>Imports an exported frame sheet (.png + .json) into a project without the hero rig: texture import settings, one sprite per frame,
+an AnimationClip per motion with hit/cast/end events, an AnimatorController with one state per motion (default: idle), and a prefab that has the
+SpriteRenderer, the Animator and LegionSheetEvents (returnToIdle on) ready to drop into a scene.
+Everything is written next to the sheet into &lt;name&gt;_Animations/. Importing again updates the same assets in place: sprite names, clips, the
+controller, the prefab and the settings changed on the prefab keep their IDs, so nothing is duplicated and references survive.
+Use Assets &gt; Pixel Legion Maker &gt; Import Frame Sheet on the .json or the .png (or Import Frame Sheet From File… for a sheet outside the
+project, which is copied into Assets/ first), or call Import / ImportExternal from a build script.
+A looping clip repeats its first frame at the end with a key at the clip length, so the last frame stays on screen for a full 1/fps.
+The clips animate the sprite of the object the Animator drives, so the SpriteRenderer has to be on the Animator's GameObject.</p>
+</dd>
+    </dl>
+    <h3 id="enums">
+Enums
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionExportFormat.html">LegionExportFormat</a></dt>
+      <dd><p>Extra formats the batch export can write next to the sheet. The sheet PNG and its JSON are always written, because the other
+formats are cut from it and the JSON describes the clip layout (rows, frame size, origin, events).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="PixelUnitStudio.Editor.LegionExportQuality.html">LegionExportQuality</a></dt>
+      <dd><p>How the exporter rasterises a hero.</p>
 </dd>
     </dl>
 

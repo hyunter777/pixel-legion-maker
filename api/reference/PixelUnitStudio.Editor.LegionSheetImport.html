@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class LegionSheetImport | Pixel Legion Maker API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class LegionSheetImport | Pixel Legion Maker API ">
+      
+      <meta name="description" content="Imports an exported frame sheet (.png + .json) into a project without the hero rig: texture import settings, one sprite per frame, an AnimationClip per motion with hit/cast/end events, an AnimatorController with one state per motion (default: idle), and a prefab that has the SpriteRenderer, the Animator and LegionSheetEvents (returnToIdle on) ready to drop into a scene. Everything is written next to the sheet into &amp;lt;name&amp;gt;_Animations/. Importing again updates the same assets in place: sprite names, clips, the controller, the prefab and the settings changed on the prefab keep their IDs, so nothing is duplicated and references survive. Use Assets &amp;gt; Pixel Legion Maker &amp;gt; Import Frame Sheet on the .json or the .png (or Import Frame Sheet From File… for a sheet outside the project, which is copied into Assets/ first), or call Import / ImportExternal from a build script. A looping clip repeats its first frame at the end with a key at the clip length, so the last frame stays on screen for a full 1/fps. The clips animate the sprite of the object the Animator drives, so the SpriteRenderer has to be on the Animator&#39;s GameObject.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Pixel Legion Maker API">
+            Pixel Legion Maker API
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="PixelUnitStudio.Editor.LegionSheetImport">
+
+
+
+  <h1 id="PixelUnitStudio_Editor_LegionSheetImport" data-uid="PixelUnitStudio.Editor.LegionSheetImport" class="text-break">
+Class LegionSheetImport  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="PixelUnitStudio.html">PixelUnitStudio</a>.<a class="xref" href="PixelUnitStudio.Editor.html">Editor</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>PixelUnitStudio.Editor.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Imports an exported frame sheet (.png + .json) into a project without the hero rig: texture import settings, one sprite per frame,
+an AnimationClip per motion with hit/cast/end events, an AnimatorController with one state per motion (default: idle), and a prefab that has the
+SpriteRenderer, the Animator and LegionSheetEvents (returnToIdle on) ready to drop into a scene.
+Everything is written next to the sheet into &lt;name&gt;_Animations/. Importing again updates the same assets in place: sprite names, clips, the
+controller, the prefab and the settings changed on the prefab keep their IDs, so nothing is duplicated and references survive.
+Use Assets &gt; Pixel Legion Maker &gt; Import Frame Sheet on the .json or the .png (or Import Frame Sheet From File… for a sheet outside the
+project, which is copied into Assets/ first), or call Import / ImportExternal from a build script.
+A looping clip repeats its first frame at the end with a key at the clip length, so the last frame stays on screen for a full 1/fps.
+The clips animate the sprite of the object the Animator drives, so the SpriteRenderer has to be on the Animator's GameObject.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class LegionSheetImport</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">LegionSheetImport</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_DefaultSheetsFolder" data-uid="PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder">
+  DefaultSheetsFolder
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Folder that sheets imported from outside the project are copied to by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string DefaultSheetsFolder = &quot;Assets/LegionSheets&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnitAtScaleOne" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne">
+  PixelsPerUnitAtScaleOne
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels per unit of a frame sheet at scale 1. The rig uses the same unit, so 1:1 pixel art keeps its size.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int PixelsPerUnitAtScaleOne = 32</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_AnimationsFolderPath_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_AnimationsFolderPath_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)">
+  AnimationsFolderPath(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Folder of the imported animations for a sheet: &lt;name&gt;_Animations next to it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string AnimationsFolderPath(string jsonPath)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jsonPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_ClipLength_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ClipLength*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_ClipLength_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)">
+  ClipLength(LegionSheet, LegionSheetClip)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Length of a clip in seconds. Every frame, including the last one, holds 1/fps.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float ClipLength(LegionSheet sheet, LegionSheetClip clip)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+    <dt><code>clip</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheetClip.html">LegionSheetClip</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_EventTime_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.EventTime*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_EventTime_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_PixelUnitStudio_Editor_LegionSheetEvent_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)">
+  EventTime(LegionSheet, LegionSheetClip, LegionSheetEvent)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Time of a clip event in seconds. The frame is clamped into the clip, so an event past the last frame still gets a valid time.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float EventTime(LegionSheet sheet, LegionSheetClip clip, LegionSheetEvent motionEvent)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+    <dt><code>clip</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheetClip.html">LegionSheetClip</a></dt>
+    <dd></dd>
+    <dt><code>motionEvent</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheetEvent.html">LegionSheetEvent</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_FrameRect_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.FrameRect*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_FrameRect_PixelUnitStudio_Editor_LegionSheet_System_Int32_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)">
+  FrameRect(LegionSheet, int, LegionSheetClip, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Cell of a frame inside the sheet texture, in px from the left and from the bottom of the texture (row 0 is the top row of the PNG).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Rect FrameRect(LegionSheet sheet, int textureHeight, LegionSheetClip clip, int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+    <dt><code>textureHeight</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>clip</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheetClip.html">LegionSheetClip</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Rect</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_Import_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Import*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_Import_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)">
+  Import(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Imports the sheet next to a .json and returns the path of the AnimatorController. Running it again updates the same assets.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string Import(string jsonPath)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jsonPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_ImportExternal_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportExternal*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_ImportExternal_System_String_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)">
+  ImportExternal(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Imports a frame sheet from anywhere on disk, for example straight from the Exports/Heroes folder of another project.
+The .png and the .json are copied into targetAssetsFolder (empty: Assets/LegionSheets/&lt;name&gt;/) and imported from there, so the sheet,
+the sprites, the clips, the controller and the prefab end up inside Assets/ where Unity can use them. pngPath may be either file of the pair.
+Importing the same file again overwrites the copies and updates the assets in place. Returns the path of the AnimatorController.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string ImportExternal(string pngPath, string targetAssetsFolder = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pngPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>targetAssetsFolder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_ImportFromFile_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_ImportFromFile" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile">
+  ImportFromFile()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void ImportFromFile()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_ImportSelected_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportSelected*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_ImportSelected" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ImportSelected">
+  ImportSelected()
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void ImportSelected()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_Parse_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Parse*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_Parse_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)">
+  Parse(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Parses the sheet description. Fills frameWidth/frameHeight from frameSize for sheets written before 1.1.0 and rejects unusable descriptions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionSheet Parse(string json)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>json</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_Pivot_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Pivot*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_Pivot_PixelUnitStudio_Editor_LegionSheet_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)">
+  Pivot(LegionSheet)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pivot of every frame, normalized inside the frame: the origin (originX from the left, groundPx from the bottom).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Vector2 Pivot(LegionSheet sheet)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><span class="xref">Vector2</span></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnit_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnit_PixelUnitStudio_Editor_LegionSheet_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)">
+  PixelsPerUnit(LegionSheet)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels per unit the sprites get. A sheet exported at scale N has N times as many pixels, so this keeps the world size the same.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int PixelsPerUnit(LegionSheet sheet)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_PrefabPath_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PrefabPath*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_PrefabPath_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)">
+  PrefabPath(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Prefab the import generates for a sheet: &lt;name&gt;_Animations/&lt;name&gt;.prefab, ready to drop into a scene.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string PrefabPath(string jsonPath)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jsonPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_PrefabPathFor_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_PrefabPathFor_System_String_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)">
+  PrefabPathFor(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Prefab that importing a sheet file (from anywhere on disk, see ImportExternal) generates at targetAssetsFolder.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string PrefabPathFor(string sourcePath, string targetAssetsFolder = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sourcePath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>targetAssetsFolder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_ReadSheet_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ReadSheet*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_ReadSheet_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)">
+  ReadSheet(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads and checks the sheet description at a project path (e.g. Assets/Sheets/HERO.png's .json).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionSheet ReadSheet(string jsonPath)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>jsonPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_SheetFiles_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SheetFiles*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_SheetFiles_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)">
+  SheetFiles(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The .png and the .json of a frame sheet file (either one of the pair, anywhere on disk).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static (string png, string json) SheetFiles(string path)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt>(<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.png">png</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-system.string,system.string-.json">json</a>)</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_SheetJsonPath_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_SheetJsonPath_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)">
+  SheetJsonPath(string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The .json that belongs to a selected .json or .png path (an empty result when there is none).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string SheetJsonPath(string assetPath)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>assetPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_SpriteName_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SpriteName*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_SpriteName_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)">
+  SpriteName(LegionSheetClip, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Name of the sprite of a frame (&quot;attack_10&quot;). Stable across re-imports, so references to it survive.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string SpriteName(LegionSheetClip clip, int index)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>clip</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheetClip.html">LegionSheetClip</a></dt>
+    <dd></dd>
+    <dt><code>index</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_TargetFolder_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.TargetFolder*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_TargetFolder_System_String_System_String_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)">
+  TargetFolder(string, string)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Folder a sheet imported from outside the project is copied to: targetAssetsFolder, or DefaultSheetsFolder/&lt;name&gt; when it is empty.
+Takes a path from the project root and only accepts Assets/ (and the Assets folder itself).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static string TargetFolder(string sheetName, string targetAssetsFolder)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheetName</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>targetAssetsFolder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionSheetImport_Validate_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Validate*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionSheetImport_Validate_PixelUnitStudio_Editor_LegionSheet_System_Int32_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)">
+  Validate(LegionSheet, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks that every clip fits into the sheet texture. Throws InvalidOperationException naming the first clip that does not.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Validate(LegionSheet sheet, int textureWidth, int textureHeight)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sheet</code> <a class="xref" href="PixelUnitStudio.Editor.LegionSheet.html">LegionSheet</a></dt>
+    <dd></dd>
+    <dt><code>textureWidth</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>textureHeight</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Pixel Legion Maker
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -169,6 +169,37 @@ Class LegionEditorScene
 
 
 
+
+  <h3 id="PixelUnitStudio_Editor_LegionEditorScene_ThemeFolder" data-uid="PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder">
+  ThemeFolder
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Folder of the built-in theme assets (LegionTheme.CreateDefaults).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const string ThemeFolder = &quot;Assets/PixelUnitStudio/Generated/Themes&quot;</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -191,6 +222,39 @@ Class LegionEditorScene
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionEditorScene_BuildThemes_" data-uid="PixelUnitStudio.Editor.LegionEditorScene.BuildThemes*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionEditorScene_BuildThemes" data-uid="PixelUnitStudio.Editor.LegionEditorScene.BuildThemes">
+  BuildThemes()
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Writes the built-in themes as assets in Generated/Themes (Knight.asset, ...) and returns them in LegionTheme.DefaultNames order.
+Existing assets are overwritten in place, so their GUIDs (and scene references) stay.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static List&lt;LegionTheme&gt; BuildThemes()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a>&gt;</dt>
     <dd></dd>
   </dl>
 

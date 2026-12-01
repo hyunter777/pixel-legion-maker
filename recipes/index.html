@@ -451,6 +451,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../themes-and-palettes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themed random heroes and dye palettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../custom-actions/" class="md-nav__link">
         
   
@@ -614,6 +642,62 @@
     
   
     Frame sheets and camera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../batch-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch and command-line export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sheet-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Importing frame sheets
   
 
     
@@ -892,6 +976,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../known-limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Known limitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
@@ -992,7 +1104,7 @@
 <span class="kt">var</span><span class="w"> </span><span class="n">recipe</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LegionRecipe</span><span class="p">.</span><span class="n">Parse</span><span class="p">(</span><span class="n">text</span><span class="p">);</span>
 <span class="k">foreach</span><span class="w"> </span><span class="p">(</span><span class="kt">var</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="n">recipe</span><span class="p">.</span><span class="n">Missing</span><span class="p">(</span><span class="n">catalog</span><span class="p">))</span><span class="w"> </span><span class="n">Debug</span><span class="p">.</span><span class="n">LogWarning</span><span class="p">(</span><span class="n">name</span><span class="p">);</span>
 <span class="kt">var</span><span class="w"> </span><span class="n">hero</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">LegionBuilder</span><span class="p">.</span><span class="n">Create</span><span class="p">(</span><span class="n">catalog</span><span class="p">,</span><span class="w"> </span><span class="n">recipe</span><span class="p">,</span><span class="w"> </span><span class="n">parent</span><span class="p">);</span>
-<span class="n">hero</span><span class="p">.</span><span class="n">Play</span><span class="p">(</span><span class="s">"attack"</span><span class="p">);</span>
+<span class="n">hero</span><span class="p">.</span><span class="n">Play</span><span class="p">(</span><span class="s">"attack"</span><span class="p">);</span><span class="w">                    </span><span class="c1">// or running_v2, defend, dodge, victory, ...</span>
 <span class="n">hero</span><span class="p">.</span><span class="n">Choose</span><span class="p">(</span><span class="s">"Helmet"</span><span class="p">,</span><span class="w"> </span><span class="s">"helmet_brim"</span><span class="p">);</span><span class="w">   </span><span class="c1">// swap a part (null clears the slot)</span>
 <span class="n">hero</span><span class="p">.</span><span class="n">Dye</span><span class="p">(</span><span class="s">"Cloth"</span><span class="p">,</span><span class="w"> </span><span class="s">"azure"</span><span class="p">);</span><span class="w">             </span><span class="c1">// dye a slot (null restores the original colors)</span>
 <span class="n">hero</span><span class="p">.</span><span class="n">Dye</span><span class="p">(</span><span class="s">"Hair"</span><span class="p">,</span><span class="w"> </span><span class="s">"#3A7BD5"</span><span class="p">);</span><span class="w">            </span><span class="c1">// any color as #RRGGBB</span>
@@ -1002,7 +1114,9 @@
 <ul>
 <li>Slots you leave out are empty, or use their default part.</li>
 <li><code>Skin=&lt;tone&gt;</code> sets the skin tone, and a dye can be a palette name or <code>#RRGGBB</code>, for example <code>Hair=hair_bun:#3A7BD5 Skin=tan</code>.</li>
-<li><code>LegionRecipe.Random(catalog, new System.Random(seed))</code> returns the same hero for the same seed.</li>
+<li><code>LegionRecipe.Random(catalog, new System.Random(seed))</code> returns the same hero for the same seed. Since 1.1.0 a random recipe always has eyes (<code>LegionRecipe.FillChance</code> includes <code>Eye = 1</code>), so only the 1.0 seeds that rolled no eyes give a different hero; the rest keep theirs.</li>
+<li><code>LegionRecipe.Random(catalog, theme, new System.Random(seed))</code> rolls in the style of a <a href="../themes-and-palettes/">theme</a>, for example a knight or an undead hero.</li>
+<li>Every motion plays from a recipe hero, including <code>defend</code>, <code>dodge</code> and <code>victory</code> (<a href="../using-heroes/#motions">Motions</a>).</li>
 <li><code>LegionRecipe.From(unit)</code> and <code>LegionRecipe.From(builder)</code> turn a saved prefab or a live hero back into a recipe (<code>ToString()</code>).</li>
 <li>The <strong>Copy</strong> button in the editor gives you the recipe of the current hero.</li>
 </ul>

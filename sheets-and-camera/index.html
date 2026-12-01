@@ -16,7 +16,7 @@
         <link rel="prev" href="../recipes/">
       
       
-        <link rel="next" href="../custom-art/">
+        <link rel="next" href="../batch-export/">
       
       
         
@@ -451,6 +451,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../themes-and-palettes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Themed random heroes and dye palettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../custom-actions/" class="md-nav__link">
         
   
@@ -667,6 +695,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-clean-pass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The clean pass
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pixel-perfect-camera" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -681,6 +720,62 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../batch-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Batch and command-line export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sheet-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Importing frame sheets
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -951,6 +1046,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../known-limitations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Known limitations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../changelog/" class="md-nav__link">
         
   
@@ -1045,6 +1168,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-clean-pass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The clean pass
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#pixel-perfect-camera" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1074,12 +1208,24 @@
 
 <h1 id="frame-sheets-and-camera">Frame sheets and camera<a class="headerlink" href="#frame-sheets-and-camera" title="Permanent link">&para;</a></h1>
 <h2 id="frame-sheet-export">Frame sheet export<a class="headerlink" href="#frame-sheet-export" title="Permanent link">&para;</a></h2>
-<p><strong>Export</strong> in the editor, or <strong>Tools &gt; Pixel Legion Maker &gt; Export Saved Hero Sheets</strong>, writes <code>Exports/Heroes/HERO_&lt;NAME&gt;.png</code> and a <code>.json</code> file next to it, in the project folder (outside <code>Assets</code>).</p>
+<p><strong>Export</strong> in the editor, or <strong>Tools &gt; Pixel Legion Maker &gt; Export Saved Heroes (Batch)…</strong>, writes <code>Exports/Heroes/HERO_&lt;NAME&gt;.png</code> and a <code>.json</code> file next to it, in the project folder (outside <code>Assets</code>).</p>
 <ul>
 <li>One row per motion, one column per frame, at 1:1 pixel size. Frames grow to fit large weapons.</li>
-<li>The JSON lists <code>fps</code>, <code>frameWidth</code>, <code>frameHeight</code>, the foot origin (<code>originX</code> from the left, <code>groundPx</code> from the bottom) and <code>clips</code> (name, row, frame count, loop, and <code>events</code> with the <code>hit</code>, <code>cast</code> and <code>end</code> frames).</li>
+<li>The JSON lists <code>fps</code>, <code>frameWidth</code>, <code>frameHeight</code>, the foot origin (<code>originX</code> from the left, <code>groundPx</code> from the bottom) and <code>clips</code> (name, row, frame count, loop, and <code>events</code> with the <code>hit</code>, <code>cast</code> and <code>end</code> frames). The format is unchanged from 1.0; only a batch export at a scale above 1 adds <code>"scale"</code>.</li>
+<li>Since 1.1.0 the sheet is rendered with the clean pass (<a href="#the-clean-pass">The clean pass</a>). Every weapon style has 16 motions, so a 1.1 sheet has 16 rows; the new <code>running_v2</code> is the last row.</li>
 </ul>
-<p>The sheets do not depend on Unity, so you can use them in other engines or tools.</p>
+<p>The sheets do not depend on Unity, so you can use them in other engines or tools. <a href="../batch-export/">Batch and command-line export</a> adds PNG sequences, GIFs, scaling, padding and weapon stripping to the same render.</p>
+<h2 id="the-clean-pass">The clean pass<a class="headerlink" href="#the-clean-pass" title="Permanent link">&para;</a></h2>
+<p>The 1.1.0 frames are not a plain rig screenshot. The exporter (and the live rig, for the rotation part) draws heroes the way a hand-made sprite would:</p>
+<p><img alt="Plain rotation above, the 1.1 clean pass below" src="../assets/images/clean-pass.png" /></p>
+<ul>
+<li><strong>Clean rotation.</strong> A body part that turns is drawn from art pre-rotated at 15° steps, not from one sprite rotated on the GPU. The rotated art is built with RotSprite: the part is enlarged 8× with Scale2x, rotated with nearest sampling about its pivot and sampled back at 1×. Only colors of the source are used, so dyes still match. The art is then held upright on screen and snapped to whole pixels, and small leftover steps are tidied: corner pixels of L-shaped lines, 1 px bumps on flat edges, and 1 px holes and shallow dents. Quarter turns are exact and skip the tidy step.</li>
+<li><strong>Upright core.</strong> Head, torso, pelvis and back stay upright within 20°, so breathing, steps and small swings do not wobble the body. Angle steps and pixel positions have a little hysteresis (1.5° and 0.1 px), so a pose that only touches a rounding boundary for one frame does not flicker.</li>
+<li><strong>Selective outline (export only).</strong> Where one part lies over another, the outline inside the silhouette takes a 40 % mix from ink toward that part's own darkest tone instead of pure black, which removes the "double outline" look at the overlap. The outer silhouette keeps its ink, eyes keep their own outline, and parts with fewer than 12 pixels keep their outline so studs and marks stay readable. This is applied only in exports; the live rig keeps black inner contours.</li>
+<li><strong>Cleaner part art.</strong> The parts, weapons and the base body went through a one-pixel outline pass in 1.1.0, and the pre-rotated weapon turns were regenerated from the cleaned weapons, so 1.0 sheets and 1.1 sheets differ in pixels even before the two drawing passes.</li>
+</ul>
+<p>Weapons that carry their own pre-rotated turn art use that art, so the clean rotation leaves them to it. A part whose angle is 0 and already on the pixel grid is drawn by its normal renderer.</p>
+<p>Because the pixels change, a 1.1 export of an old hero is not byte-identical to its 1.0 sheet. To compare, write the plain frames without the clean pass with the batch export's <code>-legionRaw</code> switch or <code>LegionExportQuality.Raw</code> (<a href="../batch-export/#clean-pass-and-legionraw">Clean pass and <code>-legionRaw</code></a>).</p>
 <h2 id="pixel-perfect-camera">Pixel-perfect camera<a class="headerlink" href="#pixel-perfect-camera" title="Permanent link">&para;</a></h2>
 <p>Add <strong>LegionPixelCamera</strong> to an orthographic camera.</p>
 <table>
@@ -1157,13 +1303,13 @@
         
         
           
-          <a href="../custom-art/" class="md-footer__link md-footer__link--next" aria-label="Next: Your own parts and weapons">
+          <a href="../batch-export/" class="md-footer__link md-footer__link--next" aria-label="Next: Batch and command-line export">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Your own parts and weapons
+                Batch and command-line export
               </div>
             </div>
             <div class="md-footer__button md-icon">

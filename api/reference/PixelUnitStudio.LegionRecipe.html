@@ -613,6 +613,49 @@ The skin color is written like &quot;Skin=orc&quot; (LegionDye.Skins). If not wr
 
   <a id="PixelUnitStudio_LegionRecipe_Random_" data-uid="PixelUnitStudio.LegionRecipe.Random*"></a>
 
+  <h3 id="PixelUnitStudio_LegionRecipe_Random_PixelUnitStudio_LegionCatalog_PixelUnitStudio_LegionTheme_System_Random_" data-uid="PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)">
+  Random(LegionCatalog, LegionTheme, Random)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Builds a random combination in the style of a theme (LegionTheme): only the options, dyes and skins the theme lists, with its fill chances.
+Names that the catalog or the dye lists do not have are skipped, so the result is always a usable combination.
+A null theme gives the same result as Random(catalog, random). The off hand still takes only one-handed weapons and shields, as in Random.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static LegionRecipe Random(LegionCatalog catalog, LegionTheme theme, Random random)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>catalog</code> <a class="xref" href="PixelUnitStudio.LegionCatalog.html">LegionCatalog</a></dt>
+    <dd></dd>
+    <dt><code>theme</code> <a class="xref" href="PixelUnitStudio.LegionTheme.html">LegionTheme</a></dt>
+    <dd></dd>
+    <dt><code>random</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.random">Random</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="PixelUnitStudio.LegionRecipe.html">LegionRecipe</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionRecipe_Random_" data-uid="PixelUnitStudio.LegionRecipe.Random*"></a>
+
   <h3 id="PixelUnitStudio_LegionRecipe_Random_PixelUnitStudio_LegionCatalog_System_Random_" data-uid="PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,System.Random)">
   Random(LegionCatalog, Random)
   

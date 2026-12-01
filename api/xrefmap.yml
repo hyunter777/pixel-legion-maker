@@ -37,6 +37,12 @@ references:
   commentId: F:PixelUnitStudio.Editor.LegionAnimation.ControllerPath
   fullName: PixelUnitStudio.Editor.LegionAnimation.ControllerPath
   nameWithType: LegionAnimation.ControllerPath
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  name: ExportFolder
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportFolder
+  commentId: F:PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportFolder
+  nameWithType: LegionAnimation.ExportFolder
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit,System.String)
   name: ExportHero(LegionUnit, string)
   href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportHero_PixelUnitStudio_LegionUnit_System_String_
@@ -64,21 +70,144 @@ references:
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
   fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes
   nameWithType: LegionAnimation.ExportSavedHeroes
-- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
-  name: ExportSheet(GameObject, string, Dictionary<string, int>, string)
-  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_
-  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String)
-  name.vb: ExportSheet(GameObject, String, Dictionary(Of String, Integer), String)
-  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, string, System.Collections.Generic.Dictionary<string, int>, string)
-  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, String, System.Collections.Generic.Dictionary(Of String, Integer), String)
-  nameWithType: LegionAnimation.ExportSheet(GameObject, string, Dictionary<string, int>, string)
-  nameWithType.vb: LegionAnimation.ExportSheet(GameObject, String, Dictionary(Of String, Integer), String)
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  name: ExportSheet(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheet_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: ExportSheet(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, string, System.Collections.Generic.Dictionary<string, int>, string, PixelUnitStudio.Editor.LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportSheet(UnityEngine.GameObject, String, System.Collections.Generic.Dictionary(Of String, Integer), String, PixelUnitStudio.Editor.LegionExportOptions)
+  nameWithType: LegionAnimation.ExportSheet(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  nameWithType.vb: LegionAnimation.ExportSheet(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
 - uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheet*
   name: ExportSheet
   href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheet_
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSheet
   fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheet
   nameWithType: LegionAnimation.ExportSheet
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  name: ExportSheetFromInstance(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheetFromInstance_UnityEngine_GameObject_System_String_System_Collections_Generic_Dictionary_System_String_System_Int32__System_String_PixelUnitStudio_Editor_LegionExportOptions_
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject,System.String,System.Collections.Generic.Dictionary{System.String,System.Int32},System.String,PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: ExportSheetFromInstance(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject, string, System.Collections.Generic.Dictionary<string, int>, string, PixelUnitStudio.Editor.LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance(UnityEngine.GameObject, String, System.Collections.Generic.Dictionary(Of String, Integer), String, PixelUnitStudio.Editor.LegionExportOptions)
+  nameWithType: LegionAnimation.ExportSheetFromInstance(GameObject, string, Dictionary<string, int>, string, LegionExportOptions)
+  nameWithType.vb: LegionAnimation.ExportSheetFromInstance(GameObject, String, Dictionary(Of String, Integer), String, LegionExportOptions)
+- uid: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance*
+  name: ExportSheetFromInstance
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ExportSheetFromInstance_
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ExportSheetFromInstance
+  nameWithType: LegionAnimation.ExportSheetFromInstance
+- uid: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  name: LoadCatalog()
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_LoadCatalog
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  fullName: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog()
+  nameWithType: LegionAnimation.LoadCatalog()
+- uid: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog*
+  name: LoadCatalog
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_LoadCatalog_
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  fullName: PixelUnitStudio.Editor.LegionAnimation.LoadCatalog
+  nameWithType: LegionAnimation.LoadCatalog
+- uid: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
+  name: MotionSetOf(LegionUnit, LegionCatalog)
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_MotionSetOf_PixelUnitStudio_LegionUnit_PixelUnitStudio_LegionCatalog_
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf(PixelUnitStudio.LegionUnit, PixelUnitStudio.LegionCatalog)
+  nameWithType: LegionAnimation.MotionSetOf(LegionUnit, LegionCatalog)
+- uid: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf*
+  name: MotionSetOf
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_MotionSetOf_
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.MotionSetOf
+  fullName: PixelUnitStudio.Editor.LegionAnimation.MotionSetOf
+  nameWithType: LegionAnimation.MotionSetOf
+- uid: PixelUnitStudio.Editor.LegionBatchExport
+  name: LegionBatchExport
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html
+  commentId: T:PixelUnitStudio.Editor.LegionBatchExport
+  fullName: PixelUnitStudio.Editor.LegionBatchExport
+  nameWithType: LegionBatchExport
+- uid: PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  name: CodeOf(LegionUnit)
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_CodeOf_PixelUnitStudio_LegionUnit_
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.CodeOf(PixelUnitStudio.LegionUnit)
+  nameWithType: LegionBatchExport.CodeOf(LegionUnit)
+- uid: PixelUnitStudio.Editor.LegionBatchExport.CodeOf*
+  name: CodeOf
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_CodeOf_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.CodeOf
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.CodeOf
+  nameWithType: LegionBatchExport.CodeOf
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  name: Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_System_Collections_Generic_IEnumerable_PixelUnitStudio_LegionUnit__PixelUnitStudio_Editor_LegionExportOptions_
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable{PixelUnitStudio.LegionUnit},PixelUnitStudio.Editor.LegionExportOptions)
+  name.vb: Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable<PixelUnitStudio.LegionUnit>, PixelUnitStudio.Editor.LegionExportOptions)
+  fullName.vb: PixelUnitStudio.Editor.LegionBatchExport.Export(System.Collections.Generic.IEnumerable(Of PixelUnitStudio.LegionUnit), PixelUnitStudio.Editor.LegionExportOptions)
+  nameWithType: LegionBatchExport.Export(IEnumerable<LegionUnit>, LegionExportOptions)
+  nameWithType.vb: LegionBatchExport.Export(IEnumerable(Of LegionUnit), LegionExportOptions)
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Export*
+  name: Export
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Export_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Export
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Export
+  nameWithType: LegionBatchExport.Export
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  name: ExportHero(LegionUnit, LegionCatalog, LegionExportOptions)
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportHero_PixelUnitStudio_LegionUnit_PixelUnitStudio_LegionCatalog_PixelUnitStudio_Editor_LegionExportOptions_
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit,PixelUnitStudio.LegionCatalog,PixelUnitStudio.Editor.LegionExportOptions)
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportHero(PixelUnitStudio.LegionUnit, PixelUnitStudio.LegionCatalog, PixelUnitStudio.Editor.LegionExportOptions)
+  nameWithType: LegionBatchExport.ExportHero(LegionUnit, LegionCatalog, LegionExportOptions)
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportHero*
+  name: ExportHero
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportHero_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.ExportHero
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportHero
+  nameWithType: LegionBatchExport.ExportHero
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  name: ExportSavedHeroesFromMenu()
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportSavedHeroesFromMenu
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu()
+  nameWithType: LegionBatchExport.ExportSavedHeroesFromMenu()
+- uid: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu*
+  name: ExportSavedHeroesFromMenu
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_ExportSavedHeroesFromMenu_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.ExportSavedHeroesFromMenu
+  nameWithType: LegionBatchExport.ExportSavedHeroesFromMenu
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Run
+  name: Run()
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Run
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Run
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Run()
+  nameWithType: LegionBatchExport.Run()
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Run*
+  name: Run
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Run_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Run
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Run
+  nameWithType: LegionBatchExport.Run
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  name: Select(string, IReadOnlyList<string>, out List<string>)
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Select_System_String_System_Collections_Generic_IReadOnlyList_System_String__System_Collections_Generic_List_System_String___
+  commentId: M:PixelUnitStudio.Editor.LegionBatchExport.Select(System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Collections.Generic.List{System.String}@)
+  name.vb: Select(String, IReadOnlyList(Of String), List(Of String))
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Select(string, System.Collections.Generic.IReadOnlyList<string>, out System.Collections.Generic.List<string>)
+  fullName.vb: PixelUnitStudio.Editor.LegionBatchExport.Select(String, System.Collections.Generic.IReadOnlyList(Of String), System.Collections.Generic.List(Of String))
+  nameWithType: LegionBatchExport.Select(string, IReadOnlyList<string>, out List<string>)
+  nameWithType.vb: LegionBatchExport.Select(String, IReadOnlyList(Of String), List(Of String))
+- uid: PixelUnitStudio.Editor.LegionBatchExport.Select*
+  name: Select
+  href: reference/PixelUnitStudio.Editor.LegionBatchExport.html#PixelUnitStudio_Editor_LegionBatchExport_Select_
+  commentId: Overload:PixelUnitStudio.Editor.LegionBatchExport.Select
+  fullName: PixelUnitStudio.Editor.LegionBatchExport.Select
+  nameWithType: LegionBatchExport.Select
 - uid: PixelUnitStudio.Editor.LegionCatalogBuilder
   name: LegionCatalogBuilder
   href: reference/PixelUnitStudio.Editor.LegionCatalogBuilder.html
@@ -139,6 +268,36 @@ references:
   commentId: Overload:PixelUnitStudio.Editor.LegionCatalogBuilder.OffHandHold
   fullName: PixelUnitStudio.Editor.LegionCatalogBuilder.OffHandHold
   nameWithType: LegionCatalogBuilder.OffHandHold
+- uid: PixelUnitStudio.Editor.LegionDocumentation
+  name: LegionDocumentation
+  href: reference/PixelUnitStudio.Editor.LegionDocumentation.html
+  commentId: T:PixelUnitStudio.Editor.LegionDocumentation
+  fullName: PixelUnitStudio.Editor.LegionDocumentation
+  nameWithType: LegionDocumentation
+- uid: PixelUnitStudio.Editor.LegionDocumentation.ApiUrl
+  name: ApiUrl
+  href: reference/PixelUnitStudio.Editor.LegionDocumentation.html#PixelUnitStudio_Editor_LegionDocumentation_ApiUrl
+  commentId: F:PixelUnitStudio.Editor.LegionDocumentation.ApiUrl
+  fullName: PixelUnitStudio.Editor.LegionDocumentation.ApiUrl
+  nameWithType: LegionDocumentation.ApiUrl
+- uid: PixelUnitStudio.Editor.LegionDocumentation.Open
+  name: Open()
+  href: reference/PixelUnitStudio.Editor.LegionDocumentation.html#PixelUnitStudio_Editor_LegionDocumentation_Open
+  commentId: M:PixelUnitStudio.Editor.LegionDocumentation.Open
+  fullName: PixelUnitStudio.Editor.LegionDocumentation.Open()
+  nameWithType: LegionDocumentation.Open()
+- uid: PixelUnitStudio.Editor.LegionDocumentation.Open*
+  name: Open
+  href: reference/PixelUnitStudio.Editor.LegionDocumentation.html#PixelUnitStudio_Editor_LegionDocumentation_Open_
+  commentId: Overload:PixelUnitStudio.Editor.LegionDocumentation.Open
+  fullName: PixelUnitStudio.Editor.LegionDocumentation.Open
+  nameWithType: LegionDocumentation.Open
+- uid: PixelUnitStudio.Editor.LegionDocumentation.Url
+  name: Url
+  href: reference/PixelUnitStudio.Editor.LegionDocumentation.html#PixelUnitStudio_Editor_LegionDocumentation_Url
+  commentId: F:PixelUnitStudio.Editor.LegionDocumentation.Url
+  fullName: PixelUnitStudio.Editor.LegionDocumentation.Url
+  nameWithType: LegionDocumentation.Url
 - uid: PixelUnitStudio.Editor.LegionEditorScene
   name: LegionEditorScene
   href: reference/PixelUnitStudio.Editor.LegionEditorScene.html
@@ -157,6 +316,18 @@ references:
   commentId: Overload:PixelUnitStudio.Editor.LegionEditorScene.Build
   fullName: PixelUnitStudio.Editor.LegionEditorScene.Build
   nameWithType: LegionEditorScene.Build
+- uid: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  name: BuildThemes()
+  href: reference/PixelUnitStudio.Editor.LegionEditorScene.html#PixelUnitStudio_Editor_LegionEditorScene_BuildThemes
+  commentId: M:PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes()
+  nameWithType: LegionEditorScene.BuildThemes()
+- uid: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes*
+  name: BuildThemes
+  href: reference/PixelUnitStudio.Editor.LegionEditorScene.html#PixelUnitStudio_Editor_LegionEditorScene_BuildThemes_
+  commentId: Overload:PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.BuildThemes
+  nameWithType: LegionEditorScene.BuildThemes
 - uid: PixelUnitStudio.Editor.LegionEditorScene.Open
   name: Open()
   href: reference/PixelUnitStudio.Editor.LegionEditorScene.html#PixelUnitStudio_Editor_LegionEditorScene_Open
@@ -199,6 +370,414 @@ references:
   commentId: F:PixelUnitStudio.Editor.LegionEditorScene.ScenePath
   fullName: PixelUnitStudio.Editor.LegionEditorScene.ScenePath
   nameWithType: LegionEditorScene.ScenePath
+- uid: PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  name: ThemeFolder
+  href: reference/PixelUnitStudio.Editor.LegionEditorScene.html#PixelUnitStudio_Editor_LegionEditorScene_ThemeFolder
+  commentId: F:PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  fullName: PixelUnitStudio.Editor.LegionEditorScene.ThemeFolder
+  nameWithType: LegionEditorScene.ThemeFolder
+- uid: PixelUnitStudio.Editor.LegionExportArgs
+  name: LegionExportArgs
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html
+  commentId: T:PixelUnitStudio.Editor.LegionExportArgs
+  fullName: PixelUnitStudio.Editor.LegionExportArgs
+  nameWithType: LegionExportArgs
+- uid: PixelUnitStudio.Editor.LegionExportArgs.#ctor
+  name: LegionExportArgs()
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionExportArgs.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.LegionExportArgs()
+  fullName.vb: PixelUnitStudio.Editor.LegionExportArgs.New()
+  nameWithType: LegionExportArgs.LegionExportArgs()
+  nameWithType.vb: LegionExportArgs.New()
+- uid: PixelUnitStudio.Editor.LegionExportArgs.#ctor*
+  name: LegionExportArgs
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportArgs.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.LegionExportArgs
+  fullName.vb: PixelUnitStudio.Editor.LegionExportArgs.New
+  nameWithType: LegionExportArgs.LegionExportArgs
+  nameWithType.vb: LegionExportArgs.New
+- uid: PixelUnitStudio.Editor.LegionExportArgs.Parse(System.Collections.Generic.IReadOnlyList{System.String})
+  name: Parse(IReadOnlyList<string>)
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs_Parse_System_Collections_Generic_IReadOnlyList_System_String__
+  commentId: M:PixelUnitStudio.Editor.LegionExportArgs.Parse(System.Collections.Generic.IReadOnlyList{System.String})
+  name.vb: Parse(IReadOnlyList(Of String))
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.Parse(System.Collections.Generic.IReadOnlyList<string>)
+  fullName.vb: PixelUnitStudio.Editor.LegionExportArgs.Parse(System.Collections.Generic.IReadOnlyList(Of String))
+  nameWithType: LegionExportArgs.Parse(IReadOnlyList<string>)
+  nameWithType.vb: LegionExportArgs.Parse(IReadOnlyList(Of String))
+- uid: PixelUnitStudio.Editor.LegionExportArgs.Parse*
+  name: Parse
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs_Parse_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportArgs.Parse
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.Parse
+  nameWithType: LegionExportArgs.Parse
+- uid: PixelUnitStudio.Editor.LegionExportArgs.folder
+  name: folder
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs_folder
+  commentId: F:PixelUnitStudio.Editor.LegionExportArgs.folder
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.folder
+  nameWithType: LegionExportArgs.folder
+- uid: PixelUnitStudio.Editor.LegionExportArgs.heroes
+  name: heroes
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs_heroes
+  commentId: F:PixelUnitStudio.Editor.LegionExportArgs.heroes
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.heroes
+  nameWithType: LegionExportArgs.heroes
+- uid: PixelUnitStudio.Editor.LegionExportArgs.options
+  name: options
+  href: reference/PixelUnitStudio.Editor.LegionExportArgs.html#PixelUnitStudio_Editor_LegionExportArgs_options
+  commentId: F:PixelUnitStudio.Editor.LegionExportArgs.options
+  fullName: PixelUnitStudio.Editor.LegionExportArgs.options
+  nameWithType: LegionExportArgs.options
+- uid: PixelUnitStudio.Editor.LegionExportFormat
+  name: LegionExportFormat
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html
+  commentId: T:PixelUnitStudio.Editor.LegionExportFormat
+  fullName: PixelUnitStudio.Editor.LegionExportFormat
+  nameWithType: LegionExportFormat
+- uid: PixelUnitStudio.Editor.LegionExportFormat.All
+  name: All
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html#PixelUnitStudio_Editor_LegionExportFormat_All
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.All
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.All
+  nameWithType: LegionExportFormat.All
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Frames
+  name: Frames
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html#PixelUnitStudio_Editor_LegionExportFormat_Frames
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Frames
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Frames
+  nameWithType: LegionExportFormat.Frames
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Gif
+  name: Gif
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html#PixelUnitStudio_Editor_LegionExportFormat_Gif
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Gif
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Gif
+  nameWithType: LegionExportFormat.Gif
+- uid: PixelUnitStudio.Editor.LegionExportFormat.None
+  name: None
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html#PixelUnitStudio_Editor_LegionExportFormat_None
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.None
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.None
+  nameWithType: LegionExportFormat.None
+- uid: PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  name: Sheet
+  href: reference/PixelUnitStudio.Editor.LegionExportFormat.html#PixelUnitStudio_Editor_LegionExportFormat_Sheet
+  commentId: F:PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  fullName: PixelUnitStudio.Editor.LegionExportFormat.Sheet
+  nameWithType: LegionExportFormat.Sheet
+- uid: PixelUnitStudio.Editor.LegionExportOptions
+  name: LegionExportOptions
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html
+  commentId: T:PixelUnitStudio.Editor.LegionExportOptions
+  fullName: PixelUnitStudio.Editor.LegionExportOptions
+  nameWithType: LegionExportOptions
+- uid: PixelUnitStudio.Editor.LegionExportOptions.#ctor
+  name: LegionExportOptions()
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.LegionExportOptions()
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.New()
+  nameWithType: LegionExportOptions.LegionExportOptions()
+  nameWithType.vb: LegionExportOptions.New()
+- uid: PixelUnitStudio.Editor.LegionExportOptions.#ctor*
+  name: LegionExportOptions
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.LegionExportOptions
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.New
+  nameWithType: LegionExportOptions.LegionExportOptions
+  nameWithType.vb: LegionExportOptions.New
+- uid: PixelUnitStudio.Editor.LegionExportOptions.FormatNames
+  name: FormatNames()
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_FormatNames
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.FormatNames
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.FormatNames()
+  nameWithType: LegionExportOptions.FormatNames()
+- uid: PixelUnitStudio.Editor.LegionExportOptions.FormatNames*
+  name: FormatNames
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_FormatNames_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.FormatNames
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.FormatNames
+  nameWithType: LegionExportOptions.FormatNames
+- uid: PixelUnitStudio.Editor.LegionExportOptions.MaxPadding
+  name: MaxPadding
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_MaxPadding
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.MaxPadding
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.MaxPadding
+  nameWithType: LegionExportOptions.MaxPadding
+- uid: PixelUnitStudio.Editor.LegionExportOptions.MaxScale
+  name: MaxScale
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_MaxScale
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.MaxScale
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.MaxScale
+  nameWithType: LegionExportOptions.MaxScale
+- uid: PixelUnitStudio.Editor.LegionExportOptions.MinScale
+  name: MinScale
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_MinScale
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.MinScale
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.MinScale
+  nameWithType: LegionExportOptions.MinScale
+- uid: PixelUnitStudio.Editor.LegionExportOptions.ParseFormats(System.String)
+  name: ParseFormats(string)
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_ParseFormats_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.ParseFormats(System.String)
+  name.vb: ParseFormats(String)
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.ParseFormats(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.ParseFormats(String)
+  nameWithType: LegionExportOptions.ParseFormats(string)
+  nameWithType.vb: LegionExportOptions.ParseFormats(String)
+- uid: PixelUnitStudio.Editor.LegionExportOptions.ParseFormats*
+  name: ParseFormats
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_ParseFormats_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.ParseFormats
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.ParseFormats
+  nameWithType: LegionExportOptions.ParseFormats
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Scale(UnityEngine.Color32[],System.Int32,System.Int32)
+  name: Scale(Color32[], int, int)
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Scale_UnityEngine_Color32___System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.Scale(UnityEngine.Color32[],System.Int32,System.Int32)
+  name.vb: Scale(Color32(), Integer, Integer)
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Scale(UnityEngine.Color32[], int, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.Scale(UnityEngine.Color32(), Integer, Integer)
+  nameWithType: LegionExportOptions.Scale(Color32[], int, int)
+  nameWithType.vb: LegionExportOptions.Scale(Color32(), Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Scale*
+  name: Scale
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Scale_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.Scale
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Scale
+  nameWithType: LegionExportOptions.Scale
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Scaled(System.Int32)
+  name: Scaled(int)
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Scaled_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.Scaled(System.Int32)
+  name.vb: Scaled(Integer)
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Scaled(int)
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.Scaled(Integer)
+  nameWithType: LegionExportOptions.Scaled(int)
+  nameWithType.vb: LegionExportOptions.Scaled(Integer)
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Scaled*
+  name: Scaled
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Scaled_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.Scaled
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Scaled
+  nameWithType: LegionExportOptions.Scaled
+- uid: PixelUnitStudio.Editor.LegionExportOptions.SheetJson(System.String)
+  name: SheetJson(string)
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_SheetJson_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.SheetJson(System.String)
+  name.vb: SheetJson(String)
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.SheetJson(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionExportOptions.SheetJson(String)
+  nameWithType: LegionExportOptions.SheetJson(string)
+  nameWithType.vb: LegionExportOptions.SheetJson(String)
+- uid: PixelUnitStudio.Editor.LegionExportOptions.SheetJson*
+  name: SheetJson
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_SheetJson_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.SheetJson
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.SheetJson
+  nameWithType: LegionExportOptions.SheetJson
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Validate
+  name: Validate()
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Validate
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.Validate
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Validate()
+  nameWithType: LegionExportOptions.Validate()
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Validate*
+  name: Validate
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Validate_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.Validate
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Validate
+  nameWithType: LegionExportOptions.Validate
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Wants(PixelUnitStudio.Editor.LegionExportFormat)
+  name: Wants(LegionExportFormat)
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Wants_PixelUnitStudio_Editor_LegionExportFormat_
+  commentId: M:PixelUnitStudio.Editor.LegionExportOptions.Wants(PixelUnitStudio.Editor.LegionExportFormat)
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Wants(PixelUnitStudio.Editor.LegionExportFormat)
+  nameWithType: LegionExportOptions.Wants(LegionExportFormat)
+- uid: PixelUnitStudio.Editor.LegionExportOptions.Wants*
+  name: Wants
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_Wants_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportOptions.Wants
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.Wants
+  nameWithType: LegionExportOptions.Wants
+- uid: PixelUnitStudio.Editor.LegionExportOptions.formats
+  name: formats
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_formats
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.formats
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.formats
+  nameWithType: LegionExportOptions.formats
+- uid: PixelUnitStudio.Editor.LegionExportOptions.motionSetOverride
+  name: motionSetOverride
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_motionSetOverride
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.motionSetOverride
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.motionSetOverride
+  nameWithType: LegionExportOptions.motionSetOverride
+- uid: PixelUnitStudio.Editor.LegionExportOptions.outputFolder
+  name: outputFolder
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_outputFolder
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.outputFolder
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.outputFolder
+  nameWithType: LegionExportOptions.outputFolder
+- uid: PixelUnitStudio.Editor.LegionExportOptions.padding
+  name: padding
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_padding
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.padding
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.padding
+  nameWithType: LegionExportOptions.padding
+- uid: PixelUnitStudio.Editor.LegionExportOptions.quality
+  name: quality
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_quality
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.quality
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.quality
+  nameWithType: LegionExportOptions.quality
+- uid: PixelUnitStudio.Editor.LegionExportOptions.scale
+  name: scale
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_scale
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.scale
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.scale
+  nameWithType: LegionExportOptions.scale
+- uid: PixelUnitStudio.Editor.LegionExportOptions.stripOffHand
+  name: stripOffHand
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_stripOffHand
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.stripOffHand
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.stripOffHand
+  nameWithType: LegionExportOptions.stripOffHand
+- uid: PixelUnitStudio.Editor.LegionExportOptions.stripWeapon
+  name: stripWeapon
+  href: reference/PixelUnitStudio.Editor.LegionExportOptions.html#PixelUnitStudio_Editor_LegionExportOptions_stripWeapon
+  commentId: F:PixelUnitStudio.Editor.LegionExportOptions.stripWeapon
+  fullName: PixelUnitStudio.Editor.LegionExportOptions.stripWeapon
+  nameWithType: LegionExportOptions.stripWeapon
+- uid: PixelUnitStudio.Editor.LegionExportQuality
+  name: LegionExportQuality
+  href: reference/PixelUnitStudio.Editor.LegionExportQuality.html
+  commentId: T:PixelUnitStudio.Editor.LegionExportQuality
+  fullName: PixelUnitStudio.Editor.LegionExportQuality
+  nameWithType: LegionExportQuality
+- uid: PixelUnitStudio.Editor.LegionExportQuality.Default
+  name: Default
+  href: reference/PixelUnitStudio.Editor.LegionExportQuality.html#PixelUnitStudio_Editor_LegionExportQuality_Default
+  commentId: F:PixelUnitStudio.Editor.LegionExportQuality.Default
+  fullName: PixelUnitStudio.Editor.LegionExportQuality.Default
+  nameWithType: LegionExportQuality.Default
+- uid: PixelUnitStudio.Editor.LegionExportQuality.Raw
+  name: Raw
+  href: reference/PixelUnitStudio.Editor.LegionExportQuality.html#PixelUnitStudio_Editor_LegionExportQuality_Raw
+  commentId: F:PixelUnitStudio.Editor.LegionExportQuality.Raw
+  fullName: PixelUnitStudio.Editor.LegionExportQuality.Raw
+  nameWithType: LegionExportQuality.Raw
+- uid: PixelUnitStudio.Editor.LegionExportResult
+  name: LegionExportResult
+  href: reference/PixelUnitStudio.Editor.LegionExportResult.html
+  commentId: T:PixelUnitStudio.Editor.LegionExportResult
+  fullName: PixelUnitStudio.Editor.LegionExportResult
+  nameWithType: LegionExportResult
+- uid: PixelUnitStudio.Editor.LegionExportResult.#ctor
+  name: LegionExportResult()
+  href: reference/PixelUnitStudio.Editor.LegionExportResult.html#PixelUnitStudio_Editor_LegionExportResult__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionExportResult.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionExportResult.LegionExportResult()
+  fullName.vb: PixelUnitStudio.Editor.LegionExportResult.New()
+  nameWithType: LegionExportResult.LegionExportResult()
+  nameWithType.vb: LegionExportResult.New()
+- uid: PixelUnitStudio.Editor.LegionExportResult.#ctor*
+  name: LegionExportResult
+  href: reference/PixelUnitStudio.Editor.LegionExportResult.html#PixelUnitStudio_Editor_LegionExportResult__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionExportResult.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionExportResult.LegionExportResult
+  fullName.vb: PixelUnitStudio.Editor.LegionExportResult.New
+  nameWithType: LegionExportResult.LegionExportResult
+  nameWithType.vb: LegionExportResult.New
+- uid: PixelUnitStudio.Editor.LegionExportResult.failures
+  name: failures
+  href: reference/PixelUnitStudio.Editor.LegionExportResult.html#PixelUnitStudio_Editor_LegionExportResult_failures
+  commentId: F:PixelUnitStudio.Editor.LegionExportResult.failures
+  fullName: PixelUnitStudio.Editor.LegionExportResult.failures
+  nameWithType: LegionExportResult.failures
+- uid: PixelUnitStudio.Editor.LegionExportResult.written
+  name: written
+  href: reference/PixelUnitStudio.Editor.LegionExportResult.html#PixelUnitStudio_Editor_LegionExportResult_written
+  commentId: F:PixelUnitStudio.Editor.LegionExportResult.written
+  fullName: PixelUnitStudio.Editor.LegionExportResult.written
+  nameWithType: LegionExportResult.written
+- uid: PixelUnitStudio.Editor.LegionGif
+  name: LegionGif
+  href: reference/PixelUnitStudio.Editor.LegionGif.html
+  commentId: T:PixelUnitStudio.Editor.LegionGif
+  fullName: PixelUnitStudio.Editor.LegionGif
+  nameWithType: LegionGif
+- uid: PixelUnitStudio.Editor.LegionGif.AlphaCutoff
+  name: AlphaCutoff
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_AlphaCutoff
+  commentId: F:PixelUnitStudio.Editor.LegionGif.AlphaCutoff
+  fullName: PixelUnitStudio.Editor.LegionGif.AlphaCutoff
+  nameWithType: LegionGif.AlphaCutoff
+- uid: PixelUnitStudio.Editor.LegionGif.DelayFromFps(System.Int32)
+  name: DelayFromFps(int)
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_DelayFromFps_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionGif.DelayFromFps(System.Int32)
+  name.vb: DelayFromFps(Integer)
+  fullName: PixelUnitStudio.Editor.LegionGif.DelayFromFps(int)
+  fullName.vb: PixelUnitStudio.Editor.LegionGif.DelayFromFps(Integer)
+  nameWithType: LegionGif.DelayFromFps(int)
+  nameWithType.vb: LegionGif.DelayFromFps(Integer)
+- uid: PixelUnitStudio.Editor.LegionGif.DelayFromFps*
+  name: DelayFromFps
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_DelayFromFps_
+  commentId: Overload:PixelUnitStudio.Editor.LegionGif.DelayFromFps
+  fullName: PixelUnitStudio.Editor.LegionGif.DelayFromFps
+  nameWithType: LegionGif.DelayFromFps
+- uid: PixelUnitStudio.Editor.LegionGif.Encode(System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)
+  name: Encode(IReadOnlyList<Color32[]>, int, int, int)
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_Encode_System_Collections_Generic_IReadOnlyList_UnityEngine_Color32____System_Int32_System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionGif.Encode(System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)
+  name.vb: Encode(IReadOnlyList(Of Color32()), Integer, Integer, Integer)
+  fullName: PixelUnitStudio.Editor.LegionGif.Encode(System.Collections.Generic.IReadOnlyList<UnityEngine.Color32[]>, int, int, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionGif.Encode(System.Collections.Generic.IReadOnlyList(Of UnityEngine.Color32()), Integer, Integer, Integer)
+  nameWithType: LegionGif.Encode(IReadOnlyList<Color32[]>, int, int, int)
+  nameWithType.vb: LegionGif.Encode(IReadOnlyList(Of Color32()), Integer, Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionGif.Encode*
+  name: Encode
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_Encode_
+  commentId: Overload:PixelUnitStudio.Editor.LegionGif.Encode
+  fullName: PixelUnitStudio.Editor.LegionGif.Encode
+  nameWithType: LegionGif.Encode
+- uid: PixelUnitStudio.Editor.LegionGif.MaxColors
+  name: MaxColors
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_MaxColors
+  commentId: F:PixelUnitStudio.Editor.LegionGif.MaxColors
+  fullName: PixelUnitStudio.Editor.LegionGif.MaxColors
+  nameWithType: LegionGif.MaxColors
+- uid: PixelUnitStudio.Editor.LegionGif.Save(System.String,System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)
+  name: Save(string, IReadOnlyList<Color32[]>, int, int, int)
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_Save_System_String_System_Collections_Generic_IReadOnlyList_UnityEngine_Color32____System_Int32_System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionGif.Save(System.String,System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)
+  name.vb: Save(String, IReadOnlyList(Of Color32()), Integer, Integer, Integer)
+  fullName: PixelUnitStudio.Editor.LegionGif.Save(string, System.Collections.Generic.IReadOnlyList<UnityEngine.Color32[]>, int, int, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionGif.Save(String, System.Collections.Generic.IReadOnlyList(Of UnityEngine.Color32()), Integer, Integer, Integer)
+  nameWithType: LegionGif.Save(string, IReadOnlyList<Color32[]>, int, int, int)
+  nameWithType.vb: LegionGif.Save(String, IReadOnlyList(Of Color32()), Integer, Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionGif.Save*
+  name: Save
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_Save_
+  commentId: Overload:PixelUnitStudio.Editor.LegionGif.Save
+  fullName: PixelUnitStudio.Editor.LegionGif.Save
+  nameWithType: LegionGif.Save
+- uid: PixelUnitStudio.Editor.LegionGif.TransparentIndex
+  name: TransparentIndex
+  href: reference/PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_TransparentIndex
+  commentId: F:PixelUnitStudio.Editor.LegionGif.TransparentIndex
+  fullName: PixelUnitStudio.Editor.LegionGif.TransparentIndex
+  nameWithType: LegionGif.TransparentIndex
 - uid: PixelUnitStudio.Editor.LegionImporter
   name: LegionImporter
   href: reference/PixelUnitStudio.Editor.LegionImporter.html
@@ -361,6 +940,471 @@ references:
   commentId: Overload:PixelUnitStudio.Editor.LegionPacks.Root
   fullName: PixelUnitStudio.Editor.LegionPacks.Root
   nameWithType: LegionPacks.Root
+- uid: PixelUnitStudio.Editor.LegionSheet
+  name: LegionSheet
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html
+  commentId: T:PixelUnitStudio.Editor.LegionSheet
+  fullName: PixelUnitStudio.Editor.LegionSheet
+  nameWithType: LegionSheet
+- uid: PixelUnitStudio.Editor.LegionSheet.#ctor
+  name: LegionSheet()
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionSheet.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionSheet.LegionSheet()
+  fullName.vb: PixelUnitStudio.Editor.LegionSheet.New()
+  nameWithType: LegionSheet.LegionSheet()
+  nameWithType.vb: LegionSheet.New()
+- uid: PixelUnitStudio.Editor.LegionSheet.#ctor*
+  name: LegionSheet
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheet.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionSheet.LegionSheet
+  fullName.vb: PixelUnitStudio.Editor.LegionSheet.New
+  nameWithType: LegionSheet.LegionSheet
+  nameWithType.vb: LegionSheet.New
+- uid: PixelUnitStudio.Editor.LegionSheet.Scale
+  name: Scale
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_Scale
+  commentId: P:PixelUnitStudio.Editor.LegionSheet.Scale
+  fullName: PixelUnitStudio.Editor.LegionSheet.Scale
+  nameWithType: LegionSheet.Scale
+- uid: PixelUnitStudio.Editor.LegionSheet.Scale*
+  name: Scale
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_Scale_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheet.Scale
+  fullName: PixelUnitStudio.Editor.LegionSheet.Scale
+  nameWithType: LegionSheet.Scale
+- uid: PixelUnitStudio.Editor.LegionSheet.clips
+  name: clips
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_clips
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.clips
+  fullName: PixelUnitStudio.Editor.LegionSheet.clips
+  nameWithType: LegionSheet.clips
+- uid: PixelUnitStudio.Editor.LegionSheet.fps
+  name: fps
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_fps
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.fps
+  fullName: PixelUnitStudio.Editor.LegionSheet.fps
+  nameWithType: LegionSheet.fps
+- uid: PixelUnitStudio.Editor.LegionSheet.frameHeight
+  name: frameHeight
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_frameHeight
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.frameHeight
+  fullName: PixelUnitStudio.Editor.LegionSheet.frameHeight
+  nameWithType: LegionSheet.frameHeight
+- uid: PixelUnitStudio.Editor.LegionSheet.frameSize
+  name: frameSize
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_frameSize
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.frameSize
+  fullName: PixelUnitStudio.Editor.LegionSheet.frameSize
+  nameWithType: LegionSheet.frameSize
+- uid: PixelUnitStudio.Editor.LegionSheet.frameWidth
+  name: frameWidth
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_frameWidth
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.frameWidth
+  fullName: PixelUnitStudio.Editor.LegionSheet.frameWidth
+  nameWithType: LegionSheet.frameWidth
+- uid: PixelUnitStudio.Editor.LegionSheet.groundPx
+  name: groundPx
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_groundPx
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.groundPx
+  fullName: PixelUnitStudio.Editor.LegionSheet.groundPx
+  nameWithType: LegionSheet.groundPx
+- uid: PixelUnitStudio.Editor.LegionSheet.motionSet
+  name: motionSet
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_motionSet
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.motionSet
+  fullName: PixelUnitStudio.Editor.LegionSheet.motionSet
+  nameWithType: LegionSheet.motionSet
+- uid: PixelUnitStudio.Editor.LegionSheet.originX
+  name: originX
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_originX
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.originX
+  fullName: PixelUnitStudio.Editor.LegionSheet.originX
+  nameWithType: LegionSheet.originX
+- uid: PixelUnitStudio.Editor.LegionSheet.scale
+  name: scale
+  href: reference/PixelUnitStudio.Editor.LegionSheet.html#PixelUnitStudio_Editor_LegionSheet_scale
+  commentId: F:PixelUnitStudio.Editor.LegionSheet.scale
+  fullName: PixelUnitStudio.Editor.LegionSheet.scale
+  nameWithType: LegionSheet.scale
+- uid: PixelUnitStudio.Editor.LegionSheetClip
+  name: LegionSheetClip
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html
+  commentId: T:PixelUnitStudio.Editor.LegionSheetClip
+  fullName: PixelUnitStudio.Editor.LegionSheetClip
+  nameWithType: LegionSheetClip
+- uid: PixelUnitStudio.Editor.LegionSheetClip.#ctor
+  name: LegionSheetClip()
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionSheetClip.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.LegionSheetClip()
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetClip.New()
+  nameWithType: LegionSheetClip.LegionSheetClip()
+  nameWithType.vb: LegionSheetClip.New()
+- uid: PixelUnitStudio.Editor.LegionSheetClip.#ctor*
+  name: LegionSheetClip
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetClip.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.LegionSheetClip
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetClip.New
+  nameWithType: LegionSheetClip.LegionSheetClip
+  nameWithType.vb: LegionSheetClip.New
+- uid: PixelUnitStudio.Editor.LegionSheetClip.events
+  name: events
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip_events
+  commentId: F:PixelUnitStudio.Editor.LegionSheetClip.events
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.events
+  nameWithType: LegionSheetClip.events
+- uid: PixelUnitStudio.Editor.LegionSheetClip.frames
+  name: frames
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip_frames
+  commentId: F:PixelUnitStudio.Editor.LegionSheetClip.frames
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.frames
+  nameWithType: LegionSheetClip.frames
+- uid: PixelUnitStudio.Editor.LegionSheetClip.loop
+  name: loop
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip_loop
+  commentId: F:PixelUnitStudio.Editor.LegionSheetClip.loop
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.loop
+  nameWithType: LegionSheetClip.loop
+- uid: PixelUnitStudio.Editor.LegionSheetClip.name
+  name: name
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip_name
+  commentId: F:PixelUnitStudio.Editor.LegionSheetClip.name
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.name
+  nameWithType: LegionSheetClip.name
+- uid: PixelUnitStudio.Editor.LegionSheetClip.row
+  name: row
+  href: reference/PixelUnitStudio.Editor.LegionSheetClip.html#PixelUnitStudio_Editor_LegionSheetClip_row
+  commentId: F:PixelUnitStudio.Editor.LegionSheetClip.row
+  fullName: PixelUnitStudio.Editor.LegionSheetClip.row
+  nameWithType: LegionSheetClip.row
+- uid: PixelUnitStudio.Editor.LegionSheetEvent
+  name: LegionSheetEvent
+  href: reference/PixelUnitStudio.Editor.LegionSheetEvent.html
+  commentId: T:PixelUnitStudio.Editor.LegionSheetEvent
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent
+  nameWithType: LegionSheetEvent
+- uid: PixelUnitStudio.Editor.LegionSheetEvent.#ctor
+  name: LegionSheetEvent()
+  href: reference/PixelUnitStudio.Editor.LegionSheetEvent.html#PixelUnitStudio_Editor_LegionSheetEvent__ctor
+  commentId: M:PixelUnitStudio.Editor.LegionSheetEvent.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent.LegionSheetEvent()
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetEvent.New()
+  nameWithType: LegionSheetEvent.LegionSheetEvent()
+  nameWithType.vb: LegionSheetEvent.New()
+- uid: PixelUnitStudio.Editor.LegionSheetEvent.#ctor*
+  name: LegionSheetEvent
+  href: reference/PixelUnitStudio.Editor.LegionSheetEvent.html#PixelUnitStudio_Editor_LegionSheetEvent__ctor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetEvent.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent.LegionSheetEvent
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetEvent.New
+  nameWithType: LegionSheetEvent.LegionSheetEvent
+  nameWithType.vb: LegionSheetEvent.New
+- uid: PixelUnitStudio.Editor.LegionSheetEvent.frame
+  name: frame
+  href: reference/PixelUnitStudio.Editor.LegionSheetEvent.html#PixelUnitStudio_Editor_LegionSheetEvent_frame
+  commentId: F:PixelUnitStudio.Editor.LegionSheetEvent.frame
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent.frame
+  nameWithType: LegionSheetEvent.frame
+- uid: PixelUnitStudio.Editor.LegionSheetEvent.name
+  name: name
+  href: reference/PixelUnitStudio.Editor.LegionSheetEvent.html#PixelUnitStudio_Editor_LegionSheetEvent_name
+  commentId: F:PixelUnitStudio.Editor.LegionSheetEvent.name
+  fullName: PixelUnitStudio.Editor.LegionSheetEvent.name
+  nameWithType: LegionSheetEvent.name
+- uid: PixelUnitStudio.Editor.LegionSheetImport
+  name: LegionSheetImport
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html
+  commentId: T:PixelUnitStudio.Editor.LegionSheetImport
+  fullName: PixelUnitStudio.Editor.LegionSheetImport
+  nameWithType: LegionSheetImport
+- uid: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)
+  name: AnimationsFolderPath(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_AnimationsFolderPath_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(System.String)
+  name.vb: AnimationsFolderPath(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath(String)
+  nameWithType: LegionSheetImport.AnimationsFolderPath(string)
+  nameWithType.vb: LegionSheetImport.AnimationsFolderPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath*
+  name: AnimationsFolderPath
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_AnimationsFolderPath_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.AnimationsFolderPath
+  nameWithType: LegionSheetImport.AnimationsFolderPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  name: ClipLength(LegionSheet, LegionSheetClip)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ClipLength_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ClipLength(PixelUnitStudio.Editor.LegionSheet, PixelUnitStudio.Editor.LegionSheetClip)
+  nameWithType: LegionSheetImport.ClipLength(LegionSheet, LegionSheetClip)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ClipLength*
+  name: ClipLength
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ClipLength_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ClipLength
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ClipLength
+  nameWithType: LegionSheetImport.ClipLength
+- uid: PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  name: DefaultSheetsFolder
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_DefaultSheetsFolder
+  commentId: F:PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.DefaultSheetsFolder
+  nameWithType: LegionSheetImport.DefaultSheetsFolder
+- uid: PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  name: EventTime(LegionSheet, LegionSheetClip, LegionSheetEvent)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_EventTime_PixelUnitStudio_Editor_LegionSheet_PixelUnitStudio_Editor_LegionSheetClip_PixelUnitStudio_Editor_LegionSheetEvent_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet,PixelUnitStudio.Editor.LegionSheetClip,PixelUnitStudio.Editor.LegionSheetEvent)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.EventTime(PixelUnitStudio.Editor.LegionSheet, PixelUnitStudio.Editor.LegionSheetClip, PixelUnitStudio.Editor.LegionSheetEvent)
+  nameWithType: LegionSheetImport.EventTime(LegionSheet, LegionSheetClip, LegionSheetEvent)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.EventTime*
+  name: EventTime
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_EventTime_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.EventTime
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.EventTime
+  nameWithType: LegionSheetImport.EventTime
+- uid: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  name: FrameRect(LegionSheet, int, LegionSheetClip, int)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_FrameRect_PixelUnitStudio_Editor_LegionSheet_System_Int32_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet,System.Int32,PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  name.vb: FrameRect(LegionSheet, Integer, LegionSheetClip, Integer)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet, int, PixelUnitStudio.Editor.LegionSheetClip, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.FrameRect(PixelUnitStudio.Editor.LegionSheet, Integer, PixelUnitStudio.Editor.LegionSheetClip, Integer)
+  nameWithType: LegionSheetImport.FrameRect(LegionSheet, int, LegionSheetClip, int)
+  nameWithType.vb: LegionSheetImport.FrameRect(LegionSheet, Integer, LegionSheetClip, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.FrameRect*
+  name: FrameRect
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_FrameRect_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.FrameRect
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.FrameRect
+  nameWithType: LegionSheetImport.FrameRect
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)
+  name: Import(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Import_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Import(System.String)
+  name.vb: Import(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Import(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Import(String)
+  nameWithType: LegionSheetImport.Import(string)
+  nameWithType.vb: LegionSheetImport.Import(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Import*
+  name: Import
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Import_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Import
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Import
+  nameWithType: LegionSheetImport.Import
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)
+  name: ImportExternal(string, string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportExternal_System_String_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(System.String,System.String)
+  name.vb: ImportExternal(String, String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(string, string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal(String, String)
+  nameWithType: LegionSheetImport.ImportExternal(string, string)
+  nameWithType.vb: LegionSheetImport.ImportExternal(String, String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal*
+  name: ImportExternal
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportExternal_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportExternal
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportExternal
+  nameWithType: LegionSheetImport.ImportExternal
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  name: ImportFromFile()
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportFromFile
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile()
+  nameWithType: LegionSheetImport.ImportFromFile()
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile*
+  name: ImportFromFile
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportFromFile_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportFromFile
+  nameWithType: LegionSheetImport.ImportFromFile
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  name: ImportSelected()
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportSelected
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected()
+  nameWithType: LegionSheetImport.ImportSelected()
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected*
+  name: ImportSelected
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ImportSelected_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ImportSelected
+  nameWithType: LegionSheetImport.ImportSelected
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)
+  name: Parse(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Parse_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Parse(System.String)
+  name.vb: Parse(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Parse(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Parse(String)
+  nameWithType: LegionSheetImport.Parse(string)
+  nameWithType.vb: LegionSheetImport.Parse(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Parse*
+  name: Parse
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Parse_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Parse
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Parse
+  nameWithType: LegionSheetImport.Parse
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  name: Pivot(LegionSheet)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Pivot_PixelUnitStudio_Editor_LegionSheet_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Pivot(PixelUnitStudio.Editor.LegionSheet)
+  nameWithType: LegionSheetImport.Pivot(LegionSheet)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Pivot*
+  name: Pivot
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Pivot_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Pivot
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Pivot
+  nameWithType: LegionSheetImport.Pivot
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  name: PixelsPerUnit(LegionSheet)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnit_PixelUnitStudio_Editor_LegionSheet_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit(PixelUnitStudio.Editor.LegionSheet)
+  nameWithType: LegionSheetImport.PixelsPerUnit(LegionSheet)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit*
+  name: PixelsPerUnit
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnit_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnit
+  nameWithType: LegionSheetImport.PixelsPerUnit
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  name: PixelsPerUnitAtScaleOne
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PixelsPerUnitAtScaleOne
+  commentId: F:PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PixelsPerUnitAtScaleOne
+  nameWithType: LegionSheetImport.PixelsPerUnitAtScaleOne
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)
+  name: PrefabPath(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPath_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(System.String)
+  name.vb: PrefabPath(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath(String)
+  nameWithType: LegionSheetImport.PrefabPath(string)
+  nameWithType.vb: LegionSheetImport.PrefabPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath*
+  name: PrefabPath
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPath_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PrefabPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPath
+  nameWithType: LegionSheetImport.PrefabPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)
+  name: PrefabPathFor(string, string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPathFor_System_String_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(System.String,System.String)
+  name.vb: PrefabPathFor(String, String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(string, string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor(String, String)
+  nameWithType: LegionSheetImport.PrefabPathFor(string, string)
+  nameWithType.vb: LegionSheetImport.PrefabPathFor(String, String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor*
+  name: PrefabPathFor
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_PrefabPathFor_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.PrefabPathFor
+  nameWithType: LegionSheetImport.PrefabPathFor
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)
+  name: ReadSheet(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ReadSheet_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(System.String)
+  name.vb: ReadSheet(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet(String)
+  nameWithType: LegionSheetImport.ReadSheet(string)
+  nameWithType.vb: LegionSheetImport.ReadSheet(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet*
+  name: ReadSheet
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_ReadSheet_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.ReadSheet
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.ReadSheet
+  nameWithType: LegionSheetImport.ReadSheet
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)
+  name: SheetFiles(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetFiles_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(System.String)
+  name.vb: SheetFiles(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles(String)
+  nameWithType: LegionSheetImport.SheetFiles(string)
+  nameWithType.vb: LegionSheetImport.SheetFiles(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles*
+  name: SheetFiles
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetFiles_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SheetFiles
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetFiles
+  nameWithType: LegionSheetImport.SheetFiles
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)
+  name: SheetJsonPath(string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetJsonPath_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(System.String)
+  name.vb: SheetJsonPath(String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath(String)
+  nameWithType: LegionSheetImport.SheetJsonPath(string)
+  nameWithType.vb: LegionSheetImport.SheetJsonPath(String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath*
+  name: SheetJsonPath
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SheetJsonPath_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SheetJsonPath
+  nameWithType: LegionSheetImport.SheetJsonPath
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  name: SpriteName(LegionSheetClip, int)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SpriteName_PixelUnitStudio_Editor_LegionSheetClip_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip,System.Int32)
+  name.vb: SpriteName(LegionSheetClip, Integer)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.SpriteName(PixelUnitStudio.Editor.LegionSheetClip, Integer)
+  nameWithType: LegionSheetImport.SpriteName(LegionSheetClip, int)
+  nameWithType.vb: LegionSheetImport.SpriteName(LegionSheetClip, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.SpriteName*
+  name: SpriteName
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_SpriteName_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.SpriteName
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.SpriteName
+  nameWithType: LegionSheetImport.SpriteName
+- uid: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)
+  name: TargetFolder(string, string)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_TargetFolder_System_String_System_String_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(System.String,System.String)
+  name.vb: TargetFolder(String, String)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(string, string)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder(String, String)
+  nameWithType: LegionSheetImport.TargetFolder(string, string)
+  nameWithType.vb: LegionSheetImport.TargetFolder(String, String)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder*
+  name: TargetFolder
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_TargetFolder_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.TargetFolder
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.TargetFolder
+  nameWithType: LegionSheetImport.TargetFolder
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  name: Validate(LegionSheet, int, int)
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Validate_PixelUnitStudio_Editor_LegionSheet_System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet,System.Int32,System.Int32)
+  name.vb: Validate(LegionSheet, Integer, Integer)
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet, int, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionSheetImport.Validate(PixelUnitStudio.Editor.LegionSheet, Integer, Integer)
+  nameWithType: LegionSheetImport.Validate(LegionSheet, int, int)
+  nameWithType.vb: LegionSheetImport.Validate(LegionSheet, Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionSheetImport.Validate*
+  name: Validate
+  href: reference/PixelUnitStudio.Editor.LegionSheetImport.html#PixelUnitStudio_Editor_LegionSheetImport_Validate_
+  commentId: Overload:PixelUnitStudio.Editor.LegionSheetImport.Validate
+  fullName: PixelUnitStudio.Editor.LegionSheetImport.Validate
+  nameWithType: LegionSheetImport.Validate
 - uid: PixelUnitStudio.LegionAction
   name: LegionAction
   href: reference/PixelUnitStudio.LegionAction.html
@@ -1489,6 +2533,144 @@ references:
   commentId: F:PixelUnitStudio.LegionCatalog.slots
   fullName: PixelUnitStudio.LegionCatalog.slots
   nameWithType: LegionCatalog.slots
+- uid: PixelUnitStudio.LegionCleanRotation
+  name: LegionCleanRotation
+  href: reference/PixelUnitStudio.LegionCleanRotation.html
+  commentId: T:PixelUnitStudio.LegionCleanRotation
+  fullName: PixelUnitStudio.LegionCleanRotation
+  nameWithType: LegionCleanRotation
+- uid: PixelUnitStudio.LegionCleanRotation.#ctor
+  name: LegionCleanRotation()
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation__ctor
+  commentId: M:PixelUnitStudio.LegionCleanRotation.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionCleanRotation.LegionCleanRotation()
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.New()
+  nameWithType: LegionCleanRotation.LegionCleanRotation()
+  nameWithType.vb: LegionCleanRotation.New()
+- uid: PixelUnitStudio.LegionCleanRotation.#ctor*
+  name: LegionCleanRotation
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation__ctor_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionCleanRotation.LegionCleanRotation
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.New
+  nameWithType: LegionCleanRotation.LegionCleanRotation
+  nameWithType.vb: LegionCleanRotation.New
+- uid: PixelUnitStudio.LegionCleanRotation.AngleMargin
+  name: AngleMargin
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_AngleMargin
+  commentId: F:PixelUnitStudio.LegionCleanRotation.AngleMargin
+  fullName: PixelUnitStudio.LegionCleanRotation.AngleMargin
+  nameWithType: LegionCleanRotation.AngleMargin
+- uid: PixelUnitStudio.LegionCleanRotation.Apply
+  name: Apply()
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Apply
+  commentId: M:PixelUnitStudio.LegionCleanRotation.Apply
+  fullName: PixelUnitStudio.LegionCleanRotation.Apply()
+  nameWithType: LegionCleanRotation.Apply()
+- uid: PixelUnitStudio.LegionCleanRotation.Apply*
+  name: Apply
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Apply_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.Apply
+  fullName: PixelUnitStudio.LegionCleanRotation.Apply
+  nameWithType: LegionCleanRotation.Apply
+- uid: PixelUnitStudio.LegionCleanRotation.ApplyAll(UnityEngine.GameObject)
+  name: ApplyAll(GameObject)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_ApplyAll_UnityEngine_GameObject_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.ApplyAll(UnityEngine.GameObject)
+  fullName: PixelUnitStudio.LegionCleanRotation.ApplyAll(UnityEngine.GameObject)
+  nameWithType: LegionCleanRotation.ApplyAll(GameObject)
+- uid: PixelUnitStudio.LegionCleanRotation.ApplyAll*
+  name: ApplyAll
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_ApplyAll_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.ApplyAll
+  fullName: PixelUnitStudio.LegionCleanRotation.ApplyAll
+  nameWithType: LegionCleanRotation.ApplyAll
+- uid: PixelUnitStudio.LegionCleanRotation.CoreDeadZone
+  name: CoreDeadZone
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_CoreDeadZone
+  commentId: F:PixelUnitStudio.LegionCleanRotation.CoreDeadZone
+  fullName: PixelUnitStudio.LegionCleanRotation.CoreDeadZone
+  nameWithType: LegionCleanRotation.CoreDeadZone
+- uid: PixelUnitStudio.LegionCleanRotation.IsCore(System.String)
+  name: IsCore(string)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_IsCore_System_String_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.IsCore(System.String)
+  name.vb: IsCore(String)
+  fullName: PixelUnitStudio.LegionCleanRotation.IsCore(string)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.IsCore(String)
+  nameWithType: LegionCleanRotation.IsCore(string)
+  nameWithType.vb: LegionCleanRotation.IsCore(String)
+- uid: PixelUnitStudio.LegionCleanRotation.IsCore*
+  name: IsCore
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_IsCore_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.IsCore
+  fullName: PixelUnitStudio.LegionCleanRotation.IsCore
+  nameWithType: LegionCleanRotation.IsCore
+- uid: PixelUnitStudio.LegionCleanRotation.PixelMargin
+  name: PixelMargin
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_PixelMargin
+  commentId: F:PixelUnitStudio.LegionCleanRotation.PixelMargin
+  fullName: PixelUnitStudio.LegionCleanRotation.PixelMargin
+  nameWithType: LegionCleanRotation.PixelMargin
+- uid: PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean)
+  name: Quantize(float, bool)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Quantize_System_Single_System_Boolean_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean)
+  name.vb: Quantize(Single, Boolean)
+  fullName: PixelUnitStudio.LegionCleanRotation.Quantize(float, bool)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.Quantize(Single, Boolean)
+  nameWithType: LegionCleanRotation.Quantize(float, bool)
+  nameWithType.vb: LegionCleanRotation.Quantize(Single, Boolean)
+- uid: PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean,System.Int32)
+  name: Quantize(float, bool, int)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Quantize_System_Single_System_Boolean_System_Int32_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean,System.Int32)
+  name.vb: Quantize(Single, Boolean, Integer)
+  fullName: PixelUnitStudio.LegionCleanRotation.Quantize(float, bool, int)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.Quantize(Single, Boolean, Integer)
+  nameWithType: LegionCleanRotation.Quantize(float, bool, int)
+  nameWithType.vb: LegionCleanRotation.Quantize(Single, Boolean, Integer)
+- uid: PixelUnitStudio.LegionCleanRotation.Quantize*
+  name: Quantize
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Quantize_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.Quantize
+  fullName: PixelUnitStudio.LegionCleanRotation.Quantize
+  nameWithType: LegionCleanRotation.Quantize
+- uid: PixelUnitStudio.LegionCleanRotation.ResetHysteresis
+  name: ResetHysteresis()
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_ResetHysteresis
+  commentId: M:PixelUnitStudio.LegionCleanRotation.ResetHysteresis
+  fullName: PixelUnitStudio.LegionCleanRotation.ResetHysteresis()
+  nameWithType: LegionCleanRotation.ResetHysteresis()
+- uid: PixelUnitStudio.LegionCleanRotation.ResetHysteresis*
+  name: ResetHysteresis
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_ResetHysteresis_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.ResetHysteresis
+  fullName: PixelUnitStudio.LegionCleanRotation.ResetHysteresis
+  nameWithType: LegionCleanRotation.ResetHysteresis
+- uid: PixelUnitStudio.LegionCleanRotation.Snap(System.Single,System.Int32,System.Boolean)
+  name: Snap(float, int, bool)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Snap_System_Single_System_Int32_System_Boolean_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.Snap(System.Single,System.Int32,System.Boolean)
+  name.vb: Snap(Single, Integer, Boolean)
+  fullName: PixelUnitStudio.LegionCleanRotation.Snap(float, int, bool)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.Snap(Single, Integer, Boolean)
+  nameWithType: LegionCleanRotation.Snap(float, int, bool)
+  nameWithType.vb: LegionCleanRotation.Snap(Single, Integer, Boolean)
+- uid: PixelUnitStudio.LegionCleanRotation.Snap*
+  name: Snap
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Snap_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.Snap
+  fullName: PixelUnitStudio.LegionCleanRotation.Snap
+  nameWithType: LegionCleanRotation.Snap
+- uid: PixelUnitStudio.LegionCleanRotation.Step
+  name: Step
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Step
+  commentId: F:PixelUnitStudio.LegionCleanRotation.Step
+  fullName: PixelUnitStudio.LegionCleanRotation.Step
+  nameWithType: LegionCleanRotation.Step
 - uid: PixelUnitStudio.LegionContentPack
   name: LegionContentPack
   href: reference/PixelUnitStudio.LegionContentPack.html
@@ -1807,6 +2989,21 @@ references:
   commentId: F:PixelUnitStudio.LegionDye.Skins
   fullName: PixelUnitStudio.LegionDye.Skins
   nameWithType: LegionDye.Skins
+- uid: PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)
+  name: Toward(float, float, float)
+  href: reference/PixelUnitStudio.LegionDye.html#PixelUnitStudio_LegionDye_Toward_System_Single_System_Single_System_Single_
+  commentId: M:PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)
+  name.vb: Toward(Single, Single, Single)
+  fullName: PixelUnitStudio.LegionDye.Toward(float, float, float)
+  fullName.vb: PixelUnitStudio.LegionDye.Toward(Single, Single, Single)
+  nameWithType: LegionDye.Toward(float, float, float)
+  nameWithType.vb: LegionDye.Toward(Single, Single, Single)
+- uid: PixelUnitStudio.LegionDye.Toward*
+  name: Toward
+  href: reference/PixelUnitStudio.LegionDye.html#PixelUnitStudio_LegionDye_Toward_
+  commentId: Overload:PixelUnitStudio.LegionDye.Toward
+  fullName: PixelUnitStudio.LegionDye.Toward
+  nameWithType: LegionDye.Toward
 - uid: PixelUnitStudio.LegionDye.from
   name: from
   href: reference/PixelUnitStudio.LegionDye.html#PixelUnitStudio_LegionDye_from
@@ -2053,6 +3250,24 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.Export
   fullName: PixelUnitStudio.LegionEditor.Export
   nameWithType: LegionEditor.Export
+- uid: PixelUnitStudio.LegionEditor.FavoritesKey
+  name: FavoritesKey
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_FavoritesKey
+  commentId: F:PixelUnitStudio.LegionEditor.FavoritesKey
+  fullName: PixelUnitStudio.LegionEditor.FavoritesKey
+  nameWithType: LegionEditor.FavoritesKey
+- uid: PixelUnitStudio.LegionEditor.FavoritesOnly
+  name: FavoritesOnly
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_FavoritesOnly
+  commentId: P:PixelUnitStudio.LegionEditor.FavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.FavoritesOnly
+  nameWithType: LegionEditor.FavoritesOnly
+- uid: PixelUnitStudio.LegionEditor.FavoritesOnly*
+  name: FavoritesOnly
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_FavoritesOnly_
+  commentId: Overload:PixelUnitStudio.LegionEditor.FavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.FavoritesOnly
+  nameWithType: LegionEditor.FavoritesOnly
 - uid: PixelUnitStudio.LegionEditor.Flip
   name: Flip()
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Flip
@@ -2065,6 +3280,36 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.Flip
   fullName: PixelUnitStudio.LegionEditor.Flip
   nameWithType: LegionEditor.Flip
+- uid: PixelUnitStudio.LegionEditor.IsFavorite(System.String)
+  name: IsFavorite(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsFavorite_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.IsFavorite(System.String)
+  name.vb: IsFavorite(String)
+  fullName: PixelUnitStudio.LegionEditor.IsFavorite(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.IsFavorite(String)
+  nameWithType: LegionEditor.IsFavorite(string)
+  nameWithType.vb: LegionEditor.IsFavorite(String)
+- uid: PixelUnitStudio.LegionEditor.IsFavorite*
+  name: IsFavorite
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsFavorite_
+  commentId: Overload:PixelUnitStudio.LegionEditor.IsFavorite
+  fullName: PixelUnitStudio.LegionEditor.IsFavorite
+  nameWithType: LegionEditor.IsFavorite
+- uid: PixelUnitStudio.LegionEditor.IsLocked(System.String)
+  name: IsLocked(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsLocked_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.IsLocked(System.String)
+  name.vb: IsLocked(String)
+  fullName: PixelUnitStudio.LegionEditor.IsLocked(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.IsLocked(String)
+  nameWithType: LegionEditor.IsLocked(string)
+  nameWithType.vb: LegionEditor.IsLocked(String)
+- uid: PixelUnitStudio.LegionEditor.IsLocked*
+  name: IsLocked
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_IsLocked_
+  commentId: Overload:PixelUnitStudio.LegionEditor.IsLocked
+  fullName: PixelUnitStudio.LegionEditor.IsLocked
+  nameWithType: LegionEditor.IsLocked
 - uid: PixelUnitStudio.LegionEditor.LibraryOpen
   name: LibraryOpen
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_LibraryOpen
@@ -2101,6 +3346,33 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.LoadedCode
   fullName: PixelUnitStudio.LegionEditor.LoadedCode
   nameWithType: LegionEditor.LoadedCode
+- uid: PixelUnitStudio.LegionEditor.LockedSlots
+  name: LockedSlots
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_LockedSlots
+  commentId: P:PixelUnitStudio.LegionEditor.LockedSlots
+  fullName: PixelUnitStudio.LegionEditor.LockedSlots
+  nameWithType: LegionEditor.LockedSlots
+- uid: PixelUnitStudio.LegionEditor.LockedSlots*
+  name: LockedSlots
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_LockedSlots_
+  commentId: Overload:PixelUnitStudio.LegionEditor.LockedSlots
+  fullName: PixelUnitStudio.LegionEditor.LockedSlots
+  nameWithType: LegionEditor.LockedSlots
+- uid: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
+  name: MatchesSearch(Option, string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_MatchesSearch_PixelUnitStudio_LegionCatalog_Option_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option,System.String)
+  name.vb: MatchesSearch(Option, String)
+  fullName: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option, string)
+  fullName.vb: PixelUnitStudio.LegionEditor.MatchesSearch(PixelUnitStudio.LegionCatalog.Option, String)
+  nameWithType: LegionEditor.MatchesSearch(LegionCatalog.Option, string)
+  nameWithType.vb: LegionEditor.MatchesSearch(LegionCatalog.Option, String)
+- uid: PixelUnitStudio.LegionEditor.MatchesSearch*
+  name: MatchesSearch
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_MatchesSearch_
+  commentId: Overload:PixelUnitStudio.LegionEditor.MatchesSearch
+  fullName: PixelUnitStudio.LegionEditor.MatchesSearch
+  nameWithType: LegionEditor.MatchesSearch
 - uid: PixelUnitStudio.LegionEditor.MotionTitle(System.String)
   name: MotionTitle(string)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_MotionTitle_System_String_
@@ -2128,6 +3400,18 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.NewHero
   fullName: PixelUnitStudio.LegionEditor.NewHero
   nameWithType: LegionEditor.NewHero
+- uid: PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  name: NextPresetName(LegionPaletteStore)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_NextPresetName_PixelUnitStudio_LegionPaletteStore_
+  commentId: M:PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  fullName: PixelUnitStudio.LegionEditor.NextPresetName(PixelUnitStudio.LegionPaletteStore)
+  nameWithType: LegionEditor.NextPresetName(LegionPaletteStore)
+- uid: PixelUnitStudio.LegionEditor.NextPresetName*
+  name: NextPresetName
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_NextPresetName_
+  commentId: Overload:PixelUnitStudio.LegionEditor.NextPresetName
+  fullName: PixelUnitStudio.LegionEditor.NextPresetName
+  nameWithType: LegionEditor.NextPresetName
 - uid: PixelUnitStudio.LegionEditor.OpenActions
   name: OpenActions()
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_OpenActions
@@ -2152,6 +3436,18 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.OpenLibrary
   fullName: PixelUnitStudio.LegionEditor.OpenLibrary
   nameWithType: LegionEditor.OpenLibrary
+- uid: PixelUnitStudio.LegionEditor.OpenThemes
+  name: OpenThemes()
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_OpenThemes
+  commentId: M:PixelUnitStudio.LegionEditor.OpenThemes
+  fullName: PixelUnitStudio.LegionEditor.OpenThemes()
+  nameWithType: LegionEditor.OpenThemes()
+- uid: PixelUnitStudio.LegionEditor.OpenThemes*
+  name: OpenThemes
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_OpenThemes_
+  commentId: Overload:PixelUnitStudio.LegionEditor.OpenThemes
+  fullName: PixelUnitStudio.LegionEditor.OpenThemes
+  nameWithType: LegionEditor.OpenThemes
 - uid: PixelUnitStudio.LegionEditor.OptionTitle(System.String)
   name: OptionTitle(string)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_OptionTitle_System_String_
@@ -2179,6 +3475,33 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.PackActions
   fullName: PixelUnitStudio.LegionEditor.PackActions
   nameWithType: LegionEditor.PackActions
+- uid: PixelUnitStudio.LegionEditor.Palettes
+  name: Palettes
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Palettes
+  commentId: P:PixelUnitStudio.LegionEditor.Palettes
+  fullName: PixelUnitStudio.LegionEditor.Palettes
+  nameWithType: LegionEditor.Palettes
+- uid: PixelUnitStudio.LegionEditor.Palettes*
+  name: Palettes
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Palettes_
+  commentId: Overload:PixelUnitStudio.LegionEditor.Palettes
+  fullName: PixelUnitStudio.LegionEditor.Palettes
+  nameWithType: LegionEditor.Palettes
+- uid: PixelUnitStudio.LegionEditor.ParseFavorites(System.String)
+  name: ParseFavorites(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ParseFavorites_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.ParseFavorites(System.String)
+  name.vb: ParseFavorites(String)
+  fullName: PixelUnitStudio.LegionEditor.ParseFavorites(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.ParseFavorites(String)
+  nameWithType: LegionEditor.ParseFavorites(string)
+  nameWithType.vb: LegionEditor.ParseFavorites(String)
+- uid: PixelUnitStudio.LegionEditor.ParseFavorites*
+  name: ParseFavorites
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ParseFavorites_
+  commentId: Overload:PixelUnitStudio.LegionEditor.ParseFavorites
+  fullName: PixelUnitStudio.LegionEditor.ParseFavorites
+  nameWithType: LegionEditor.ParseFavorites
 - uid: PixelUnitStudio.LegionEditor.PasteRecipe(System.String)
   name: PasteRecipe(string)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_PasteRecipe_System_String_
@@ -2230,6 +3553,18 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.Randomize
   fullName: PixelUnitStudio.LegionEditor.Randomize
   nameWithType: LegionEditor.Randomize
+- uid: PixelUnitStudio.LegionEditor.RemovePreset
+  name: RemovePreset()
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_RemovePreset
+  commentId: M:PixelUnitStudio.LegionEditor.RemovePreset
+  fullName: PixelUnitStudio.LegionEditor.RemovePreset()
+  nameWithType: LegionEditor.RemovePreset()
+- uid: PixelUnitStudio.LegionEditor.RemovePreset*
+  name: RemovePreset
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_RemovePreset_
+  commentId: Overload:PixelUnitStudio.LegionEditor.RemovePreset
+  fullName: PixelUnitStudio.LegionEditor.RemovePreset
+  nameWithType: LegionEditor.RemovePreset
 - uid: PixelUnitStudio.LegionEditor.RemoveStep(System.Int32)
   name: RemoveStep(int)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_RemoveStep_System_Int32_
@@ -2245,6 +3580,21 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.RemoveStep
   fullName: PixelUnitStudio.LegionEditor.RemoveStep
   nameWithType: LegionEditor.RemoveStep
+- uid: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
+  name: Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable<string>)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Reroll_PixelUnitStudio_LegionCatalog_PixelUnitStudio_LegionTheme_System_Random_PixelUnitStudio_LegionRecipe_System_Collections_Generic_IEnumerable_System_String__
+  commentId: M:PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random,PixelUnitStudio.LegionRecipe,System.Collections.Generic.IEnumerable{System.String})
+  name.vb: Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable(Of String))
+  fullName: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random, PixelUnitStudio.LegionRecipe, System.Collections.Generic.IEnumerable<string>)
+  fullName.vb: PixelUnitStudio.LegionEditor.Reroll(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random, PixelUnitStudio.LegionRecipe, System.Collections.Generic.IEnumerable(Of String))
+  nameWithType: LegionEditor.Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable<string>)
+  nameWithType.vb: LegionEditor.Reroll(LegionCatalog, LegionTheme, Random, LegionRecipe, IEnumerable(Of String))
+- uid: PixelUnitStudio.LegionEditor.Reroll*
+  name: Reroll
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Reroll_
+  commentId: Overload:PixelUnitStudio.LegionEditor.Reroll
+  fullName: PixelUnitStudio.LegionEditor.Reroll
+  nameWithType: LegionEditor.Reroll
 - uid: PixelUnitStudio.LegionEditor.Save
   name: Save()
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Save
@@ -2269,6 +3619,45 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.SaveAction
   fullName: PixelUnitStudio.LegionEditor.SaveAction
   nameWithType: LegionEditor.SaveAction
+- uid: PixelUnitStudio.LegionEditor.SavePreset
+  name: SavePreset()
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SavePreset
+  commentId: M:PixelUnitStudio.LegionEditor.SavePreset
+  fullName: PixelUnitStudio.LegionEditor.SavePreset()
+  nameWithType: LegionEditor.SavePreset()
+- uid: PixelUnitStudio.LegionEditor.SavePreset*
+  name: SavePreset
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SavePreset_
+  commentId: Overload:PixelUnitStudio.LegionEditor.SavePreset
+  fullName: PixelUnitStudio.LegionEditor.SavePreset
+  nameWithType: LegionEditor.SavePreset
+- uid: PixelUnitStudio.LegionEditor.Search(System.String)
+  name: Search(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Search_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.Search(System.String)
+  name.vb: Search(String)
+  fullName: PixelUnitStudio.LegionEditor.Search(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.Search(String)
+  nameWithType: LegionEditor.Search(string)
+  nameWithType.vb: LegionEditor.Search(String)
+- uid: PixelUnitStudio.LegionEditor.Search*
+  name: Search
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Search_
+  commentId: Overload:PixelUnitStudio.LegionEditor.Search
+  fullName: PixelUnitStudio.LegionEditor.Search
+  nameWithType: LegionEditor.Search
+- uid: PixelUnitStudio.LegionEditor.SearchText
+  name: SearchText
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SearchText
+  commentId: P:PixelUnitStudio.LegionEditor.SearchText
+  fullName: PixelUnitStudio.LegionEditor.SearchText
+  nameWithType: LegionEditor.SearchText
+- uid: PixelUnitStudio.LegionEditor.SearchText*
+  name: SearchText
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SearchText_
+  commentId: Overload:PixelUnitStudio.LegionEditor.SearchText
+  fullName: PixelUnitStudio.LegionEditor.SearchText
+  nameWithType: LegionEditor.SearchText
 - uid: PixelUnitStudio.LegionEditor.Seek(System.Single)
   name: Seek(float)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Seek_System_Single_
@@ -2311,6 +3700,21 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.SelectedSlot
   fullName: PixelUnitStudio.LegionEditor.SelectedSlot
   nameWithType: LegionEditor.SelectedSlot
+- uid: PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)
+  name: SetFavoritesOnly(bool)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetFavoritesOnly_System_Boolean_
+  commentId: M:PixelUnitStudio.LegionEditor.SetFavoritesOnly(System.Boolean)
+  name.vb: SetFavoritesOnly(Boolean)
+  fullName: PixelUnitStudio.LegionEditor.SetFavoritesOnly(bool)
+  fullName.vb: PixelUnitStudio.LegionEditor.SetFavoritesOnly(Boolean)
+  nameWithType: LegionEditor.SetFavoritesOnly(bool)
+  nameWithType.vb: LegionEditor.SetFavoritesOnly(Boolean)
+- uid: PixelUnitStudio.LegionEditor.SetFavoritesOnly*
+  name: SetFavoritesOnly
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetFavoritesOnly_
+  commentId: Overload:PixelUnitStudio.LegionEditor.SetFavoritesOnly
+  fullName: PixelUnitStudio.LegionEditor.SetFavoritesOnly
+  nameWithType: LegionEditor.SetFavoritesOnly
 - uid: PixelUnitStudio.LegionEditor.SetPaused(System.Boolean)
   name: SetPaused(bool)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetPaused_System_Boolean_
@@ -2356,6 +3760,18 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.SetSkin
   fullName: PixelUnitStudio.LegionEditor.SetSkin
   nameWithType: LegionEditor.SetSkin
+- uid: PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  name: SetTheme(LegionTheme)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetTheme_PixelUnitStudio_LegionTheme_
+  commentId: M:PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  fullName: PixelUnitStudio.LegionEditor.SetTheme(PixelUnitStudio.LegionTheme)
+  nameWithType: LegionEditor.SetTheme(LegionTheme)
+- uid: PixelUnitStudio.LegionEditor.SetTheme*
+  name: SetTheme
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetTheme_
+  commentId: Overload:PixelUnitStudio.LegionEditor.SetTheme
+  fullName: PixelUnitStudio.LegionEditor.SetTheme
+  nameWithType: LegionEditor.SetTheme
 - uid: PixelUnitStudio.LegionEditor.SetZoom(System.Int32)
   name: SetZoom(int)
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_SetZoom_System_Int32_
@@ -2386,6 +3802,60 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.SlotTitle
   fullName: PixelUnitStudio.LegionEditor.SlotTitle
   nameWithType: LegionEditor.SlotTitle
+- uid: PixelUnitStudio.LegionEditor.Theme
+  name: Theme
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Theme
+  commentId: P:PixelUnitStudio.LegionEditor.Theme
+  fullName: PixelUnitStudio.LegionEditor.Theme
+  nameWithType: LegionEditor.Theme
+- uid: PixelUnitStudio.LegionEditor.Theme*
+  name: Theme
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Theme_
+  commentId: Overload:PixelUnitStudio.LegionEditor.Theme
+  fullName: PixelUnitStudio.LegionEditor.Theme
+  nameWithType: LegionEditor.Theme
+- uid: PixelUnitStudio.LegionEditor.ThemesOpen
+  name: ThemesOpen
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ThemesOpen
+  commentId: P:PixelUnitStudio.LegionEditor.ThemesOpen
+  fullName: PixelUnitStudio.LegionEditor.ThemesOpen
+  nameWithType: LegionEditor.ThemesOpen
+- uid: PixelUnitStudio.LegionEditor.ThemesOpen*
+  name: ThemesOpen
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ThemesOpen_
+  commentId: Overload:PixelUnitStudio.LegionEditor.ThemesOpen
+  fullName: PixelUnitStudio.LegionEditor.ThemesOpen
+  nameWithType: LegionEditor.ThemesOpen
+- uid: PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)
+  name: ToggleFavorite(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleFavorite_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.ToggleFavorite(System.String)
+  name.vb: ToggleFavorite(String)
+  fullName: PixelUnitStudio.LegionEditor.ToggleFavorite(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.ToggleFavorite(String)
+  nameWithType: LegionEditor.ToggleFavorite(string)
+  nameWithType.vb: LegionEditor.ToggleFavorite(String)
+- uid: PixelUnitStudio.LegionEditor.ToggleFavorite*
+  name: ToggleFavorite
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleFavorite_
+  commentId: Overload:PixelUnitStudio.LegionEditor.ToggleFavorite
+  fullName: PixelUnitStudio.LegionEditor.ToggleFavorite
+  nameWithType: LegionEditor.ToggleFavorite
+- uid: PixelUnitStudio.LegionEditor.ToggleLock(System.String)
+  name: ToggleLock(string)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleLock_System_String_
+  commentId: M:PixelUnitStudio.LegionEditor.ToggleLock(System.String)
+  name.vb: ToggleLock(String)
+  fullName: PixelUnitStudio.LegionEditor.ToggleLock(string)
+  fullName.vb: PixelUnitStudio.LegionEditor.ToggleLock(String)
+  nameWithType: LegionEditor.ToggleLock(string)
+  nameWithType.vb: LegionEditor.ToggleLock(String)
+- uid: PixelUnitStudio.LegionEditor.ToggleLock*
+  name: ToggleLock
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_ToggleLock_
+  commentId: Overload:PixelUnitStudio.LegionEditor.ToggleLock
+  fullName: PixelUnitStudio.LegionEditor.ToggleLock
+  nameWithType: LegionEditor.ToggleLock
 - uid: PixelUnitStudio.LegionEditor.Undo
   name: Undo()
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_Undo
@@ -2413,12 +3883,33 @@ references:
   commentId: Overload:PixelUnitStudio.LegionEditor.WeaponKind
   fullName: PixelUnitStudio.LegionEditor.WeaponKind
   nameWithType: LegionEditor.WeaponKind
+- uid: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
+  name: WriteFavorites(IEnumerable<string>)
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_WriteFavorites_System_Collections_Generic_IEnumerable_System_String__
+  commentId: M:PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable{System.String})
+  name.vb: WriteFavorites(IEnumerable(Of String))
+  fullName: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable<string>)
+  fullName.vb: PixelUnitStudio.LegionEditor.WriteFavorites(System.Collections.Generic.IEnumerable(Of String))
+  nameWithType: LegionEditor.WriteFavorites(IEnumerable<string>)
+  nameWithType.vb: LegionEditor.WriteFavorites(IEnumerable(Of String))
+- uid: PixelUnitStudio.LegionEditor.WriteFavorites*
+  name: WriteFavorites
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_WriteFavorites_
+  commentId: Overload:PixelUnitStudio.LegionEditor.WriteFavorites
+  fullName: PixelUnitStudio.LegionEditor.WriteFavorites
+  nameWithType: LegionEditor.WriteFavorites
 - uid: PixelUnitStudio.LegionEditor.catalog
   name: catalog
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_catalog
   commentId: F:PixelUnitStudio.LegionEditor.catalog
   fullName: PixelUnitStudio.LegionEditor.catalog
   nameWithType: LegionEditor.catalog
+- uid: PixelUnitStudio.LegionEditor.themes
+  name: themes
+  href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_themes
+  commentId: F:PixelUnitStudio.LegionEditor.themes
+  fullName: PixelUnitStudio.LegionEditor.themes
+  nameWithType: LegionEditor.themes
 - uid: PixelUnitStudio.LegionEditor.unitFolder
   name: unitFolder
   href: reference/PixelUnitStudio.LegionEditor.html#PixelUnitStudio_LegionEditor_unitFolder
@@ -2524,6 +4015,252 @@ references:
   commentId: F:PixelUnitStudio.LegionEvents.returnToIdle
   fullName: PixelUnitStudio.LegionEvents.returnToIdle
   nameWithType: LegionEvents.returnToIdle
+- uid: PixelUnitStudio.LegionPaletteStore
+  name: LegionPaletteStore
+  href: reference/PixelUnitStudio.LegionPaletteStore.html
+  commentId: T:PixelUnitStudio.LegionPaletteStore
+  fullName: PixelUnitStudio.LegionPaletteStore
+  nameWithType: LegionPaletteStore
+- uid: PixelUnitStudio.LegionPaletteStore.#ctor
+  name: LegionPaletteStore()
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore__ctor
+  commentId: M:PixelUnitStudio.LegionPaletteStore.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionPaletteStore.LegionPaletteStore()
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.New()
+  nameWithType: LegionPaletteStore.LegionPaletteStore()
+  nameWithType.vb: LegionPaletteStore.New()
+- uid: PixelUnitStudio.LegionPaletteStore.#ctor*
+  name: LegionPaletteStore
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore__ctor_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionPaletteStore.LegionPaletteStore
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.New
+  nameWithType: LegionPaletteStore.LegionPaletteStore
+  nameWithType.vb: LegionPaletteStore.New
+- uid: PixelUnitStudio.LegionPaletteStore.All
+  name: All()
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_All
+  commentId: M:PixelUnitStudio.LegionPaletteStore.All
+  fullName: PixelUnitStudio.LegionPaletteStore.All()
+  nameWithType: LegionPaletteStore.All()
+- uid: PixelUnitStudio.LegionPaletteStore.All*
+  name: All
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_All_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.All
+  fullName: PixelUnitStudio.LegionPaletteStore.All
+  nameWithType: LegionPaletteStore.All
+- uid: PixelUnitStudio.LegionPaletteStore.Count
+  name: Count
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Count
+  commentId: P:PixelUnitStudio.LegionPaletteStore.Count
+  fullName: PixelUnitStudio.LegionPaletteStore.Count
+  nameWithType: LegionPaletteStore.Count
+- uid: PixelUnitStudio.LegionPaletteStore.Count*
+  name: Count
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Count_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Count
+  fullName: PixelUnitStudio.LegionPaletteStore.Count
+  nameWithType: LegionPaletteStore.Count
+- uid: PixelUnitStudio.LegionPaletteStore.FileName
+  name: FileName
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_FileName
+  commentId: F:PixelUnitStudio.LegionPaletteStore.FileName
+  fullName: PixelUnitStudio.LegionPaletteStore.FileName
+  nameWithType: LegionPaletteStore.FileName
+- uid: PixelUnitStudio.LegionPaletteStore.Find(System.String)
+  name: Find(string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Find_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Find(System.String)
+  name.vb: Find(String)
+  fullName: PixelUnitStudio.LegionPaletteStore.Find(string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Find(String)
+  nameWithType: LegionPaletteStore.Find(string)
+  nameWithType.vb: LegionPaletteStore.Find(String)
+- uid: PixelUnitStudio.LegionPaletteStore.Find*
+  name: Find
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Find_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Find
+  fullName: PixelUnitStudio.LegionPaletteStore.Find
+  nameWithType: LegionPaletteStore.Find
+- uid: PixelUnitStudio.LegionPaletteStore.HexOf(System.String)
+  name: HexOf(string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_HexOf_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.HexOf(System.String)
+  name.vb: HexOf(String)
+  fullName: PixelUnitStudio.LegionPaletteStore.HexOf(string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.HexOf(String)
+  nameWithType: LegionPaletteStore.HexOf(string)
+  nameWithType.vb: LegionPaletteStore.HexOf(String)
+- uid: PixelUnitStudio.LegionPaletteStore.HexOf*
+  name: HexOf
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_HexOf_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.HexOf
+  fullName: PixelUnitStudio.LegionPaletteStore.HexOf
+  nameWithType: LegionPaletteStore.HexOf
+- uid: PixelUnitStudio.LegionPaletteStore.Names
+  name: Names
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Names
+  commentId: P:PixelUnitStudio.LegionPaletteStore.Names
+  fullName: PixelUnitStudio.LegionPaletteStore.Names
+  nameWithType: LegionPaletteStore.Names
+- uid: PixelUnitStudio.LegionPaletteStore.Names*
+  name: Names
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Names_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Names
+  fullName: PixelUnitStudio.LegionPaletteStore.Names
+  nameWithType: LegionPaletteStore.Names
+- uid: PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)
+  name: PaletteOf(string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PaletteOf_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.PaletteOf(System.String)
+  name.vb: PaletteOf(String)
+  fullName: PixelUnitStudio.LegionPaletteStore.PaletteOf(string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.PaletteOf(String)
+  nameWithType: LegionPaletteStore.PaletteOf(string)
+  nameWithType.vb: LegionPaletteStore.PaletteOf(String)
+- uid: PixelUnitStudio.LegionPaletteStore.PaletteOf*
+  name: PaletteOf
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PaletteOf_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.PaletteOf
+  fullName: PixelUnitStudio.LegionPaletteStore.PaletteOf
+  nameWithType: LegionPaletteStore.PaletteOf
+- uid: PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)
+  name: Palettes(string, bool)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Palettes_System_String_System_Boolean_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Palettes(System.String,System.Boolean)
+  name.vb: Palettes(String, Boolean)
+  fullName: PixelUnitStudio.LegionPaletteStore.Palettes(string, bool)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Palettes(String, Boolean)
+  nameWithType: LegionPaletteStore.Palettes(string, bool)
+  nameWithType.vb: LegionPaletteStore.Palettes(String, Boolean)
+- uid: PixelUnitStudio.LegionPaletteStore.Palettes*
+  name: Palettes
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Palettes_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Palettes
+  fullName: PixelUnitStudio.LegionPaletteStore.Palettes
+  nameWithType: LegionPaletteStore.Palettes
+- uid: PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)
+  name: PalettesPath(string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PalettesPath_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.PalettesPath(System.String)
+  name.vb: PalettesPath(String)
+  fullName: PixelUnitStudio.LegionPaletteStore.PalettesPath(string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.PalettesPath(String)
+  nameWithType: LegionPaletteStore.PalettesPath(string)
+  nameWithType.vb: LegionPaletteStore.PalettesPath(String)
+- uid: PixelUnitStudio.LegionPaletteStore.PalettesPath*
+  name: PalettesPath
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_PalettesPath_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.PalettesPath
+  fullName: PixelUnitStudio.LegionPaletteStore.PalettesPath
+  nameWithType: LegionPaletteStore.PalettesPath
+- uid: PixelUnitStudio.LegionPaletteStore.Preset
+  name: LegionPaletteStore.Preset
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html
+  commentId: T:PixelUnitStudio.LegionPaletteStore.Preset
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset
+  nameWithType: LegionPaletteStore.Preset
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.#ctor
+  name: Preset()
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset__ctor
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Preset.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.Preset()
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Preset.New()
+  nameWithType: LegionPaletteStore.Preset.Preset()
+  nameWithType.vb: LegionPaletteStore.Preset.New()
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.#ctor*
+  name: Preset
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset__ctor_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Preset.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.Preset
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Preset.New
+  nameWithType: LegionPaletteStore.Preset.Preset
+  nameWithType.vb: LegionPaletteStore.Preset.New
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.Palette
+  name: Palette
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset_Palette
+  commentId: P:PixelUnitStudio.LegionPaletteStore.Preset.Palette
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.Palette
+  nameWithType: LegionPaletteStore.Preset.Palette
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.Palette*
+  name: Palette
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset_Palette_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Preset.Palette
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.Palette
+  nameWithType: LegionPaletteStore.Preset.Palette
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.hex
+  name: hex
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset_hex
+  commentId: F:PixelUnitStudio.LegionPaletteStore.Preset.hex
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.hex
+  nameWithType: LegionPaletteStore.Preset.hex
+- uid: PixelUnitStudio.LegionPaletteStore.Preset.name
+  name: name
+  href: reference/PixelUnitStudio.LegionPaletteStore.Preset.html#PixelUnitStudio_LegionPaletteStore_Preset_name
+  commentId: F:PixelUnitStudio.LegionPaletteStore.Preset.name
+  fullName: PixelUnitStudio.LegionPaletteStore.Preset.name
+  nameWithType: LegionPaletteStore.Preset.name
+- uid: PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)
+  name: Put(string, string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Put_System_String_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Put(System.String,System.String)
+  name.vb: Put(String, String)
+  fullName: PixelUnitStudio.LegionPaletteStore.Put(string, string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Put(String, String)
+  nameWithType: LegionPaletteStore.Put(string, string)
+  nameWithType.vb: LegionPaletteStore.Put(String, String)
+- uid: PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)
+  name: Put(string, Color)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Put_System_String_UnityEngine_Color_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Put(System.String,UnityEngine.Color)
+  name.vb: Put(String, Color)
+  fullName: PixelUnitStudio.LegionPaletteStore.Put(string, UnityEngine.Color)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Put(String, UnityEngine.Color)
+  nameWithType: LegionPaletteStore.Put(string, Color)
+  nameWithType.vb: LegionPaletteStore.Put(String, Color)
+- uid: PixelUnitStudio.LegionPaletteStore.Put*
+  name: Put
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Put_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Put
+  fullName: PixelUnitStudio.LegionPaletteStore.Put
+  nameWithType: LegionPaletteStore.Put
+- uid: PixelUnitStudio.LegionPaletteStore.Remove(System.String)
+  name: Remove(string)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Remove_System_String_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.Remove(System.String)
+  name.vb: Remove(String)
+  fullName: PixelUnitStudio.LegionPaletteStore.Remove(string)
+  fullName.vb: PixelUnitStudio.LegionPaletteStore.Remove(String)
+  nameWithType: LegionPaletteStore.Remove(string)
+  nameWithType.vb: LegionPaletteStore.Remove(String)
+- uid: PixelUnitStudio.LegionPaletteStore.Remove*
+  name: Remove
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_Remove_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.Remove
+  fullName: PixelUnitStudio.LegionPaletteStore.Remove
+  nameWithType: LegionPaletteStore.Remove
+- uid: PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  name: SavePalettes(LegionPaletteStore)
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_SavePalettes_PixelUnitStudio_LegionPaletteStore_
+  commentId: M:PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  fullName: PixelUnitStudio.LegionPaletteStore.SavePalettes(PixelUnitStudio.LegionPaletteStore)
+  nameWithType: LegionPaletteStore.SavePalettes(LegionPaletteStore)
+- uid: PixelUnitStudio.LegionPaletteStore.SavePalettes*
+  name: SavePalettes
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_SavePalettes_
+  commentId: Overload:PixelUnitStudio.LegionPaletteStore.SavePalettes
+  fullName: PixelUnitStudio.LegionPaletteStore.SavePalettes
+  nameWithType: LegionPaletteStore.SavePalettes
+- uid: PixelUnitStudio.LegionPaletteStore.presets
+  name: presets
+  href: reference/PixelUnitStudio.LegionPaletteStore.html#PixelUnitStudio_LegionPaletteStore_presets
+  commentId: F:PixelUnitStudio.LegionPaletteStore.presets
+  fullName: PixelUnitStudio.LegionPaletteStore.presets
+  nameWithType: LegionPaletteStore.presets
 - uid: PixelUnitStudio.LegionPixelCamera
   name: LegionPixelCamera
   href: reference/PixelUnitStudio.LegionPixelCamera.html
@@ -2830,6 +4567,12 @@ references:
   commentId: Overload:PixelUnitStudio.LegionRecipe.Parse
   fullName: PixelUnitStudio.LegionRecipe.Parse
   nameWithType: LegionRecipe.Parse
+- uid: PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
+  name: Random(LegionCatalog, LegionTheme, Random)
+  href: reference/PixelUnitStudio.LegionRecipe.html#PixelUnitStudio_LegionRecipe_Random_PixelUnitStudio_LegionCatalog_PixelUnitStudio_LegionTheme_System_Random_
+  commentId: M:PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,PixelUnitStudio.LegionTheme,System.Random)
+  fullName: PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog, PixelUnitStudio.LegionTheme, System.Random)
+  nameWithType: LegionRecipe.Random(LegionCatalog, LegionTheme, Random)
 - uid: PixelUnitStudio.LegionRecipe.Random(PixelUnitStudio.LegionCatalog,System.Random)
   name: Random(LegionCatalog, Random)
   href: reference/PixelUnitStudio.LegionRecipe.html#PixelUnitStudio_LegionRecipe_Random_PixelUnitStudio_LegionCatalog_System_Random_
@@ -2887,6 +4630,312 @@ references:
   commentId: Overload:PixelUnitStudio.LegionRecipe.ToString
   fullName: PixelUnitStudio.LegionRecipe.ToString
   nameWithType: LegionRecipe.ToString
+- uid: PixelUnitStudio.LegionRotSprite
+  name: LegionRotSprite
+  href: reference/PixelUnitStudio.LegionRotSprite.html
+  commentId: T:PixelUnitStudio.LegionRotSprite
+  fullName: PixelUnitStudio.LegionRotSprite
+  nameWithType: LegionRotSprite
+- uid: PixelUnitStudio.LegionRotSprite.CachedCount
+  name: CachedCount
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_CachedCount
+  commentId: P:PixelUnitStudio.LegionRotSprite.CachedCount
+  fullName: PixelUnitStudio.LegionRotSprite.CachedCount
+  nameWithType: LegionRotSprite.CachedCount
+- uid: PixelUnitStudio.LegionRotSprite.CachedCount*
+  name: CachedCount
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_CachedCount_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.CachedCount
+  fullName: PixelUnitStudio.LegionRotSprite.CachedCount
+  nameWithType: LegionRotSprite.CachedCount
+- uid: PixelUnitStudio.LegionRotSprite.ClearCache
+  name: ClearCache()
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_ClearCache
+  commentId: M:PixelUnitStudio.LegionRotSprite.ClearCache
+  fullName: PixelUnitStudio.LegionRotSprite.ClearCache()
+  nameWithType: LegionRotSprite.ClearCache()
+- uid: PixelUnitStudio.LegionRotSprite.ClearCache*
+  name: ClearCache
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_ClearCache_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.ClearCache
+  fullName: PixelUnitStudio.LegionRotSprite.ClearCache
+  nameWithType: LegionRotSprite.ClearCache
+- uid: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  name: Rotate(Color32[], int, int, Vector2, int, out int)
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotate_UnityEngine_Color32___System_Int32_System_Int32_UnityEngine_Vector2_System_Int32_System_Int32__
+  commentId: M:PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[],System.Int32,System.Int32,UnityEngine.Vector2,System.Int32,System.Int32@)
+  name.vb: Rotate(Color32(), Integer, Integer, Vector2, Integer, Integer)
+  fullName: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32[], int, int, UnityEngine.Vector2, int, out int)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Rotate(UnityEngine.Color32(), Integer, Integer, UnityEngine.Vector2, Integer, Integer)
+  nameWithType: LegionRotSprite.Rotate(Color32[], int, int, Vector2, int, out int)
+  nameWithType.vb: LegionRotSprite.Rotate(Color32(), Integer, Integer, Vector2, Integer, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Rotate*
+  name: Rotate
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotate_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Rotate
+  fullName: PixelUnitStudio.LegionRotSprite.Rotate
+  nameWithType: LegionRotSprite.Rotate
+- uid: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite,System.Int32)
+  name: Rotated(Sprite, int)
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotated_UnityEngine_Sprite_System_Int32_
+  commentId: M:PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite,System.Int32)
+  name.vb: Rotated(Sprite, Integer)
+  fullName: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite, int)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Rotated(UnityEngine.Sprite, Integer)
+  nameWithType: LegionRotSprite.Rotated(Sprite, int)
+  nameWithType.vb: LegionRotSprite.Rotated(Sprite, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Rotated*
+  name: Rotated
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Rotated_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Rotated
+  fullName: PixelUnitStudio.LegionRotSprite.Rotated
+  nameWithType: LegionRotSprite.Rotated
+- uid: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  name: Scale2x(Color32[], int, int)
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Scale2x_UnityEngine_Color32___System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[],System.Int32,System.Int32)
+  name.vb: Scale2x(Color32(), Integer, Integer)
+  fullName: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32[], int, int)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Scale2x(UnityEngine.Color32(), Integer, Integer)
+  nameWithType: LegionRotSprite.Scale2x(Color32[], int, int)
+  nameWithType.vb: LegionRotSprite.Scale2x(Color32(), Integer, Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Scale2x*
+  name: Scale2x
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Scale2x_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Scale2x
+  fullName: PixelUnitStudio.LegionRotSprite.Scale2x
+  nameWithType: LegionRotSprite.Scale2x
+- uid: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[],System.Int32)
+  name: Tidy(Color32[], int)
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Tidy_UnityEngine_Color32___System_Int32_
+  commentId: M:PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[],System.Int32)
+  name.vb: Tidy(Color32(), Integer)
+  fullName: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32[], int)
+  fullName.vb: PixelUnitStudio.LegionRotSprite.Tidy(UnityEngine.Color32(), Integer)
+  nameWithType: LegionRotSprite.Tidy(Color32[], int)
+  nameWithType.vb: LegionRotSprite.Tidy(Color32(), Integer)
+- uid: PixelUnitStudio.LegionRotSprite.Tidy*
+  name: Tidy
+  href: reference/PixelUnitStudio.LegionRotSprite.html#PixelUnitStudio_LegionRotSprite_Tidy_
+  commentId: Overload:PixelUnitStudio.LegionRotSprite.Tidy
+  fullName: PixelUnitStudio.LegionRotSprite.Tidy
+  nameWithType: LegionRotSprite.Tidy
+- uid: PixelUnitStudio.LegionSelOut
+  name: LegionSelOut
+  href: reference/PixelUnitStudio.LegionSelOut.html
+  commentId: T:PixelUnitStudio.LegionSelOut
+  fullName: PixelUnitStudio.LegionSelOut
+  nameWithType: LegionSelOut
+- uid: PixelUnitStudio.LegionSelOut.ClearCache
+  name: ClearCache()
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_ClearCache
+  commentId: M:PixelUnitStudio.LegionSelOut.ClearCache
+  fullName: PixelUnitStudio.LegionSelOut.ClearCache()
+  nameWithType: LegionSelOut.ClearCache()
+- uid: PixelUnitStudio.LegionSelOut.ClearCache*
+  name: ClearCache
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_ClearCache_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.ClearCache
+  fullName: PixelUnitStudio.LegionSelOut.ClearCache
+  nameWithType: LegionSelOut.ClearCache
+- uid: PixelUnitStudio.LegionSelOut.DefaultToneWeight
+  name: DefaultToneWeight
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_DefaultToneWeight
+  commentId: F:PixelUnitStudio.LegionSelOut.DefaultToneWeight
+  fullName: PixelUnitStudio.LegionSelOut.DefaultToneWeight
+  nameWithType: LegionSelOut.DefaultToneWeight
+- uid: PixelUnitStudio.LegionSelOut.Ink
+  name: Ink
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Ink
+  commentId: F:PixelUnitStudio.LegionSelOut.Ink
+  fullName: PixelUnitStudio.LegionSelOut.Ink
+  nameWithType: LegionSelOut.Ink
+- uid: PixelUnitStudio.LegionSelOut.IsInk(UnityEngine.Color32)
+  name: IsInk(Color32)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_IsInk_UnityEngine_Color32_
+  commentId: M:PixelUnitStudio.LegionSelOut.IsInk(UnityEngine.Color32)
+  fullName: PixelUnitStudio.LegionSelOut.IsInk(UnityEngine.Color32)
+  nameWithType: LegionSelOut.IsInk(Color32)
+- uid: PixelUnitStudio.LegionSelOut.IsInk*
+  name: IsInk
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_IsInk_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.IsInk
+  fullName: PixelUnitStudio.LegionSelOut.IsInk
+  nameWithType: LegionSelOut.IsInk
+- uid: PixelUnitStudio.LegionSelOut.Luma(UnityEngine.Color32)
+  name: Luma(Color32)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Luma_UnityEngine_Color32_
+  commentId: M:PixelUnitStudio.LegionSelOut.Luma(UnityEngine.Color32)
+  fullName: PixelUnitStudio.LegionSelOut.Luma(UnityEngine.Color32)
+  nameWithType: LegionSelOut.Luma(Color32)
+- uid: PixelUnitStudio.LegionSelOut.Luma*
+  name: Luma
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Luma_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.Luma
+  fullName: PixelUnitStudio.LegionSelOut.Luma
+  nameWithType: LegionSelOut.Luma
+- uid: PixelUnitStudio.LegionSelOut.Merge(UnityEngine.Color32[],UnityEngine.Color32[],System.Int32,System.Int32,System.Single)
+  name: Merge(Color32[], Color32[], int, int, float)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Merge_UnityEngine_Color32___UnityEngine_Color32___System_Int32_System_Int32_System_Single_
+  commentId: M:PixelUnitStudio.LegionSelOut.Merge(UnityEngine.Color32[],UnityEngine.Color32[],System.Int32,System.Int32,System.Single)
+  name.vb: Merge(Color32(), Color32(), Integer, Integer, Single)
+  fullName: PixelUnitStudio.LegionSelOut.Merge(UnityEngine.Color32[], UnityEngine.Color32[], int, int, float)
+  fullName.vb: PixelUnitStudio.LegionSelOut.Merge(UnityEngine.Color32(), UnityEngine.Color32(), Integer, Integer, Single)
+  nameWithType: LegionSelOut.Merge(Color32[], Color32[], int, int, float)
+  nameWithType.vb: LegionSelOut.Merge(Color32(), Color32(), Integer, Integer, Single)
+- uid: PixelUnitStudio.LegionSelOut.Merge*
+  name: Merge
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Merge_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.Merge
+  fullName: PixelUnitStudio.LegionSelOut.Merge
+  nameWithType: LegionSelOut.Merge
+- uid: PixelUnitStudio.LegionSelOut.MinPartPixels
+  name: MinPartPixels
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_MinPartPixels
+  commentId: F:PixelUnitStudio.LegionSelOut.MinPartPixels
+  fullName: PixelUnitStudio.LegionSelOut.MinPartPixels
+  nameWithType: LegionSelOut.MinPartPixels
+- uid: PixelUnitStudio.LegionSelOut.Mix(UnityEngine.Color32,UnityEngine.Color32,System.Single)
+  name: Mix(Color32, Color32, float)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Mix_UnityEngine_Color32_UnityEngine_Color32_System_Single_
+  commentId: M:PixelUnitStudio.LegionSelOut.Mix(UnityEngine.Color32,UnityEngine.Color32,System.Single)
+  name.vb: Mix(Color32, Color32, Single)
+  fullName: PixelUnitStudio.LegionSelOut.Mix(UnityEngine.Color32, UnityEngine.Color32, float)
+  fullName.vb: PixelUnitStudio.LegionSelOut.Mix(UnityEngine.Color32, UnityEngine.Color32, Single)
+  nameWithType: LegionSelOut.Mix(Color32, Color32, float)
+  nameWithType.vb: LegionSelOut.Mix(Color32, Color32, Single)
+- uid: PixelUnitStudio.LegionSelOut.Mix*
+  name: Mix
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Mix_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.Mix
+  fullName: PixelUnitStudio.LegionSelOut.Mix
+  nameWithType: LegionSelOut.Mix
+- uid: PixelUnitStudio.LegionSelOut.Recolour(UnityEngine.Color32[],System.Int32,System.Int32)
+  name: Recolour(Color32[], int, int)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Recolour_UnityEngine_Color32___System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.LegionSelOut.Recolour(UnityEngine.Color32[],System.Int32,System.Int32)
+  name.vb: Recolour(Color32(), Integer, Integer)
+  fullName: PixelUnitStudio.LegionSelOut.Recolour(UnityEngine.Color32[], int, int)
+  fullName.vb: PixelUnitStudio.LegionSelOut.Recolour(UnityEngine.Color32(), Integer, Integer)
+  nameWithType: LegionSelOut.Recolour(Color32[], int, int)
+  nameWithType.vb: LegionSelOut.Recolour(Color32(), Integer, Integer)
+- uid: PixelUnitStudio.LegionSelOut.Recolour*
+  name: Recolour
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Recolour_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.Recolour
+  fullName: PixelUnitStudio.LegionSelOut.Recolour
+  nameWithType: LegionSelOut.Recolour
+- uid: PixelUnitStudio.LegionSelOut.ToneWeight
+  name: ToneWeight
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_ToneWeight
+  commentId: F:PixelUnitStudio.LegionSelOut.ToneWeight
+  fullName: PixelUnitStudio.LegionSelOut.ToneWeight
+  nameWithType: LegionSelOut.ToneWeight
+- uid: PixelUnitStudio.LegionSelOut.Variant(UnityEngine.Sprite)
+  name: Variant(Sprite)
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Variant_UnityEngine_Sprite_
+  commentId: M:PixelUnitStudio.LegionSelOut.Variant(UnityEngine.Sprite)
+  fullName: PixelUnitStudio.LegionSelOut.Variant(UnityEngine.Sprite)
+  nameWithType: LegionSelOut.Variant(Sprite)
+- uid: PixelUnitStudio.LegionSelOut.Variant*
+  name: Variant
+  href: reference/PixelUnitStudio.LegionSelOut.html#PixelUnitStudio_LegionSelOut_Variant_
+  commentId: Overload:PixelUnitStudio.LegionSelOut.Variant
+  fullName: PixelUnitStudio.LegionSelOut.Variant
+  nameWithType: LegionSelOut.Variant
+- uid: PixelUnitStudio.LegionSheetEvents
+  name: LegionSheetEvents
+  href: reference/PixelUnitStudio.LegionSheetEvents.html
+  commentId: T:PixelUnitStudio.LegionSheetEvents
+  fullName: PixelUnitStudio.LegionSheetEvents
+  nameWithType: LegionSheetEvents
+- uid: PixelUnitStudio.LegionSheetEvents.#ctor
+  name: LegionSheetEvents()
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents__ctor
+  commentId: M:PixelUnitStudio.LegionSheetEvents.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionSheetEvents.LegionSheetEvents()
+  fullName.vb: PixelUnitStudio.LegionSheetEvents.New()
+  nameWithType: LegionSheetEvents.LegionSheetEvents()
+  nameWithType.vb: LegionSheetEvents.New()
+- uid: PixelUnitStudio.LegionSheetEvents.#ctor*
+  name: LegionSheetEvents
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents__ctor_
+  commentId: Overload:PixelUnitStudio.LegionSheetEvents.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionSheetEvents.LegionSheetEvents
+  fullName.vb: PixelUnitStudio.LegionSheetEvents.New
+  nameWithType: LegionSheetEvents.LegionSheetEvents
+  nameWithType.vb: LegionSheetEvents.New
+- uid: PixelUnitStudio.LegionSheetEvents.Cast
+  name: Cast
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_Cast
+  commentId: F:PixelUnitStudio.LegionSheetEvents.Cast
+  fullName: PixelUnitStudio.LegionSheetEvents.Cast
+  nameWithType: LegionSheetEvents.Cast
+- uid: PixelUnitStudio.LegionSheetEvents.End
+  name: End
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_End
+  commentId: F:PixelUnitStudio.LegionSheetEvents.End
+  fullName: PixelUnitStudio.LegionSheetEvents.End
+  nameWithType: LegionSheetEvents.End
+- uid: PixelUnitStudio.LegionSheetEvents.Fired
+  name: Fired
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_Fired
+  commentId: E:PixelUnitStudio.LegionSheetEvents.Fired
+  fullName: PixelUnitStudio.LegionSheetEvents.Fired
+  nameWithType: LegionSheetEvents.Fired
+- uid: PixelUnitStudio.LegionSheetEvents.FunctionOf(System.String)
+  name: FunctionOf(string)
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_FunctionOf_System_String_
+  commentId: M:PixelUnitStudio.LegionSheetEvents.FunctionOf(System.String)
+  name.vb: FunctionOf(String)
+  fullName: PixelUnitStudio.LegionSheetEvents.FunctionOf(string)
+  fullName.vb: PixelUnitStudio.LegionSheetEvents.FunctionOf(String)
+  nameWithType: LegionSheetEvents.FunctionOf(string)
+  nameWithType.vb: LegionSheetEvents.FunctionOf(String)
+- uid: PixelUnitStudio.LegionSheetEvents.FunctionOf*
+  name: FunctionOf
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_FunctionOf_
+  commentId: Overload:PixelUnitStudio.LegionSheetEvents.FunctionOf
+  fullName: PixelUnitStudio.LegionSheetEvents.FunctionOf
+  nameWithType: LegionSheetEvents.FunctionOf
+- uid: PixelUnitStudio.LegionSheetEvents.Hit
+  name: Hit
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_Hit
+  commentId: F:PixelUnitStudio.LegionSheetEvents.Hit
+  fullName: PixelUnitStudio.LegionSheetEvents.Hit
+  nameWithType: LegionSheetEvents.Hit
+- uid: PixelUnitStudio.LegionSheetEvents.idleState
+  name: idleState
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_idleState
+  commentId: F:PixelUnitStudio.LegionSheetEvents.idleState
+  fullName: PixelUnitStudio.LegionSheetEvents.idleState
+  nameWithType: LegionSheetEvents.idleState
+- uid: PixelUnitStudio.LegionSheetEvents.onCast
+  name: onCast
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_onCast
+  commentId: F:PixelUnitStudio.LegionSheetEvents.onCast
+  fullName: PixelUnitStudio.LegionSheetEvents.onCast
+  nameWithType: LegionSheetEvents.onCast
+- uid: PixelUnitStudio.LegionSheetEvents.onEnd
+  name: onEnd
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_onEnd
+  commentId: F:PixelUnitStudio.LegionSheetEvents.onEnd
+  fullName: PixelUnitStudio.LegionSheetEvents.onEnd
+  nameWithType: LegionSheetEvents.onEnd
+- uid: PixelUnitStudio.LegionSheetEvents.onHit
+  name: onHit
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_onHit
+  commentId: F:PixelUnitStudio.LegionSheetEvents.onHit
+  fullName: PixelUnitStudio.LegionSheetEvents.onHit
+  nameWithType: LegionSheetEvents.onHit
+- uid: PixelUnitStudio.LegionSheetEvents.returnToIdle
+  name: returnToIdle
+  href: reference/PixelUnitStudio.LegionSheetEvents.html#PixelUnitStudio_LegionSheetEvents_returnToIdle
+  commentId: F:PixelUnitStudio.LegionSheetEvents.returnToIdle
+  fullName: PixelUnitStudio.LegionSheetEvents.returnToIdle
+  nameWithType: LegionSheetEvents.returnToIdle
 - uid: PixelUnitStudio.LegionStore
   name: LegionStore
   href: reference/PixelUnitStudio.LegionStore.html
@@ -3037,6 +5086,282 @@ references:
   commentId: Overload:PixelUnitStudio.LegionStore.Saved
   fullName: PixelUnitStudio.LegionStore.Saved
   nameWithType: LegionStore.Saved
+- uid: PixelUnitStudio.LegionTheme
+  name: LegionTheme
+  href: reference/PixelUnitStudio.LegionTheme.html
+  commentId: T:PixelUnitStudio.LegionTheme
+  fullName: PixelUnitStudio.LegionTheme
+  nameWithType: LegionTheme
+- uid: PixelUnitStudio.LegionTheme.#ctor
+  name: LegionTheme()
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme__ctor
+  commentId: M:PixelUnitStudio.LegionTheme.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionTheme.LegionTheme()
+  fullName.vb: PixelUnitStudio.LegionTheme.New()
+  nameWithType: LegionTheme.LegionTheme()
+  nameWithType.vb: LegionTheme.New()
+- uid: PixelUnitStudio.LegionTheme.#ctor*
+  name: LegionTheme
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme__ctor_
+  commentId: Overload:PixelUnitStudio.LegionTheme.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionTheme.LegionTheme
+  fullName.vb: PixelUnitStudio.LegionTheme.New
+  nameWithType: LegionTheme.LegionTheme
+  nameWithType.vb: LegionTheme.New
+- uid: PixelUnitStudio.LegionTheme.Choice
+  name: LegionTheme.Choice
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html
+  commentId: T:PixelUnitStudio.LegionTheme.Choice
+  fullName: PixelUnitStudio.LegionTheme.Choice
+  nameWithType: LegionTheme.Choice
+- uid: PixelUnitStudio.LegionTheme.Choice.#ctor
+  name: Choice()
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html#PixelUnitStudio_LegionTheme_Choice__ctor
+  commentId: M:PixelUnitStudio.LegionTheme.Choice.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionTheme.Choice.Choice()
+  fullName.vb: PixelUnitStudio.LegionTheme.Choice.New()
+  nameWithType: LegionTheme.Choice.Choice()
+  nameWithType.vb: LegionTheme.Choice.New()
+- uid: PixelUnitStudio.LegionTheme.Choice.#ctor(System.String,System.Single)
+  name: Choice(string, float)
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html#PixelUnitStudio_LegionTheme_Choice__ctor_System_String_System_Single_
+  commentId: M:PixelUnitStudio.LegionTheme.Choice.#ctor(System.String,System.Single)
+  name.vb: New(String, Single)
+  fullName: PixelUnitStudio.LegionTheme.Choice.Choice(string, float)
+  fullName.vb: PixelUnitStudio.LegionTheme.Choice.New(String, Single)
+  nameWithType: LegionTheme.Choice.Choice(string, float)
+  nameWithType.vb: LegionTheme.Choice.New(String, Single)
+- uid: PixelUnitStudio.LegionTheme.Choice.#ctor*
+  name: Choice
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html#PixelUnitStudio_LegionTheme_Choice__ctor_
+  commentId: Overload:PixelUnitStudio.LegionTheme.Choice.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionTheme.Choice.Choice
+  fullName.vb: PixelUnitStudio.LegionTheme.Choice.New
+  nameWithType: LegionTheme.Choice.Choice
+  nameWithType.vb: LegionTheme.Choice.New
+- uid: PixelUnitStudio.LegionTheme.Choice.name
+  name: name
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html#PixelUnitStudio_LegionTheme_Choice_name
+  commentId: F:PixelUnitStudio.LegionTheme.Choice.name
+  fullName: PixelUnitStudio.LegionTheme.Choice.name
+  nameWithType: LegionTheme.Choice.name
+- uid: PixelUnitStudio.LegionTheme.Choice.weight
+  name: weight
+  href: reference/PixelUnitStudio.LegionTheme.Choice.html#PixelUnitStudio_LegionTheme_Choice_weight
+  commentId: F:PixelUnitStudio.LegionTheme.Choice.weight
+  fullName: PixelUnitStudio.LegionTheme.Choice.weight
+  nameWithType: LegionTheme.Choice.weight
+- uid: PixelUnitStudio.LegionTheme.CreateDefault(System.String)
+  name: CreateDefault(string)
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_CreateDefault_System_String_
+  commentId: M:PixelUnitStudio.LegionTheme.CreateDefault(System.String)
+  name.vb: CreateDefault(String)
+  fullName: PixelUnitStudio.LegionTheme.CreateDefault(string)
+  fullName.vb: PixelUnitStudio.LegionTheme.CreateDefault(String)
+  nameWithType: LegionTheme.CreateDefault(string)
+  nameWithType.vb: LegionTheme.CreateDefault(String)
+- uid: PixelUnitStudio.LegionTheme.CreateDefault*
+  name: CreateDefault
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_CreateDefault_
+  commentId: Overload:PixelUnitStudio.LegionTheme.CreateDefault
+  fullName: PixelUnitStudio.LegionTheme.CreateDefault
+  nameWithType: LegionTheme.CreateDefault
+- uid: PixelUnitStudio.LegionTheme.CreateDefaults
+  name: CreateDefaults()
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_CreateDefaults
+  commentId: M:PixelUnitStudio.LegionTheme.CreateDefaults
+  fullName: PixelUnitStudio.LegionTheme.CreateDefaults()
+  nameWithType: LegionTheme.CreateDefaults()
+- uid: PixelUnitStudio.LegionTheme.CreateDefaults*
+  name: CreateDefaults
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_CreateDefaults_
+  commentId: Overload:PixelUnitStudio.LegionTheme.CreateDefaults
+  fullName: PixelUnitStudio.LegionTheme.CreateDefaults
+  nameWithType: LegionTheme.CreateDefaults
+- uid: PixelUnitStudio.LegionTheme.DefaultNames
+  name: DefaultNames
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_DefaultNames
+  commentId: F:PixelUnitStudio.LegionTheme.DefaultNames
+  fullName: PixelUnitStudio.LegionTheme.DefaultNames
+  nameWithType: LegionTheme.DefaultNames
+- uid: PixelUnitStudio.LegionTheme.Pick(System.Collections.Generic.IReadOnlyList{PixelUnitStudio.LegionTheme.Choice},System.Random,System.Func{System.String,System.Boolean})
+  name: Pick(IReadOnlyList<Choice>, Random, Func<string, bool>)
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_Pick_System_Collections_Generic_IReadOnlyList_PixelUnitStudio_LegionTheme_Choice__System_Random_System_Func_System_String_System_Boolean__
+  commentId: M:PixelUnitStudio.LegionTheme.Pick(System.Collections.Generic.IReadOnlyList{PixelUnitStudio.LegionTheme.Choice},System.Random,System.Func{System.String,System.Boolean})
+  name.vb: Pick(IReadOnlyList(Of Choice), Random, Func(Of String, Boolean))
+  fullName: PixelUnitStudio.LegionTheme.Pick(System.Collections.Generic.IReadOnlyList<PixelUnitStudio.LegionTheme.Choice>, System.Random, System.Func<string, bool>)
+  fullName.vb: PixelUnitStudio.LegionTheme.Pick(System.Collections.Generic.IReadOnlyList(Of PixelUnitStudio.LegionTheme.Choice), System.Random, System.Func(Of String, Boolean))
+  nameWithType: LegionTheme.Pick(IReadOnlyList<LegionTheme.Choice>, Random, Func<string, bool>)
+  nameWithType.vb: LegionTheme.Pick(IReadOnlyList(Of LegionTheme.Choice), Random, Func(Of String, Boolean))
+- uid: PixelUnitStudio.LegionTheme.Pick*
+  name: Pick
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_Pick_
+  commentId: Overload:PixelUnitStudio.LegionTheme.Pick
+  fullName: PixelUnitStudio.LegionTheme.Pick
+  nameWithType: LegionTheme.Pick
+- uid: PixelUnitStudio.LegionTheme.PickDye(System.Random)
+  name: PickDye(Random)
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_PickDye_System_Random_
+  commentId: M:PixelUnitStudio.LegionTheme.PickDye(System.Random)
+  fullName: PixelUnitStudio.LegionTheme.PickDye(System.Random)
+  nameWithType: LegionTheme.PickDye(Random)
+- uid: PixelUnitStudio.LegionTheme.PickDye*
+  name: PickDye
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_PickDye_
+  commentId: Overload:PixelUnitStudio.LegionTheme.PickDye
+  fullName: PixelUnitStudio.LegionTheme.PickDye
+  nameWithType: LegionTheme.PickDye
+- uid: PixelUnitStudio.LegionTheme.PickSkin(System.Random)
+  name: PickSkin(Random)
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_PickSkin_System_Random_
+  commentId: M:PixelUnitStudio.LegionTheme.PickSkin(System.Random)
+  fullName: PixelUnitStudio.LegionTheme.PickSkin(System.Random)
+  nameWithType: LegionTheme.PickSkin(Random)
+- uid: PixelUnitStudio.LegionTheme.PickSkin*
+  name: PickSkin
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_PickSkin_
+  commentId: Overload:PixelUnitStudio.LegionTheme.PickSkin
+  fullName: PixelUnitStudio.LegionTheme.PickSkin
+  nameWithType: LegionTheme.PickSkin
+- uid: PixelUnitStudio.LegionTheme.RuleFor(System.String)
+  name: RuleFor(string)
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_RuleFor_System_String_
+  commentId: M:PixelUnitStudio.LegionTheme.RuleFor(System.String)
+  name.vb: RuleFor(String)
+  fullName: PixelUnitStudio.LegionTheme.RuleFor(string)
+  fullName.vb: PixelUnitStudio.LegionTheme.RuleFor(String)
+  nameWithType: LegionTheme.RuleFor(string)
+  nameWithType.vb: LegionTheme.RuleFor(String)
+- uid: PixelUnitStudio.LegionTheme.RuleFor*
+  name: RuleFor
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_RuleFor_
+  commentId: Overload:PixelUnitStudio.LegionTheme.RuleFor
+  fullName: PixelUnitStudio.LegionTheme.RuleFor
+  nameWithType: LegionTheme.RuleFor
+- uid: PixelUnitStudio.LegionTheme.SlotRule
+  name: LegionTheme.SlotRule
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html
+  commentId: T:PixelUnitStudio.LegionTheme.SlotRule
+  fullName: PixelUnitStudio.LegionTheme.SlotRule
+  nameWithType: LegionTheme.SlotRule
+- uid: PixelUnitStudio.LegionTheme.SlotRule.#ctor
+  name: SlotRule()
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule__ctor
+  commentId: M:PixelUnitStudio.LegionTheme.SlotRule.#ctor
+  name.vb: New()
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.SlotRule()
+  fullName.vb: PixelUnitStudio.LegionTheme.SlotRule.New()
+  nameWithType: LegionTheme.SlotRule.SlotRule()
+  nameWithType.vb: LegionTheme.SlotRule.New()
+- uid: PixelUnitStudio.LegionTheme.SlotRule.#ctor(System.String,System.Single,System.String[])
+  name: SlotRule(string, float, params string[])
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule__ctor_System_String_System_Single_System_String___
+  commentId: M:PixelUnitStudio.LegionTheme.SlotRule.#ctor(System.String,System.Single,System.String[])
+  name.vb: New(String, Single, ParamArray String())
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.SlotRule(string, float, params string[])
+  fullName.vb: PixelUnitStudio.LegionTheme.SlotRule.New(String, Single, ParamArray String())
+  nameWithType: LegionTheme.SlotRule.SlotRule(string, float, params string[])
+  nameWithType.vb: LegionTheme.SlotRule.New(String, Single, ParamArray String())
+- uid: PixelUnitStudio.LegionTheme.SlotRule.#ctor*
+  name: SlotRule
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule__ctor_
+  commentId: Overload:PixelUnitStudio.LegionTheme.SlotRule.#ctor
+  name.vb: New
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.SlotRule
+  fullName.vb: PixelUnitStudio.LegionTheme.SlotRule.New
+  nameWithType: LegionTheme.SlotRule.SlotRule
+  nameWithType.vb: LegionTheme.SlotRule.New
+- uid: PixelUnitStudio.LegionTheme.SlotRule.Allows(System.String)
+  name: Allows(string)
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_Allows_System_String_
+  commentId: M:PixelUnitStudio.LegionTheme.SlotRule.Allows(System.String)
+  name.vb: Allows(String)
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.Allows(string)
+  fullName.vb: PixelUnitStudio.LegionTheme.SlotRule.Allows(String)
+  nameWithType: LegionTheme.SlotRule.Allows(string)
+  nameWithType.vb: LegionTheme.SlotRule.Allows(String)
+- uid: PixelUnitStudio.LegionTheme.SlotRule.Allows*
+  name: Allows
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_Allows_
+  commentId: Overload:PixelUnitStudio.LegionTheme.SlotRule.Allows
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.Allows
+  nameWithType: LegionTheme.SlotRule.Allows
+- uid: PixelUnitStudio.LegionTheme.SlotRule.dyeChance
+  name: dyeChance
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_dyeChance
+  commentId: F:PixelUnitStudio.LegionTheme.SlotRule.dyeChance
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.dyeChance
+  nameWithType: LegionTheme.SlotRule.dyeChance
+- uid: PixelUnitStudio.LegionTheme.SlotRule.fillChance
+  name: fillChance
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_fillChance
+  commentId: F:PixelUnitStudio.LegionTheme.SlotRule.fillChance
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.fillChance
+  nameWithType: LegionTheme.SlotRule.fillChance
+- uid: PixelUnitStudio.LegionTheme.SlotRule.options
+  name: options
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_options
+  commentId: F:PixelUnitStudio.LegionTheme.SlotRule.options
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.options
+  nameWithType: LegionTheme.SlotRule.options
+- uid: PixelUnitStudio.LegionTheme.SlotRule.slot
+  name: slot
+  href: reference/PixelUnitStudio.LegionTheme.SlotRule.html#PixelUnitStudio_LegionTheme_SlotRule_slot
+  commentId: F:PixelUnitStudio.LegionTheme.SlotRule.slot
+  fullName: PixelUnitStudio.LegionTheme.SlotRule.slot
+  nameWithType: LegionTheme.SlotRule.slot
+- uid: PixelUnitStudio.LegionTheme.description
+  name: description
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_description
+  commentId: F:PixelUnitStudio.LegionTheme.description
+  fullName: PixelUnitStudio.LegionTheme.description
+  nameWithType: LegionTheme.description
+- uid: PixelUnitStudio.LegionTheme.dyeChance
+  name: dyeChance
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_dyeChance
+  commentId: F:PixelUnitStudio.LegionTheme.dyeChance
+  fullName: PixelUnitStudio.LegionTheme.dyeChance
+  nameWithType: LegionTheme.dyeChance
+- uid: PixelUnitStudio.LegionTheme.dyes
+  name: dyes
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_dyes
+  commentId: F:PixelUnitStudio.LegionTheme.dyes
+  fullName: PixelUnitStudio.LegionTheme.dyes
+  nameWithType: LegionTheme.dyes
+- uid: PixelUnitStudio.LegionTheme.id
+  name: id
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_id
+  commentId: F:PixelUnitStudio.LegionTheme.id
+  fullName: PixelUnitStudio.LegionTheme.id
+  nameWithType: LegionTheme.id
+- uid: PixelUnitStudio.LegionTheme.skinChance
+  name: skinChance
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_skinChance
+  commentId: F:PixelUnitStudio.LegionTheme.skinChance
+  fullName: PixelUnitStudio.LegionTheme.skinChance
+  nameWithType: LegionTheme.skinChance
+- uid: PixelUnitStudio.LegionTheme.skins
+  name: skins
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_skins
+  commentId: F:PixelUnitStudio.LegionTheme.skins
+  fullName: PixelUnitStudio.LegionTheme.skins
+  nameWithType: LegionTheme.skins
+- uid: PixelUnitStudio.LegionTheme.slots
+  name: slots
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_slots
+  commentId: F:PixelUnitStudio.LegionTheme.slots
+  fullName: PixelUnitStudio.LegionTheme.slots
+  nameWithType: LegionTheme.slots
+- uid: PixelUnitStudio.LegionTheme.title
+  name: title
+  href: reference/PixelUnitStudio.LegionTheme.html#PixelUnitStudio_LegionTheme_title
+  commentId: F:PixelUnitStudio.LegionTheme.title
+  fullName: PixelUnitStudio.LegionTheme.title
+  nameWithType: LegionTheme.title
 - uid: PixelUnitStudio.LegionTurns
   name: LegionTurns
   href: reference/PixelUnitStudio.LegionTurns.html

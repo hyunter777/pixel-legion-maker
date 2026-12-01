@@ -1,6 +1,6 @@
 {
   "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
-  "source_base_path": "D:/workspace_ai/1104.pixel-unit-studio/.work/docs-repo/docfx",
+  "source_base_path": "D:/workspace_ai/1104.pixel-legion-maker/.work/docs-repo/docfx",
   "xrefmap": "xrefmap.yml",
   "files": [
     {
@@ -27,6 +27,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionBatchExport.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionBatchExport.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionBatchExport",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionBatchExport.yml\" sourcestartlinenumber=\"1\">Exports saved heroes without opening the editor: for content pipelines and engines that want the motion as files.\nWorks from the command line (-executeMethod PixelUnitStudio.Editor.LegionBatchExport.Run) and from the menu item below.\nCommand line: -legionOut &lt;dir&gt; -legionHeroes A,B|all -legionFolder &lt;save folder&gt; -legionNoWeapon -legionNoOffHand -legionRaw\n-legionScale 1..4 -legionFormat sheet,frames,gif -legionMotionSet &lt;set|none&gt; -legionPadding &lt;0..64 px&gt;.\nThe default render is the 1.1.0 clean pass; -legionRaw writes the plain 1.0 frames instead.\nA hero is exported either from its saved prefab as-is, or - when weapon or off-hand are stripped - assembled again in memory from its\nrecipe (the saved prefab and its data are never changed).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionCatalogBuilder.yml",
       "output": {
         ".html": {
@@ -41,6 +55,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionDocumentation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionDocumentation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionDocumentation",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionDocumentation.yml\" sourcestartlinenumber=\"1\">Opens the online manual. The package carries only a short Documentation/Manual.md that links here.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionEditorScene.yml",
       "output": {
         ".html": {
@@ -52,6 +80,90 @@
       "IsMRef": true,
       "Title": "PixelUnitStudio.Editor.LegionEditorScene",
       "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionEditorScene.yml\" sourcestartlinenumber=\"1\">Builds the edit screen scene. The screen is drawn in code by LegionEditor at play time, so the scene holds only the camera, event system and editor object.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionExportArgs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionExportArgs.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionExportArgs",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionExportArgs.yml\" sourcestartlinenumber=\"1\">Command line arguments of <xref href=\"PixelUnitStudio.Editor.LegionBatchExport.Run\" data-throw-if-not-resolved=\"false\"></xref>: -legionOut &lt;dir&gt;, -legionHeroes A,B|all,\n-legionFolder &lt;save folder&gt;, -legionNoWeapon, -legionNoOffHand, -legionRaw, -legionScale 1..4, -legionFormat sheet,frames,gif,\n-legionMotionSet &lt;set|none&gt; and -legionPadding &lt;px&gt;. Unknown -legion* arguments are an error; Unity's own arguments are ignored.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionExportFormat.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionExportFormat.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionExportFormat",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionExportFormat.yml\" sourcestartlinenumber=\"1\">Extra formats the batch export can write next to the sheet. The sheet PNG and its JSON are always written, because the other\nformats are cut from it and the JSON describes the clip layout (rows, frame size, origin, events).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionExportOptions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionExportOptions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionExportOptions",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionExportOptions.yml\" sourcestartlinenumber=\"1\">Settings of one batch export. The defaults write exactly the sheet PNG and JSON that Tools &gt; Pixel Legion Maker &gt;\nExport Saved Hero Sheets writes, so an unchanged export stays byte-identical.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionExportQuality.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionExportQuality.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionExportQuality",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionExportQuality.yml\" sourcestartlinenumber=\"1\">How the exporter rasterises a hero.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionExportResult.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionExportResult.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionExportResult",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionExportResult.yml\" sourcestartlinenumber=\"1\">Result of a batch export: the sheets that were written and the heroes that failed.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionGif.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionGif.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionGif",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionGif.yml\" sourcestartlinenumber=\"1\">GIF89a encoder for the batch export, written here so the package needs no third-party code or image library.\nThe palette is built from the frames themselves (one entry is kept for transparency), nothing is dithered, every frame keeps its exact\ncolour, the animation loops forever and each frame's delay comes from the motion fps. A GIF holds at most 256 palette entries, so the\nframes may use 255 colours plus transparency; more than that fails with a clear message instead of silently shifting colours.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -80,6 +192,62 @@
       "IsMRef": true,
       "Title": "PixelUnitStudio.Editor.LegionPacks",
       "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionPacks.yml\" sourcestartlinenumber=\"1\">Finds the content packs in the project (LegionContentPack) and resolves their folders.\nThe base product is one pack; add-ons are more packs in their own folders, read after it.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionSheet.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionSheet.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionSheet",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionSheet.yml\" sourcestartlinenumber=\"1\">Frame sheet description: the .json that LegionAnimation.ExportSheet writes next to the sheet PNG.\nFrames are frameWidth×frameHeight; the origin is originX px from the left of a frame and the ground is groundPx px from its bottom.\nclips[i].row counts rows from the top of the PNG (row 0 is the top row) and frames run left to right.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionSheetClip.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionSheetClip.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionSheetClip",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionSheetClip.yml\" sourcestartlinenumber=\"1\">One motion of a frame sheet: one row of the PNG.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionSheetEvent.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionSheetEvent.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionSheetEvent",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionSheetEvent.yml\" sourcestartlinenumber=\"1\">A clip event at a frame index of its motion.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionSheetImport.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionSheetImport.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionSheetImport",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionSheetImport.yml\" sourcestartlinenumber=\"1\">Imports an exported frame sheet (.png + .json) into a project without the hero rig: texture import settings, one sprite per frame,\nan AnimationClip per motion with hit/cast/end events, an AnimatorController with one state per motion (default: idle), and a prefab that has the\nSpriteRenderer, the Animator and LegionSheetEvents (returnToIdle on) ready to drop into a scene.\nEverything is written next to the sheet into &lt;name&gt;_Animations/. Importing again updates the same assets in place: sprite names, clips, the\ncontroller, the prefab and the settings changed on the prefab keep their IDs, so nothing is duplicated and references survive.\nUse Assets &gt; Pixel Legion Maker &gt; Import Frame Sheet on the .json or the .png (or Import Frame Sheet From File… for a sheet outside the\nproject, which is copied into Assets/ first), or call Import / ImportExternal from a build script.\nA looping clip repeats its first frame at the end with a key at the clip length, so the last frame stays on screen for a full 1/fps.\nThe clips animate the sprite of the object the Animator drives, so the SpriteRenderer has to be on the Animator's GameObject.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -251,6 +419,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionCleanRotation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionCleanRotation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionCleanRotation",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionCleanRotation.yml\" sourcestartlinenumber=\"1\">Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines;\nthis component instead draws each rotated part with clean pre-rotated art (<xref href=\"PixelUnitStudio.LegionRotSprite\" data-throw-if-not-resolved=\"false\"></xref>) at 15° steps, held upright\non screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20°) so breathing and steps\ndo not wobble them. Weapons with turn art (<xref href=\"PixelUnitStudio.LegionTurns\" data-throw-if-not-resolved=\"false\"></xref>) are left to that component.\nAngle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the\nrounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.\nPut it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "../api-metadata/PixelUnitStudio.LegionContentPack.Title.yml",
       "output": {
         ".html": {
@@ -317,7 +499,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "PixelUnitStudio.LegionEditor",
-      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionEditor.yml\" sourcestartlinenumber=\"1\">Edit screen. It does not use the existing maker screen; the whole screen is built in code.\nThe left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot.\nUI text is in English. An option is applied with one click, and the first cell &quot;None&quot; removes it. Randomize, undo, hero list and save are in the top bar.\nFor dyeable parts, a row of dye swatches appears above the options (the first cell is the original color).\nThe preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.</p>\n"
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionEditor.yml\" sourcestartlinenumber=\"1\">Edit screen. It does not use the existing maker screen; the whole screen is built in code.\nThe left is the slot list (current part art and name), the center is the preview and motions, and the right is the option grid of the chosen slot.\nUI text is in English. An option is applied with one click, and the first cell &quot;None&quot; removes it. Randomize, undo, hero list and save are in the top bar.\nFor dyeable parts, a row of dye swatches appears above the options (the first cell is the original color).\nThe preview is rendered 1:1 in pixels by a separate camera and shown scaled up by an integer factor.\nOptions can be searched and starred (favorites are kept per project in PlayerPrefs). A slot can be locked so Randomize keeps it,\nand Randomize can follow a theme (LegionTheme). Custom dye colors can be saved as presets in the save folder (LegionPaletteStore).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -332,6 +514,34 @@
       "IsMRef": true,
       "Title": "PixelUnitStudio.LegionEvents",
       "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionEvents.yml\" sourcestartlinenumber=\"1\">Receives events from motion clips. Attached to a hero root with an Animator (saved prefabs, heroes assembled with LegionBuilder).\nhit: the moment an attack lands (the moment a bow, crossbow or gun fires, or a thrown weapon leaves the hand), cast: the moment a cast goes out, end: end of a one-shot motion.\nThe argument is the animator state name (attack, attack<xref href=\"spear\" data-throw-if-not-resolved=\"False\" data-raw-source=\"@spear\" sourcefile=\"../api-metadata/PixelUnitStudio.LegionEvents.yml\" sourcestartlinenumber=\"3\"></xref>, etc.).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionPaletteStore.Preset.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionPaletteStore.Preset.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionPaletteStore.Preset",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionPaletteStore.Preset.yml\" sourcestartlinenumber=\"1\">One saved color. name is what the user typed; hex is normalized to uppercase &quot;#RRGGBB&quot;.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionPaletteStore.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionPaletteStore.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionPaletteStore",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionPaletteStore.yml\" sourcestartlinenumber=\"1\">User dye presets of one hero save folder: a name plus a &quot;#RRGGBB&quot; color. The edit screen offers them next to the built-in dyes,\nand a colored entrance saves the color picked with the sliders here. Stored in LegionPalettes.asset in the hero save folder,\nnext to LegionActions.asset (LegionStore.Actions keeps its file the same way).\nA preset becomes a normal dye with LegionDye.Custom, so it can be put in a recipe like any other dye name.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -377,6 +587,48 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionRotSprite.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionRotSprite.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionRotSprite",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionRotSprite.yml\" sourcestartlinenumber=\"1\">Rotates pixel art without breaking it (RotSprite): the art is enlarged 8× with Scale2x three times, rotated with nearest sampling\nabout the pivot, and sampled back at 1×. Only colours of the source are used, so dye ramps keep matching.\nRotated sprites are cached per (sprite, angle); angle 0 returns the source sprite itself.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionSelOut.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionSelOut.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionSelOut",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionSelOut.yml\" sourcestartlinenumber=\"1\">Selective outline (&quot;sel-out&quot;) for stacked parts. Every part is drawn with a dark outline, so where one part lies over another the\nhero shows a black seam inside its silhouette, the double-outline look that hand-made sprites avoid. Hand-made sprites keep the black line only\non the outer silhouette and draw inner contours in a dark tone of the part itself.\n<xref href=\"PixelUnitStudio.LegionSelOut.Variant(UnityEngine.Sprite)\" data-throw-if-not-resolved=\"false\"></xref> makes a copy of a part whose own outer outline takes the darkest tone it touches (a colour of the part, so dyes still map it);\n<xref href=\"PixelUnitStudio.LegionSelOut.Merge(UnityEngine.Color32%5b%5d%2cUnityEngine.Color32%5b%5d%2cSystem.Int32%2cSystem.Int32%2cSystem.Single)\" data-throw-if-not-resolved=\"false\"></xref> takes those pixels into a rendered frame only inside the silhouette.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionSheetEvents.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionSheetEvents.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionSheetEvents",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionSheetEvents.yml\" sourcestartlinenumber=\"1\">Receives events from the clips of an imported frame sheet (LegionSheetImport). Add it to the object that has the Animator and the SpriteRenderer.\nIt uses the same event names and arguments as LegionEvents, so the two can stand in for each other: hit is the moment an attack lands (the moment a\nbow, crossbow or gun fires, or a thrown weapon leaves the hand), cast is the moment a cast goes out, end is the end of a one-shot motion.\nThe argument is the animator state name (the clip name, attack etc.).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "../api-metadata/PixelUnitStudio.LegionStore.yml",
       "output": {
         ".html": {
@@ -388,6 +640,48 @@
       "IsMRef": true,
       "Title": "PixelUnitStudio.LegionStore",
       "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionStore.yml\" sourcestartlinenumber=\"1\">Saves a hero as a prefab and reads the saved list. Saving works only in the Unity Editor.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionTheme.Choice.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionTheme.Choice.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionTheme.Choice",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionTheme.Choice.yml\" sourcestartlinenumber=\"1\">A name picked with a weight (a dye or a skin color). Entries with a weight of 0 or less are ignored.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionTheme.SlotRule.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionTheme.SlotRule.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionTheme.SlotRule",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionTheme.SlotRule.yml\" sourcestartlinenumber=\"1\">How one catalog slot is dressed in this theme. A negative chance means the built-in value (LegionRecipe.FillChance, LegionRecipe.DyeChance, LegionRecipe.SkinChance).</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.LegionTheme.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.LegionTheme.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.LegionTheme",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionTheme.yml\" sourcestartlinenumber=\"1\">A ready-made hero look: which options a slot may take, how often slots are filled, and which dyes and skins fit.\nLegionRecipe.Random(catalog, theme, random) builds a combination in this style, so a theme works the same in the edit screen and at game runtime.\nA theme is only a guide: options, dyes and skins it names but the catalog does not have are skipped, so it also works with other content packs.\nThe six built-in themes (knight, ranger, mage, rogue, undead, barbarian) are made by code in CreateDefaults and are saved as assets in Generated/Themes.</p>\n"
     },
     {
       "type": "ManagedReference",

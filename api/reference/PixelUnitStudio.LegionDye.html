@@ -430,7 +430,8 @@ Colors are matched to the same tone as the parts (tone in tools/generate_humanoi
   </h3>
 
   <div class="markdown level1 summary"><p>A 5-step dye with the &quot;#RRGGBB&quot; color as the middle (step 3). The dark side gets a bit more saturation and the light side less, giving the same light-dark range as the base dyes.
-Null if the format is wrong. The name is normalized to uppercase &quot;#RRGGBB&quot;.</p>
+Like the base dyes, the hue shifts along the ramp: the dark steps turn toward blue and the light steps toward yellow (hue shifting,
+after P.hueRamp in mankidev/codixel, MIT). Null if the format is wrong. The name is normalized to uppercase &quot;#RRGGBB&quot;.</p>
 </div>
   <div class="markdown level1 conceptual"></div>
 
@@ -678,6 +679,47 @@ Returns the original icon if there is no dye, no main color group, or the icon i
     <dd></dd>
   </dl>
 
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionDye_Toward_" data-uid="PixelUnitStudio.LegionDye.Toward*"></a>
+
+  <h3 id="PixelUnitStudio_LegionDye_Toward_System_Single_System_Single_System_Single_" data-uid="PixelUnitStudio.LegionDye.Toward(System.Single,System.Single,System.Single)">
+  Toward(float, float, float)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Moves a hue (0..1) toward a target hue by at most degrees, the short way around the color wheel.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static float Toward(float hue, float target, float degrees)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>hue</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>target</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>degrees</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
 
 
 

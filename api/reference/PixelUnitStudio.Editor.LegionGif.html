@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class LegionGif | Pixel Legion Maker API </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class LegionGif | Pixel Legion Maker API ">
+      
+      <meta name="description" content="GIF89a encoder for the batch export, written here so the package needs no third-party code or image library. The palette is built from the frames themselves (one entry is kept for transparency), nothing is dithered, every frame keeps its exact colour, the animation loops forever and each frame&#39;s delay comes from the motion fps. A GIF holds at most 256 palette entries, so the frames may use 255 colours plus transparency; more than that fails with a clear message instead of silently shifting colours.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="../toc.html">
+      
+      <meta name="docfx:rel" content="../">
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="Pixel Legion Maker API">
+            Pixel Legion Maker API
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="PixelUnitStudio.Editor.LegionGif">
+
+
+
+  <h1 id="PixelUnitStudio_Editor_LegionGif" data-uid="PixelUnitStudio.Editor.LegionGif" class="text-break">
+Class LegionGif  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><a class="xref" href="PixelUnitStudio.html">PixelUnitStudio</a>.<a class="xref" href="PixelUnitStudio.Editor.html">Editor</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>PixelUnitStudio.Editor.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>GIF89a encoder for the batch export, written here so the package needs no third-party code or image library.
+The palette is built from the frames themselves (one entry is kept for transparency), nothing is dithered, every frame keeps its exact
+colour, the animation loops forever and each frame's delay comes from the motion fps. A GIF holds at most 256 palette entries, so the
+frames may use 255 colours plus transparency; more than that fails with a clear message instead of silently shifting colours.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class LegionGif</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">LegionGif</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="fields">Fields
+</h2>
+
+
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_AlphaCutoff" data-uid="PixelUnitStudio.Editor.LegionGif.AlphaCutoff">
+  AlphaCutoff
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Alpha below this counts as transparent. The drawn art is fully opaque or fully empty (0/255); the cutoff only trims
+render fringes, which GIF cannot keep semi-transparent anyway.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int AlphaCutoff = 128</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_MaxColors" data-uid="PixelUnitStudio.Editor.LegionGif.MaxColors">
+  MaxColors
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Most opaque colours a GIF can hold. The remaining palette entry is the transparent index.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int MaxColors = 255</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_TransparentIndex" data-uid="PixelUnitStudio.Editor.LegionGif.TransparentIndex">
+  TransparentIndex
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Size of the transparent palette entry.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const byte TransparentIndex = 0</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="PixelUnitStudio_Editor_LegionGif_DelayFromFps_" data-uid="PixelUnitStudio.Editor.LegionGif.DelayFromFps*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_DelayFromFps_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionGif.DelayFromFps(System.Int32)">
+  DelayFromFps(int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Frame delay in hundredths of a second (GIF's unit) for a motion played at fps. At least 1, because viewers play a 0 delay
+as fast as they can and the frames would blur together.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int DelayFromFps(int fps)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>fps</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionGif_Encode_" data-uid="PixelUnitStudio.Editor.LegionGif.Encode*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_Encode_System_Collections_Generic_IReadOnlyList_UnityEngine_Color32____System_Int32_System_Int32_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionGif.Encode(System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)">
+  Encode(IReadOnlyList&lt;Color32[]&gt;, int, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Encodes frames as a looping GIF89a. Every frame is width×height row-major pixels, top row first (GIF and PNG order).
+The global palette is built from all frames in first-seen order, so the result is deterministic.
+Throws InvalidOperationException when the frames use more than <a class="xref" href="PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_MaxColors">MaxColors</a> colours, ArgumentException for malformed frames.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static byte[] Encode(IReadOnlyList&lt;Color32[]&gt; frames, int width, int height, int delay)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>frames</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<span class="xref">Color32</span>[]&gt;</dt>
+    <dd></dd>
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>delay</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_Editor_LegionGif_Save_" data-uid="PixelUnitStudio.Editor.LegionGif.Save*"></a>
+
+  <h3 id="PixelUnitStudio_Editor_LegionGif_Save_System_String_System_Collections_Generic_IReadOnlyList_UnityEngine_Color32____System_Int32_System_Int32_System_Int32_" data-uid="PixelUnitStudio.Editor.LegionGif.Save(System.String,System.Collections.Generic.IReadOnlyList{UnityEngine.Color32[]},System.Int32,System.Int32,System.Int32)">
+  Save(string, IReadOnlyList&lt;Color32[]&gt;, int, int, int)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Writes a looping GIF89a to path. See <a class="xref" href="PixelUnitStudio.Editor.LegionGif.html#PixelUnitStudio_Editor_LegionGif_Encode_System_Collections_Generic_IReadOnlyList_UnityEngine_Color32____System_Int32_System_Int32_System_Int32_">Encode(IReadOnlyList&lt;Color32[]&gt;, int, int, int)</a> for the frame layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void Save(string path, IReadOnlyList&lt;Color32[]&gt; frames, int width, int height, int delay)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>path</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>frames</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<span class="xref">Color32</span>[]&gt;</dt>
+    <dd></dd>
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>delay</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          Pixel Legion Maker
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
