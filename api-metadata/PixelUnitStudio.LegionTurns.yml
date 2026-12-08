@@ -8,9 +8,11 @@ items:
   - PixelUnitStudio.LegionTurns.#ctor
   - PixelUnitStudio.LegionTurns.Apply
   - PixelUnitStudio.LegionTurns.ApplyAll(UnityEngine.GameObject)
+  - PixelUnitStudio.LegionTurns.carryTilt
   - PixelUnitStudio.LegionTurns.hold
   - PixelUnitStudio.LegionTurns.keepAngle
   - PixelUnitStudio.LegionTurns.lift
+  - PixelUnitStudio.LegionTurns.lows
   - PixelUnitStudio.LegionTurns.turns
   langs:
   - csharp
@@ -115,6 +117,50 @@ items:
     return:
       type: System.Single
     content.vb: Public lift As Single
+- uid: PixelUnitStudio.LegionTurns.lows
+  commentId: F:PixelUnitStudio.LegionTurns.lows
+  id: lows
+  parent: PixelUnitStudio.LegionTurns
+  langs:
+  - csharp
+  - vb
+  name: lows
+  nameWithType: LegionTurns.lows
+  fullName: PixelUnitStudio.LegionTurns.lows
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Lowest opaque pixel of each turn, in px from the grip (negative is below). With it the motion can keep the weapon
+    out of the ground\n            (LegionCleanRotation.floor); empty turns that check off."
+  example: []
+  syntax:
+    content: public int[] lows
+    return:
+      type: System.Int32[]
+    content.vb: Public lows As Integer()
+- uid: PixelUnitStudio.LegionTurns.carryTilt
+  commentId: F:PixelUnitStudio.LegionTurns.carryTilt
+  id: carryTilt
+  parent: PixelUnitStudio.LegionTurns
+  langs:
+  - csharp
+  - vb
+  name: carryTilt
+  nameWithType: LegionTurns.carryTilt
+  fullName: PixelUnitStudio.LegionTurns.carryTilt
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Degrees added while the motion carries the weapon on the shoulder (LegionCleanRotation.carry). Keeps a scythe blade
+    off the face.
+  example: []
+  syntax:
+    content: public float carryTilt
+    return:
+      type: System.Single
+    content.vb: Public carryTilt As Single
 - uid: PixelUnitStudio.LegionTurns.Apply
   commentId: M:PixelUnitStudio.LegionTurns.Apply
   id: Apply
@@ -247,6 +293,29 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
+- uid: System.Int32[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int[]
+  nameWithType: int[]
+  fullName: int[]
+  nameWithType.vb: Integer()
+  fullName.vb: Integer()
+  name.vb: Integer()
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: (
+  - name: )
 - uid: PixelUnitStudio.LegionTurns.Apply*
   commentId: Overload:PixelUnitStudio.LegionTurns.Apply
   isExternal: true

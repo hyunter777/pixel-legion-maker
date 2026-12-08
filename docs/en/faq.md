@@ -24,11 +24,11 @@ That is the 1.1.0 impact hold: the contact pose is repeated two frames later, so
 **Heroes look different from 1.0, or the sheet is not byte-identical.**
 1.1.0 renders the clean pass by default: clean rotation and, in exports, softened inner outlines ([The clean pass](sheets-and-camera.md#the-clean-pass)). Use the batch export's `-legionRaw` switch or `LegionExportQuality.Raw` to write the plain frames without the clean pass for a comparison ([Clean pass and `-legionRaw`](batch-export.md#clean-pass-and-legionraw)).
 
-**A hero prefab from 1.0 rotates parts coarsely.**
-Heroes saved with 1.0 do not have `LegionCleanRotation`. Re-save the hero in 1.1, or add the component to the prefab root ([Clean rotation in game](using-heroes.md#clean-rotation-in-game)).
+**A hero saved before 1.2 looks wrong in the new motions.**
+Run **Tools > Pixel Legion Maker > Update Saved Heroes** once. It adds the hair bone and the clean rotation and updates the part art of every hero prefab in the project ([Clean rotation in game](using-heroes.md#clean-rotation-in-game)).
 
-**Rotated parts flickered for one frame at the peak of a sway in early 1.1 prototypes.**
-Fixed before release: 1.1.0 ships with hysteresis in the clean rotation, so a part keeps its angle step and pixel until the pose clearly passes the boundary.
+**Heroes blink. Can I turn it off?**
+Untick **Blink** on the `LegionCleanRotation` component of the hero root.
 
 **Random heroes changed.**
 Since 1.1.0 random heroes always have eyes (`LegionRecipe.FillChance` includes `Eye = 1`). A 1.0 seed that rolled no eyes now gets them; other seeds keep their hero.

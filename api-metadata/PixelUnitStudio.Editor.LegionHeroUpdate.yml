@@ -1,0 +1,413 @@
+### YamlMime:ManagedReference
+items:
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate
+  commentId: T:PixelUnitStudio.Editor.LegionHeroUpdate
+  id: LegionHeroUpdate
+  parent: PixelUnitStudio.Editor
+  children:
+  - PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  - PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  - PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  langs:
+  - csharp
+  - vb
+  name: LegionHeroUpdate
+  nameWithType: LegionHeroUpdate
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate
+  type: Class
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: "Brings saved hero prefabs up to the current catalog: bones added since they were saved (the hair Tail of 1.2),
+    part sprites, dyes and weapon data.\n            Each prefab is changed in place, so colliders, scripts and other things
+    added to it stay."
+  example: []
+  syntax:
+    content: public static class LegionHeroUpdate
+    content.vb: Public Module LegionHeroUpdate
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ToString
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.GetHashCode
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  id: RunFromMenu
+  parent: PixelUnitStudio.Editor.LegionHeroUpdate
+  langs:
+  - csharp
+  - vb
+  name: RunFromMenu()
+  nameWithType: LegionHeroUpdate.RunFromMenu()
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  syntax:
+    content: public static void RunFromMenu()
+    content.vb: Public Shared Sub RunFromMenu()
+  overload: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu*
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  id: Run
+  parent: PixelUnitStudio.Editor.LegionHeroUpdate
+  langs:
+  - csharp
+  - vb
+  name: Run()
+  nameWithType: LegionHeroUpdate.Run()
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Run()
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Updates every hero prefab (LegionUnit) under Assets and returns how many there were.
+  example: []
+  syntax:
+    content: public static int Run()
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function Run() As Integer
+  overload: PixelUnitStudio.Editor.LegionHeroUpdate.Run*
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  id: Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  parent: PixelUnitStudio.Editor.LegionHeroUpdate
+  langs:
+  - csharp
+  - vb
+  name: Refresh(GameObject, LegionCatalog)
+  nameWithType: LegionHeroUpdate.Refresh(GameObject, LegionCatalog)
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject, PixelUnitStudio.LegionCatalog)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Updates one hero from the choices saved in its LegionUnit. Choices the catalog does not know are left as they are.
+  example: []
+  syntax:
+    content: public static void Refresh(GameObject hero, LegionCatalog catalog)
+    parameters:
+    - id: hero
+      type: UnityEngine.GameObject
+    - id: catalog
+      type: PixelUnitStudio.LegionCatalog
+    content.vb: Public Shared Sub Refresh(hero As GameObject, catalog As LegionCatalog)
+  overload: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh*
+references:
+- uid: PixelUnitStudio.Editor
+  commentId: N:PixelUnitStudio.Editor
+  isExternal: true
+  name: PixelUnitStudio.Editor
+  nameWithType: PixelUnitStudio.Editor
+  fullName: PixelUnitStudio.Editor
+  spec.csharp:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+  spec.vb:
+  - uid: PixelUnitStudio
+    name: PixelUnitStudio
+    isExternal: true
+  - name: .
+  - uid: PixelUnitStudio.Editor
+    name: Editor
+    isExternal: true
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: ' '
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu*
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_RunFromMenu
+  name: RunFromMenu
+  nameWithType: LegionHeroUpdate.RunFromMenu
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Run*
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Run
+  name: Run
+  nameWithType: LegionHeroUpdate.Run
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Run
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh*
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.Refresh
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Refresh_UnityEngine_GameObject_PixelUnitStudio_LegionCatalog_
+  name: Refresh
+  nameWithType: LegionHeroUpdate.Refresh
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh
+- uid: UnityEngine.GameObject
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: PixelUnitStudio.LegionCatalog
+  commentId: T:PixelUnitStudio.LegionCatalog
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCatalog.html
+  name: LegionCatalog
+  nameWithType: LegionCatalog
+  fullName: PixelUnitStudio.LegionCatalog
+- uid: PixelUnitStudio
+  commentId: N:PixelUnitStudio
+  isExternal: true
+  name: PixelUnitStudio
+  nameWithType: PixelUnitStudio
+  fullName: PixelUnitStudio

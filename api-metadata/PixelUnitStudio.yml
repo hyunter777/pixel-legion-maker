@@ -124,6 +124,7 @@ references:
   fullName: PixelUnitStudio.LegionCatalog
 - uid: PixelUnitStudio.LegionCatalog.Piece
   commentId: T:PixelUnitStudio.LegionCatalog.Piece
+  parent: PixelUnitStudio
   isExternal: true
   href: PixelUnitStudio.LegionCatalog.html
   name: LegionCatalog.Piece

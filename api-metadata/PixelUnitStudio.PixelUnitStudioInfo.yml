@@ -66,10 +66,10 @@ items:
   - PixelUnitStudio.Runtime
   namespace: PixelUnitStudio
   syntax:
-    content: public const string Version = "1.1.0"
+    content: public const string Version = "1.2.0"
     return:
       type: System.String
-    content.vb: Public Const Version As String = "1.1.0"
+    content.vb: Public Const Version As String = "1.2.0"
 references:
 - uid: PixelUnitStudio
   commentId: N:PixelUnitStudio

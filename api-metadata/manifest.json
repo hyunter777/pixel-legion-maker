@@ -6,9 +6,9 @@
     "PixelUnitStudio.Editor"
   ],
   "visibility": "public and protected API",
-  "source_sha256": "3ad319c305c72e75725a9a535d761a50e2b1d7058e701a6854d1f8b2901b9811",
+  "source_sha256": "19c83258e6779b6f2185b2b6d076ba7550d21b33cbce63d0848d8849cf76b0bb",
   "source_files_published": false,
   "source_links_published": false,
-  "metadata_files": 54,
-  "documented_uids": 555
+  "metadata_files": 55,
+  "documented_uids": 579
 }

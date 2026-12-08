@@ -1,5 +1,35 @@
 # Release notes
 
+## 1.2.0
+
+Every motion made again, with new hair and eyes.
+
+### Motions
+
+- All 16 motions of the 9 weapon styles were rebuilt frame by frame. Clip names, lengths and `hit` event frames are unchanged, so game code and timing stay as they are.
+- New pose channels on `LegionCleanRotation`: the torso leans, capes trail, robes and skirts follow the legs, and the attacking weapon is kept out of the ground. The motion clips drive them.
+- Loose hair swings on the new `Tail` bone.
+- Heroes blink now and then in game. Untick **Blink** on `LegionCleanRotation` to turn it off. Exported sheets do not blink.
+
+### Art
+
+- 30 hair styles, the eyes, joints and skirts were remade. Hair is cut to fit under closed headgear.
+- Eye dyes color the iris and leave the white.
+- Fixed: outline pixels of 21 tops and armors no longer float beside the shoulder.
+
+### Editor and camera
+
+- **Tools > Pixel Legion Maker > Update Saved Heroes** brings hero prefabs saved before 1.2 up to date.
+- The zoomed preview stays between the toolbar and the motion buttons. New heroes start with brown eyes.
+- `LegionPixelCamera` always renders an even art size, so skin no longer shows through boots and trousers at sizes like 1600×900.
+- `LegionCleanRotation` no longer allocates memory every frame.
+
+### Upgrading from 1.1
+
+1. Back up your project and import the package.
+2. Run **Update Saved Heroes** once.
+3. Export frame sheets again. The frames differ from 1.1.
+
 ## 1.1.0
 
 Ready to use in a game right after purchase: a clean pixel pass, three new motions for every weapon style, exports and imports for pipelines, and a faster editor.

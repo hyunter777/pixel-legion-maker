@@ -1,6 +1,6 @@
 # Known limitations
 
-These are the gaps of 1.1.0 that a game project can run into. Everything else in the manual describes supported behavior.
+These are the gaps of 1.2.0 that a game project can run into. Everything else in the manual describes supported behavior.
 
 ## Render pipeline and editor
 
@@ -12,9 +12,13 @@ These are the gaps of 1.1.0 that a game project can run into. Everything else in
 
 - **The selective outline is export-only.** Sheets, PNG sequences and GIFs soften the inner part outlines; the live rig keeps black inner contours. Only exports get the hand-made overlap look ([The clean pass](sheets-and-camera.md#the-clean-pass)).
 - **Clean rotation uses 15° angle steps.** A turning part snaps to one of the pre-rotated sprites instead of rotating continuously, with hysteresis so a pose does not flicker at a boundary. Weapons with their own pre-rotated turn art keep using that art.
-- **A 1.0 hero prefab has no clean rotation** until it is re-saved in 1.1 or gets a `LegionCleanRotation` component on its root ([Clean rotation in game](using-heroes.md#clean-rotation-in-game)).
+- **A hero prefab saved before 1.2 needs Update Saved Heroes** (**Tools > Pixel Legion Maker**) once, to get the hair bone, the new part art and the clean rotation ([Clean rotation in game](using-heroes.md#clean-rotation-in-game)).
 - **Exports differ from 1.0 in pixels.** The clean pass, the cleaned part art and the regenerated weapon turns change the frames, so an export is not byte-identical to a 1.0 sheet of the same hero. `-legionRaw` writes the frames without the clean pass for a comparison; it still uses the cleaned 1.1 part art ([Clean pass and `-legionRaw`](batch-export.md#clean-pass-and-legionraw)).
 - **Parts under 12 pixels keep their own outline** so studs and small marks stay readable, which can leave a black pixel inside the silhouette on very small details.
+
+## Motions
+
+- **A long weapon can dip a few pixels below the ground** in the death motion and in the bow cast of some heroes.
 
 ## Export and import
 

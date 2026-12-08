@@ -11,12 +11,25 @@ items:
   - PixelUnitStudio.LegionCleanRotation.ApplyAll(UnityEngine.GameObject)
   - PixelUnitStudio.LegionCleanRotation.CoreDeadZone
   - PixelUnitStudio.LegionCleanRotation.IsCore(System.String)
+  - PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)
   - PixelUnitStudio.LegionCleanRotation.PixelMargin
   - PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean)
   - PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean,System.Int32)
   - PixelUnitStudio.LegionCleanRotation.ResetHysteresis
   - PixelUnitStudio.LegionCleanRotation.Snap(System.Single,System.Int32,System.Boolean)
   - PixelUnitStudio.LegionCleanRotation.Step
+  - PixelUnitStudio.LegionCleanRotation.blink
+  - PixelUnitStudio.LegionCleanRotation.cape
+  - PixelUnitStudio.LegionCleanRotation.carry
+  - PixelUnitStudio.LegionCleanRotation.eyes
+  - PixelUnitStudio.LegionCleanRotation.farArm
+  - PixelUnitStudio.LegionCleanRotation.floor
+  - PixelUnitStudio.LegionCleanRotation.footL
+  - PixelUnitStudio.LegionCleanRotation.footR
+  - PixelUnitStudio.LegionCleanRotation.hemL
+  - PixelUnitStudio.LegionCleanRotation.hemR
+  - PixelUnitStudio.LegionCleanRotation.hemTrail
+  - PixelUnitStudio.LegionCleanRotation.lean
   langs:
   - csharp
   - vb
@@ -34,8 +47,10 @@ items:
     them. Weapons with turn art (<xref href=\"PixelUnitStudio.LegionTurns\" data-throw-if-not-resolved=\"false\"></xref>)
     are left to that component.\n            Angle steps and pixel positions have a little hysteresis: a part keeps its last
     step or pixel until the pose moves clearly past the\n            rounding boundary, so a pose that only touches a boundary
-    for one frame (the peak of a sway) does not flicker.\n            Put it on the rig root (the object with the Animator).
-    It draws through hidden helper renderers and never changes the rig itself."
+    for one frame (the peak of a sway) does not flicker.\n            Legs are drawn upright and turn only in 45° steps. The
+    pose fields below are driven by the motion clips: they bend or re-sort parts in ways\n            bones cannot (<xref
+    href=\"PixelUnitStudio.LegionPoseArt\" data-throw-if-not-resolved=\"false\"></xref>).\n            Put it on the rig root
+    (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself."
   example: []
   syntax:
     content: 'public sealed class LegionCleanRotation : MonoBehaviour'
@@ -126,6 +141,259 @@ items:
     return:
       type: System.Single
     content.vb: Public Const PixelMargin As Single = 0.1
+- uid: PixelUnitStudio.LegionCleanRotation.lean
+  commentId: F:PixelUnitStudio.LegionCleanRotation.lean
+  id: lean
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: lean
+  nameWithType: LegionCleanRotation.lean
+  fullName: PixelUnitStudio.LegionCleanRotation.lean
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Pixels the top of the torso leans back (- is forward).
+  example: []
+  syntax:
+    content: public float lean
+    return:
+      type: System.Single
+    content.vb: Public lean As Single
+- uid: PixelUnitStudio.LegionCleanRotation.cape
+  commentId: F:PixelUnitStudio.LegionCleanRotation.cape
+  id: cape
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: cape
+  nameWithType: LegionCleanRotation.cape
+  fullName: PixelUnitStudio.LegionCleanRotation.cape
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Pixels the hem of a cape trails back.
+  example: []
+  syntax:
+    content: public float cape
+    return:
+      type: System.Single
+    content.vb: Public cape As Single
+- uid: PixelUnitStudio.LegionCleanRotation.hemL
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemL
+  id: hemL
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: hemL
+  nameWithType: LegionCleanRotation.hemL
+  fullName: PixelUnitStudio.LegionCleanRotation.hemL
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Pixels a skirt hem is lifted at its front end.
+  example: []
+  syntax:
+    content: public float hemL
+    return:
+      type: System.Single
+    content.vb: Public hemL As Single
+- uid: PixelUnitStudio.LegionCleanRotation.hemR
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemR
+  id: hemR
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: hemR
+  nameWithType: LegionCleanRotation.hemR
+  fullName: PixelUnitStudio.LegionCleanRotation.hemR
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Pixels a skirt hem is lifted at its back end.
+  example: []
+  syntax:
+    content: public float hemR
+    return:
+      type: System.Single
+    content.vb: Public hemR As Single
+- uid: PixelUnitStudio.LegionCleanRotation.hemTrail
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemTrail
+  id: hemTrail
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: hemTrail
+  nameWithType: LegionCleanRotation.hemTrail
+  fullName: PixelUnitStudio.LegionCleanRotation.hemTrail
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Pixels a skirt hem trails back.
+  example: []
+  syntax:
+    content: public float hemTrail
+    return:
+      type: System.Single
+    content.vb: Public hemTrail As Single
+- uid: PixelUnitStudio.LegionCleanRotation.footL
+  commentId: F:PixelUnitStudio.LegionCleanRotation.footL
+  id: footL
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: footL
+  nameWithType: LegionCleanRotation.footL
+  fullName: PixelUnitStudio.LegionCleanRotation.footL
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: How far in front of the pelvis (px, negative) a skirt has to reach. 0 leaves it as drawn.
+  example: []
+  syntax:
+    content: public float footL
+    return:
+      type: System.Single
+    content.vb: Public footL As Single
+- uid: PixelUnitStudio.LegionCleanRotation.footR
+  commentId: F:PixelUnitStudio.LegionCleanRotation.footR
+  id: footR
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: footR
+  nameWithType: LegionCleanRotation.footR
+  fullName: PixelUnitStudio.LegionCleanRotation.footR
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: How far behind the pelvis (px) a skirt has to reach. 0 leaves it as drawn.
+  example: []
+  syntax:
+    content: public float footR
+    return:
+      type: System.Single
+    content.vb: Public footR As Single
+- uid: PixelUnitStudio.LegionCleanRotation.farArm
+  commentId: F:PixelUnitStudio.LegionCleanRotation.farArm
+  id: farArm
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: farArm
+  nameWithType: LegionCleanRotation.farArm
+  fullName: PixelUnitStudio.LegionCleanRotation.farArm
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 1 while the shoulders are twisted so far that the front arm is behind the body.
+  example: []
+  syntax:
+    content: public float farArm
+    return:
+      type: System.Single
+    content.vb: Public farArm As Single
+- uid: PixelUnitStudio.LegionCleanRotation.floor
+  commentId: F:PixelUnitStudio.LegionCleanRotation.floor
+  id: floor
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: floor
+  nameWithType: LegionCleanRotation.floor
+  fullName: PixelUnitStudio.LegionCleanRotation.floor
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Ground check of the attacking weapon: 0 off, 1 may sink 4 px (a strike into the ground), 2 stays above the ground,
+    3 falls flat with its owner. See LegionTurns.'
+  example: []
+  syntax:
+    content: public float floor
+    return:
+      type: System.Single
+    content.vb: Public floor As Single
+- uid: PixelUnitStudio.LegionCleanRotation.carry
+  commentId: F:PixelUnitStudio.LegionCleanRotation.carry
+  id: carry
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: carry
+  nameWithType: LegionCleanRotation.carry
+  fullName: PixelUnitStudio.LegionCleanRotation.carry
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 1 while a big weapon rests on the shoulder (LegionTurns.carryTilt).
+  example: []
+  syntax:
+    content: public float carry
+    return:
+      type: System.Single
+    content.vb: Public carry As Single
+- uid: PixelUnitStudio.LegionCleanRotation.eyes
+  commentId: F:PixelUnitStudio.LegionCleanRotation.eyes
+  id: eyes
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: eyes
+  nameWithType: LegionCleanRotation.eyes
+  fullName: PixelUnitStudio.LegionCleanRotation.eyes
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 1 while the eyes are closed.
+  example: []
+  syntax:
+    content: public float eyes
+    return:
+      type: System.Single
+    content.vb: Public eyes As Single
+- uid: PixelUnitStudio.LegionCleanRotation.blink
+  commentId: F:PixelUnitStudio.LegionCleanRotation.blink
+  id: blink
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: blink
+  nameWithType: LegionCleanRotation.blink
+  fullName: PixelUnitStudio.LegionCleanRotation.blink
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: Blinks now and then while the game runs. Sheet exports do not blink.
+  example: []
+  syntax:
+    content: public bool blink
+    return:
+      type: System.Boolean
+    content.vb: Public blink As Boolean
 - uid: PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean)
   commentId: M:PixelUnitStudio.LegionCleanRotation.Quantize(System.Single,System.Boolean)
   id: Quantize(System.Single,System.Boolean)
@@ -223,6 +491,37 @@ items:
   nameWithType.vb: LegionCleanRotation.Snap(Single, Integer, Boolean)
   fullName.vb: PixelUnitStudio.LegionCleanRotation.Snap(Single, Integer, Boolean)
   name.vb: Snap(Single, Integer, Boolean)
+- uid: PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)
+  commentId: M:PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)
+  id: LegStep(System.Single,System.Boolean)
+  parent: PixelUnitStudio.LegionCleanRotation
+  langs:
+  - csharp
+  - vb
+  name: LegStep(float, bool)
+  nameWithType: LegionCleanRotation.LegStep(float, bool)
+  fullName: PixelUnitStudio.LegionCleanRotation.LegStep(float, bool)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: 'Angle step of a leg part. Legs are 5 px wide: fine turns shred them, so they stay upright and only big swings
+    turn, by 45 or 90 degrees.'
+  example: []
+  syntax:
+    content: public static int LegStep(float angle, bool foot)
+    parameters:
+    - id: angle
+      type: System.Single
+    - id: foot
+      type: System.Boolean
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function LegStep(angle As Single, foot As Boolean) As Integer
+  overload: PixelUnitStudio.LegionCleanRotation.LegStep*
+  nameWithType.vb: LegionCleanRotation.LegStep(Single, Boolean)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.LegStep(Single, Boolean)
+  name.vb: LegStep(Single, Boolean)
 - uid: PixelUnitStudio.LegionCleanRotation.ResetHysteresis
   commentId: M:PixelUnitStudio.LegionCleanRotation.ResetHysteresis
   id: ResetHysteresis
@@ -353,6 +652,12 @@ references:
   name: LegionTurns
   nameWithType: LegionTurns
   fullName: PixelUnitStudio.LegionTurns
+- uid: PixelUnitStudio.LegionPoseArt
+  commentId: T:PixelUnitStudio.LegionPoseArt
+  isExternal: true
+  name: LegionPoseArt
+  nameWithType: LegionPoseArt
+  fullName: PixelUnitStudio.LegionPoseArt
 - uid: PixelUnitStudio
   commentId: N:PixelUnitStudio
   isExternal: true
@@ -399,13 +704,6 @@ references:
   nameWithType.vb: Single
   fullName.vb: Single
   name.vb: Single
-- uid: PixelUnitStudio.LegionCleanRotation.Quantize*
-  commentId: Overload:PixelUnitStudio.LegionCleanRotation.Quantize
-  isExternal: true
-  href: PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Quantize_System_Single_System_Boolean_
-  name: Quantize
-  nameWithType: LegionCleanRotation.Quantize
-  fullName: PixelUnitStudio.LegionCleanRotation.Quantize
 - uid: System.Boolean
   commentId: T:System.Boolean
   parent: System
@@ -417,6 +715,13 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
+- uid: PixelUnitStudio.LegionCleanRotation.Quantize*
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.Quantize
+  isExternal: true
+  href: PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_Quantize_System_Single_System_Boolean_
+  name: Quantize
+  nameWithType: LegionCleanRotation.Quantize
+  fullName: PixelUnitStudio.LegionCleanRotation.Quantize
 - uid: PixelUnitStudio.LegionCleanRotation.Snap*
   commentId: Overload:PixelUnitStudio.LegionCleanRotation.Snap
   isExternal: true
@@ -424,6 +729,13 @@ references:
   name: Snap
   nameWithType: LegionCleanRotation.Snap
   fullName: PixelUnitStudio.LegionCleanRotation.Snap
+- uid: PixelUnitStudio.LegionCleanRotation.LegStep*
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.LegStep
+  isExternal: true
+  href: PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_LegStep_System_Single_System_Boolean_
+  name: LegStep
+  nameWithType: LegionCleanRotation.LegStep
+  fullName: PixelUnitStudio.LegionCleanRotation.LegStep
 - uid: PixelUnitStudio.LegionCleanRotation.ResetHysteresis*
   commentId: Overload:PixelUnitStudio.LegionCleanRotation.ResetHysteresis
   isExternal: true

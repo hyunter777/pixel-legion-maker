@@ -39,6 +39,7 @@ items:
   - PixelUnitStudio.LegionBuilder.Play(System.String,System.Single)
   - PixelUnitStudio.LegionBuilder.Root
   - PixelUnitStudio.LegionBuilder.SetSkin(System.String)
+  - PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
   - PixelUnitStudio.LegionBuilder.Skin
   - PixelUnitStudio.LegionBuilder.SkinKey
   - PixelUnitStudio.LegionBuilder.Slot(System.String)
@@ -578,6 +579,31 @@ items:
   nameWithType.vb: LegionBuilder.SetSkin(String)
   fullName.vb: PixelUnitStudio.LegionBuilder.SetSkin(String)
   name.vb: SetSkin(String)
+- uid: PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
+  commentId: M:PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
+  id: SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
+  parent: PixelUnitStudio.LegionBuilder
+  langs:
+  - csharp
+  - vb
+  name: SetTurns(GameObject, Piece)
+  nameWithType: LegionBuilder.SetTurns(GameObject, LegionCatalog.Piece)
+  fullName: PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject, PixelUnitStudio.LegionCatalog.Piece)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: If pre-rotated art exists the renderer picks the art matching the angle; if not, the art rotates with the bone.
+  example: []
+  syntax:
+    content: public static void SetTurns(GameObject target, LegionCatalog.Piece piece)
+    parameters:
+    - id: target
+      type: UnityEngine.GameObject
+    - id: piece
+      type: PixelUnitStudio.LegionCatalog.Piece
+    content.vb: Public Shared Sub SetTurns(target As GameObject, piece As LegionCatalog.Piece)
+  overload: PixelUnitStudio.LegionBuilder.SetTurns*
 - uid: PixelUnitStudio.LegionBuilder.Play(PixelUnitStudio.LegionCatalog.Motion,System.Single)
   commentId: M:PixelUnitStudio.LegionBuilder.Play(PixelUnitStudio.LegionCatalog.Motion,System.Single)
   id: Play(PixelUnitStudio.LegionCatalog.Motion,System.Single)
@@ -1619,6 +1645,46 @@ references:
   name: SetSkin
   nameWithType: LegionBuilder.SetSkin
   fullName: PixelUnitStudio.LegionBuilder.SetSkin
+- uid: PixelUnitStudio.LegionBuilder.SetTurns*
+  commentId: Overload:PixelUnitStudio.LegionBuilder.SetTurns
+  isExternal: true
+  href: PixelUnitStudio.LegionBuilder.html#PixelUnitStudio_LegionBuilder_SetTurns_UnityEngine_GameObject_PixelUnitStudio_LegionCatalog_Piece_
+  name: SetTurns
+  nameWithType: LegionBuilder.SetTurns
+  fullName: PixelUnitStudio.LegionBuilder.SetTurns
+- uid: UnityEngine.GameObject
+  isExternal: true
+  name: GameObject
+  nameWithType: GameObject
+  fullName: UnityEngine.GameObject
+- uid: PixelUnitStudio.LegionCatalog.Piece
+  commentId: T:PixelUnitStudio.LegionCatalog.Piece
+  parent: PixelUnitStudio
+  isExternal: true
+  href: PixelUnitStudio.LegionCatalog.html
+  name: LegionCatalog.Piece
+  nameWithType: LegionCatalog.Piece
+  fullName: PixelUnitStudio.LegionCatalog.Piece
+  spec.csharp:
+  - uid: PixelUnitStudio.LegionCatalog
+    name: LegionCatalog
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.html
+  - name: .
+  - uid: PixelUnitStudio.LegionCatalog.Piece
+    name: Piece
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.Piece.html
+  spec.vb:
+  - uid: PixelUnitStudio.LegionCatalog
+    name: LegionCatalog
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.html
+  - name: .
+  - uid: PixelUnitStudio.LegionCatalog.Piece
+    name: Piece
+    isExternal: true
+    href: PixelUnitStudio.LegionCatalog.Piece.html
 - uid: PixelUnitStudio.LegionBuilder.Play*
   commentId: Overload:PixelUnitStudio.LegionBuilder.Play
   isExternal: true
@@ -1759,11 +1825,6 @@ references:
   name: Root
   nameWithType: LegionBuilder.Root
   fullName: PixelUnitStudio.LegionBuilder.Root
-- uid: UnityEngine.GameObject
-  isExternal: true
-  name: GameObject
-  nameWithType: GameObject
-  fullName: UnityEngine.GameObject
 - uid: PixelUnitStudio.LegionBuilder.Animator*
   commentId: Overload:PixelUnitStudio.LegionBuilder.Animator
   isExternal: true

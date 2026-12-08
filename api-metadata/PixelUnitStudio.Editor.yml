@@ -15,6 +15,7 @@ items:
   - PixelUnitStudio.Editor.LegionExportQuality
   - PixelUnitStudio.Editor.LegionExportResult
   - PixelUnitStudio.Editor.LegionGif
+  - PixelUnitStudio.Editor.LegionHeroUpdate
   - PixelUnitStudio.Editor.LegionImporter
   - PixelUnitStudio.Editor.LegionPacks
   - PixelUnitStudio.Editor.LegionSheet
@@ -113,6 +114,13 @@ references:
   name: LegionGif
   nameWithType: LegionGif
   fullName: PixelUnitStudio.Editor.LegionGif
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate
+  commentId: T:PixelUnitStudio.Editor.LegionHeroUpdate
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionHeroUpdate.html
+  name: LegionHeroUpdate
+  nameWithType: LegionHeroUpdate
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate
 - uid: PixelUnitStudio.Editor.LegionImporter
   commentId: T:PixelUnitStudio.Editor.LegionImporter
   isExternal: true

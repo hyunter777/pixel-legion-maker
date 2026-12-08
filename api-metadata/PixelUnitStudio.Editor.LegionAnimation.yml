@@ -6,6 +6,7 @@ items:
   parent: PixelUnitStudio.Editor
   children:
   - PixelUnitStudio.Editor.LegionAnimation.BuildClips
+  - PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
   - PixelUnitStudio.Editor.LegionAnimation.ControllerPath
   - PixelUnitStudio.Editor.LegionAnimation.ExportFolder
   - PixelUnitStudio.Editor.LegionAnimation.ExportHero(PixelUnitStudio.LegionUnit,System.String)
@@ -287,6 +288,36 @@ items:
       type: System.Collections.Generic.List{System.String}
     content.vb: Public Shared Function ExportSavedHeroes() As List(Of String)
   overload: PixelUnitStudio.Editor.LegionAnimation.ExportSavedHeroes*
+- uid: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
+  id: ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
+  parent: PixelUnitStudio.Editor.LegionAnimation
+  langs:
+  - csharp
+  - vb
+  name: ClearSpecks(Color32[], int, int)
+  nameWithType: LegionAnimation.ClearSpecks(Color32[], int, int)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[], int, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Editor
+  namespace: PixelUnitStudio.Editor
+  summary: Erases loose bits of fewer than 7 pixels (a fingertip or strap cut off by the pose) from a rendered frame.
+  example: []
+  syntax:
+    content: public static void ClearSpecks(Color32[] px, int width, int least = 7)
+    parameters:
+    - id: px
+      type: UnityEngine.Color32[]
+    - id: width
+      type: System.Int32
+    - id: least
+      type: System.Int32
+    content.vb: Public Shared Sub ClearSpecks(px As Color32(), width As Integer, least As Integer = 7)
+  overload: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks*
+  nameWithType.vb: LegionAnimation.ClearSpecks(Color32(), Integer, Integer)
+  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32(), Integer, Integer)
+  name.vb: ClearSpecks(Color32(), Integer, Integer)
 references:
 - uid: PixelUnitStudio.Editor
   commentId: N:PixelUnitStudio.Editor
@@ -823,3 +854,41 @@ references:
   - name: ' '
   - name: T
   - name: )
+- uid: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks*
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ClearSpecks
+  isExternal: true
+  href: PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ClearSpecks_UnityEngine_Color32___System_Int32_System_Int32_
+  name: ClearSpecks
+  nameWithType: LegionAnimation.ClearSpecks
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks
+- uid: UnityEngine.Color32[]
+  isExternal: true
+  name: Color32[]
+  nameWithType: Color32[]
+  fullName: UnityEngine.Color32[]
+  nameWithType.vb: Color32()
+  fullName.vb: UnityEngine.Color32()
+  name.vb: Color32()
+  spec.csharp:
+  - uid: UnityEngine.Color32
+    name: Color32
+    isExternal: true
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: UnityEngine.Color32
+    name: Color32
+    isExternal: true
+  - name: (
+  - name: )
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer

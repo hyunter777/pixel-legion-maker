@@ -6,6 +6,7 @@ items:
   parent: PixelUnitStudio
   children:
   - PixelUnitStudio.LegionPixelCamera.#ctor
+  - PixelUnitStudio.LegionPixelCamera.ArtSize(System.Int32,System.Int32)
   - PixelUnitStudio.LegionPixelCamera.Scale
   - PixelUnitStudio.LegionPixelCamera.pixelsPerUnit
   - PixelUnitStudio.LegionPixelCamera.referenceResolution
@@ -88,6 +89,37 @@ items:
     return:
       type: System.Boolean
     content.vb: Public upscaleRenderTexture As Boolean
+- uid: PixelUnitStudio.LegionPixelCamera.ArtSize(System.Int32,System.Int32)
+  commentId: M:PixelUnitStudio.LegionPixelCamera.ArtSize(System.Int32,System.Int32)
+  id: ArtSize(System.Int32,System.Int32)
+  parent: PixelUnitStudio.LegionPixelCamera
+  langs:
+  - csharp
+  - vb
+  name: ArtSize(int, int)
+  nameWithType: LegionPixelCamera.ArtSize(int, int)
+  fullName: PixelUnitStudio.LegionPixelCamera.ArtSize(int, int)
+  type: Method
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  summary: "Art pixels needed to cover a screen length. Always even: with an odd size the camera center falls between two
+    art pixels, every sample\n            lands exactly on a texel edge, and stacked parts (a boot over a foot) round apart."
+  example: []
+  syntax:
+    content: public static int ArtSize(int screen, int scale)
+    parameters:
+    - id: screen
+      type: System.Int32
+    - id: scale
+      type: System.Int32
+    return:
+      type: System.Int32
+    content.vb: Public Shared Function ArtSize(screen As Integer, scale As Integer) As Integer
+  overload: PixelUnitStudio.LegionPixelCamera.ArtSize*
+  nameWithType.vb: LegionPixelCamera.ArtSize(Integer, Integer)
+  fullName.vb: PixelUnitStudio.LegionPixelCamera.ArtSize(Integer, Integer)
+  name.vb: ArtSize(Integer, Integer)
 - uid: PixelUnitStudio.LegionPixelCamera.#ctor
   commentId: M:PixelUnitStudio.LegionPixelCamera.#ctor
   id: '#ctor'
@@ -185,6 +217,13 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
+- uid: PixelUnitStudio.LegionPixelCamera.ArtSize*
+  commentId: Overload:PixelUnitStudio.LegionPixelCamera.ArtSize
+  isExternal: true
+  href: PixelUnitStudio.LegionPixelCamera.html#PixelUnitStudio_LegionPixelCamera_ArtSize_System_Int32_System_Int32_
+  name: ArtSize
+  nameWithType: LegionPixelCamera.ArtSize
+  fullName: PixelUnitStudio.LegionPixelCamera.ArtSize
 - uid: PixelUnitStudio.LegionPixelCamera.#ctor*
   commentId: Overload:PixelUnitStudio.LegionPixelCamera.#ctor
   isExternal: true

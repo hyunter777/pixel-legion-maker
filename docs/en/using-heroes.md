@@ -36,7 +36,7 @@ Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines.
 - Head, torso, pelvis and back stay upright within 20°, so breathing and steps do not wobble the body. Angle steps and pixel positions have a little hysteresis (1.5° and 0.1 px), so a pose that only touches a rounding boundary for one frame does not flicker.
 - It draws through hidden helper renderers and never changes the rig: the bones, the clips and your own components behave as before. If you remove it, the rig draws the way it did in 1.0.
 - Weapons with pre-rotated turn art keep using that art; the component leaves them alone.
-- Heroes assembled with `LegionBuilder.Create` and heroes saved by the editor get the component automatically. A hero prefab saved with 1.0 does not have it: re-save the hero in 1.1 or add the component to its root.
+- Heroes assembled with `LegionBuilder.Create` and heroes saved by the editor get the component automatically. For hero prefabs saved before 1.2, run **Tools > Pixel Legion Maker > Update Saved Heroes** once.
 - Rotated sprites are cached per part and angle. After changing part art at runtime, call `LegionRotSprite.ClearCache()`.
 
 ## Custom actions in code

@@ -7,9 +7,11 @@ items:
   children:
   - PixelUnitStudio.LegionCatalog.Piece.#ctor
   - PixelUnitStudio.LegionCatalog.Piece.bone
+  - PixelUnitStudio.LegionCatalog.Piece.carryTilt
   - PixelUnitStudio.LegionCatalog.Piece.hold
   - PixelUnitStudio.LegionCatalog.Piece.keepAngle
   - PixelUnitStudio.LegionCatalog.Piece.lift
+  - PixelUnitStudio.LegionCatalog.Piece.lows
   - PixelUnitStudio.LegionCatalog.Piece.sortingOrder
   - PixelUnitStudio.LegionCatalog.Piece.sprite
   - PixelUnitStudio.LegionCatalog.Piece.turns
@@ -149,6 +151,44 @@ items:
     return:
       type: System.Boolean
     content.vb: Public keepAngle As Boolean
+- uid: PixelUnitStudio.LegionCatalog.Piece.lows
+  commentId: F:PixelUnitStudio.LegionCatalog.Piece.lows
+  id: lows
+  parent: PixelUnitStudio.LegionCatalog.Piece
+  langs:
+  - csharp
+  - vb
+  name: lows
+  nameWithType: LegionCatalog.Piece.lows
+  fullName: PixelUnitStudio.LegionCatalog.Piece.lows
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public int[] lows
+    return:
+      type: System.Int32[]
+    content.vb: Public lows As Integer()
+- uid: PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  commentId: F:PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  id: carryTilt
+  parent: PixelUnitStudio.LegionCatalog.Piece
+  langs:
+  - csharp
+  - vb
+  name: carryTilt
+  nameWithType: LegionCatalog.Piece.carryTilt
+  fullName: PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  type: Field
+  assemblies:
+  - PixelUnitStudio.Runtime
+  namespace: PixelUnitStudio
+  syntax:
+    content: public float carryTilt
+    return:
+      type: System.Single
+    content.vb: Public carryTilt As Single
 - uid: PixelUnitStudio.LegionCatalog.Piece.lift
   commentId: F:PixelUnitStudio.LegionCatalog.Piece.lift
   id: lift
@@ -478,6 +518,29 @@ references:
   nameWithType.vb: Boolean
   fullName.vb: Boolean
   name.vb: Boolean
+- uid: System.Int32[]
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int[]
+  nameWithType: int[]
+  fullName: int[]
+  nameWithType.vb: Integer()
+  fullName.vb: Integer()
+  name.vb: Integer()
+  spec.csharp:
+  - uid: System.Int32
+    name: int
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: '['
+  - name: ']'
+  spec.vb:
+  - uid: System.Int32
+    name: Integer
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.int32
+  - name: (
+  - name: )
 - uid: PixelUnitStudio.LegionCatalog.Piece.#ctor*
   commentId: Overload:PixelUnitStudio.LegionCatalog.Piece.#ctor
   isExternal: true

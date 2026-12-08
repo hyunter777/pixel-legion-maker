@@ -143,6 +143,9 @@ items:
   - uid: PixelUnitStudio.Editor.LegionGif
     name: LegionGif
     type: Class
+  - uid: PixelUnitStudio.Editor.LegionHeroUpdate
+    name: LegionHeroUpdate
+    type: Class
   - uid: PixelUnitStudio.Editor.LegionImporter
     name: LegionImporter
     type: Class

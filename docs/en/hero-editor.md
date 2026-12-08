@@ -62,7 +62,7 @@ The main hand is the attacking hand. Its weapon decides the motion style: sword 
 
 ![Weapons](assets/images/weapons.png)
 
-The motion buttons cover every motion of the catalog. Every weapon style has 16 motion clips in 1.1.0, including the new `defend`, `dodge`, `victory` and **Move V2** (`running_v2`, a piston-style run) ([Heroes in code](using-heroes.md#motions)). The channel's loop has no button of its own: it follows **Channel** automatically.
+The motion buttons cover every motion of the catalog. Every weapon style has 16 motion clips, including `defend`, `dodge`, `victory` and **Move V2** (`running_v2`, a piston-style run) ([Heroes in code](using-heroes.md#motions)). The channel's loop has no button of its own: it follows **Channel** automatically.
 
 ## Dyes and skin tones
 
