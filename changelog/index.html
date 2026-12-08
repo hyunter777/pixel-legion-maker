@@ -1054,6 +1054,67 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#120" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#motions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#art" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Art
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editor-and-camera" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editor and camera
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrading-from-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrading from 1.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#110" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1077,7 +1138,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#motions" class="md-nav__link">
+  <a href="#motions_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Motions
@@ -1229,6 +1290,67 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#120" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.0
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.2.0">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#motions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#art" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Art
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editor-and-camera" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editor and camera
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrading-from-11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrading from 1.1
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#110" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1252,7 +1374,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#motions" class="md-nav__link">
+  <a href="#motions_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         Motions
@@ -1351,6 +1473,34 @@
 
 
 <h1 id="release-notes">Release notes<a class="headerlink" href="#release-notes" title="Permanent link">&para;</a></h1>
+<h2 id="120">1.2.0<a class="headerlink" href="#120" title="Permanent link">&para;</a></h2>
+<p>Every motion made again, with new hair and eyes.</p>
+<h3 id="motions">Motions<a class="headerlink" href="#motions" title="Permanent link">&para;</a></h3>
+<ul>
+<li>All 16 motions of the 9 weapon styles were rebuilt frame by frame. Clip names, lengths and <code>hit</code> event frames are unchanged, so game code and timing stay as they are.</li>
+<li>New pose channels on <code>LegionCleanRotation</code>: the torso leans, capes trail, robes and skirts follow the legs, and the attacking weapon is kept out of the ground. The motion clips drive them.</li>
+<li>Loose hair swings on the new <code>Tail</code> bone.</li>
+<li>Heroes blink now and then in game. Untick <strong>Blink</strong> on <code>LegionCleanRotation</code> to turn it off. Exported sheets do not blink.</li>
+</ul>
+<h3 id="art">Art<a class="headerlink" href="#art" title="Permanent link">&para;</a></h3>
+<ul>
+<li>30 hair styles, the eyes, joints and skirts were remade. Hair is cut to fit under closed headgear.</li>
+<li>Eye dyes color the iris and leave the white.</li>
+<li>Fixed: outline pixels of 21 tops and armors no longer float beside the shoulder.</li>
+</ul>
+<h3 id="editor-and-camera">Editor and camera<a class="headerlink" href="#editor-and-camera" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Tools &gt; Pixel Legion Maker &gt; Update Saved Heroes</strong> brings hero prefabs saved before 1.2 up to date.</li>
+<li>The zoomed preview stays between the toolbar and the motion buttons. New heroes start with brown eyes.</li>
+<li><code>LegionPixelCamera</code> always renders an even art size, so skin no longer shows through boots and trousers at sizes like 1600×900.</li>
+<li><code>LegionCleanRotation</code> no longer allocates memory every frame.</li>
+</ul>
+<h3 id="upgrading-from-11">Upgrading from 1.1<a class="headerlink" href="#upgrading-from-11" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Back up your project and import the package.</li>
+<li>Run <strong>Update Saved Heroes</strong> once.</li>
+<li>Export frame sheets again. The frames differ from 1.1.</li>
+</ol>
 <h2 id="110">1.1.0<a class="headerlink" href="#110" title="Permanent link">&para;</a></h2>
 <p>Ready to use in a game right after purchase: a clean pixel pass, three new motions for every weapon style, exports and imports for pipelines, and a faster editor.</p>
 <h3 id="cleaner-heroes">Cleaner heroes<a class="headerlink" href="#cleaner-heroes" title="Permanent link">&para;</a></h3>
@@ -1360,7 +1510,7 @@
 <li><strong>Selective outline</strong> in exports: outlines inside the silhouette take a dark tone of the part instead of black, while the outer silhouette keeps its ink. Eyes and parts under 12 pixels keep their outline. Exports only; the live rig keeps black inner contours.</li>
 <li>Measured on the 55 example heroes: inner part seams down about 26 % against 1.0. The look was chosen from before/after prototypes.</li>
 </ul>
-<h3 id="motions">Motions<a class="headerlink" href="#motions" title="Permanent link">&para;</a></h3>
+<h3 id="motions_1">Motions<a class="headerlink" href="#motions_1" title="Permanent link">&para;</a></h3>
 <ul>
 <li>New motions for all 9 weapon styles: <strong>defend</strong> (16 frames, once), <strong>dodge</strong> (14 frames, once) and <strong>victory</strong> (24-frame loop), and <strong>running_v2</strong>, a piston-style run whose legs pump straight up and down instead of swinging (12-frame loop). 16 motion clips per weapon style. In exported sheets <code>running_v2</code> is the last row, so the rows of the other motions do not move.</li>
 <li>Every attack now holds its impact pose for three frames (hit-stop). The <code>hit</code> event keeps its 1.0 frame, and no other existing clip changed.</li>

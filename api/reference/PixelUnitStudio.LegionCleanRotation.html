@@ -6,7 +6,7 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="title" content="Class LegionCleanRotation | Pixel Legion Maker API ">
       
-      <meta name="description" content="Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines; this component instead draws each rotated part with clean pre-rotated art () at 15&#176; steps, held upright on screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20&#176;) so breathing and steps do not wobble them. Weapons with turn art () are left to that component. Angle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the rounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker. Put it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.">
+      <meta name="description" content="Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines; this component instead draws each rotated part with clean pre-rotated art () at 15&#176; steps, held upright on screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20&#176;) so breathing and steps do not wobble them. Weapons with turn art () are left to that component. Angle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the rounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker. Legs are drawn upright and turn only in 45&#176; steps. The pose fields below are driven by the motion clips: they bend or re-sort parts in ways bones cannot (). Put it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -89,6 +89,8 @@ on screen and snapped to whole pixels. Head, torso, pelvis and back stay upright
 do not wobble them. Weapons with turn art (<a class="xref" href="PixelUnitStudio.LegionTurns.html">LegionTurns</a>) are left to that component.
 Angle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the
 rounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.
+Legs are drawn upright and turn only in 45° steps. The pose fields below are driven by the motion clips: they bend or re-sort parts in ways
+bones cannot (<span class="xref">PixelUnitStudio.LegionPoseArt</span>).
 Put it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>
 </div>
   <div class="markdown conceptual"></div>
@@ -274,6 +276,378 @@ Put it on the rig root (the object with the Animator). It draws through hidden h
 
 
 
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_blink" data-uid="PixelUnitStudio.LegionCleanRotation.blink">
+  blink
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Blinks now and then while the game runs. Sheet exports do not blink.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool blink</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_cape" data-uid="PixelUnitStudio.LegionCleanRotation.cape">
+  cape
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels the hem of a cape trails back.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float cape</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_carry" data-uid="PixelUnitStudio.LegionCleanRotation.carry">
+  carry
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>1 while a big weapon rests on the shoulder (LegionTurns.carryTilt).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float carry</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_eyes" data-uid="PixelUnitStudio.LegionCleanRotation.eyes">
+  eyes
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>1 while the eyes are closed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float eyes</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_farArm" data-uid="PixelUnitStudio.LegionCleanRotation.farArm">
+  farArm
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>1 while the shoulders are twisted so far that the front arm is behind the body.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float farArm</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_floor" data-uid="PixelUnitStudio.LegionCleanRotation.floor">
+  floor
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ground check of the attacking weapon: 0 off, 1 may sink 4 px (a strike into the ground), 2 stays above the ground, 3 falls flat with its owner. See LegionTurns.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float floor</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_footL" data-uid="PixelUnitStudio.LegionCleanRotation.footL">
+  footL
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>How far in front of the pelvis (px, negative) a skirt has to reach. 0 leaves it as drawn.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float footL</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_footR" data-uid="PixelUnitStudio.LegionCleanRotation.footR">
+  footR
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>How far behind the pelvis (px) a skirt has to reach. 0 leaves it as drawn.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float footR</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_hemL" data-uid="PixelUnitStudio.LegionCleanRotation.hemL">
+  hemL
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels a skirt hem is lifted at its front end.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float hemL</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_hemR" data-uid="PixelUnitStudio.LegionCleanRotation.hemR">
+  hemR
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels a skirt hem is lifted at its back end.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float hemR</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_hemTrail" data-uid="PixelUnitStudio.LegionCleanRotation.hemTrail">
+  hemTrail
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels a skirt hem trails back.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float hemTrail</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_lean" data-uid="PixelUnitStudio.LegionCleanRotation.lean">
+  lean
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Pixels the top of the torso leans back (- is forward).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float lean</code></pre>
+  </div>
+
+
+
+
+  <h4 class="section">Field Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -366,6 +740,45 @@ Put it on the rig root (the object with the Animator). It draws through hidden h
   <h4 class="section">Returns</h4>
   <dl class="parameters">
     <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="PixelUnitStudio_LegionCleanRotation_LegStep_" data-uid="PixelUnitStudio.LegionCleanRotation.LegStep*"></a>
+
+  <h3 id="PixelUnitStudio_LegionCleanRotation_LegStep_System_Single_System_Boolean_" data-uid="PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)">
+  LegStep(float, bool)
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Angle step of a leg part. Legs are 5 px wide: fine turns shred them, so they stay upright and only big swings turn, by 45 or 90 degrees.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int LegStep(float angle, bool foot)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>angle</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>foot</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
     <dd></dd>
   </dl>
 

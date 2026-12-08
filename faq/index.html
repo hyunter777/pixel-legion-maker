@@ -1112,10 +1112,10 @@ One-shot motions hold their last frame by design. Tick <strong>Return To Idle</s
 That is the 1.1.0 impact hold: the contact pose is repeated two frames later, so the hit reads as a three-frame hold. The <code>hit</code> event fires on the same frame as before, so damage timing does not need to change.</p>
 <p><strong>Heroes look different from 1.0, or the sheet is not byte-identical.</strong>
 1.1.0 renders the clean pass by default: clean rotation and, in exports, softened inner outlines (<a href="../sheets-and-camera/#the-clean-pass">The clean pass</a>). Use the batch export's <code>-legionRaw</code> switch or <code>LegionExportQuality.Raw</code> to write the plain frames without the clean pass for a comparison (<a href="../batch-export/#clean-pass-and-legionraw">Clean pass and <code>-legionRaw</code></a>).</p>
-<p><strong>A hero prefab from 1.0 rotates parts coarsely.</strong>
-Heroes saved with 1.0 do not have <code>LegionCleanRotation</code>. Re-save the hero in 1.1, or add the component to the prefab root (<a href="../using-heroes/#clean-rotation-in-game">Clean rotation in game</a>).</p>
-<p><strong>Rotated parts flickered for one frame at the peak of a sway in early 1.1 prototypes.</strong>
-Fixed before release: 1.1.0 ships with hysteresis in the clean rotation, so a part keeps its angle step and pixel until the pose clearly passes the boundary.</p>
+<p><strong>A hero saved before 1.2 looks wrong in the new motions.</strong>
+Run <strong>Tools &gt; Pixel Legion Maker &gt; Update Saved Heroes</strong> once. It adds the hair bone and the clean rotation and updates the part art of every hero prefab in the project (<a href="../using-heroes/#clean-rotation-in-game">Clean rotation in game</a>).</p>
+<p><strong>Heroes blink. Can I turn it off?</strong>
+Untick <strong>Blink</strong> on the <code>LegionCleanRotation</code> component of the hero root.</p>
 <p><strong>Random heroes changed.</strong>
 Since 1.1.0 random heroes always have eyes (<code>LegionRecipe.FillChance</code> includes <code>Eye = 1</code>). A 1.0 seed that rolled no eyes now gets them; other seeds keep their hero.</p>
 <p><strong>How do I use a theme from code?</strong>

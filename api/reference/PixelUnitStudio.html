@@ -143,6 +143,8 @@ on screen and snapped to whole pixels. Head, torso, pelvis and back stay upright
 do not wobble them. Weapons with turn art (<a class="xref" href="PixelUnitStudio.LegionTurns.html">LegionTurns</a>) are left to that component.
 Angle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the
 rounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.
+Legs are drawn upright and turn only in 45° steps. The pose fields below are driven by the motion clips: they bend or re-sort parts in ways
+bones cannot (<span class="xref">PixelUnitStudio.LegionPoseArt</span>).
 Put it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>
 </dd>
     </dl>

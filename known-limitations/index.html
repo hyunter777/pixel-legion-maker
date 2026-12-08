@@ -1048,6 +1048,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#motions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#export-and-import" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1201,6 +1212,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#motions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#export-and-import" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1251,7 +1273,7 @@
 
 
 <h1 id="known-limitations">Known limitations<a class="headerlink" href="#known-limitations" title="Permanent link">&para;</a></h1>
-<p>These are the gaps of 1.1.0 that a game project can run into. Everything else in the manual describes supported behavior.</p>
+<p>These are the gaps of 1.2.0 that a game project can run into. Everything else in the manual describes supported behavior.</p>
 <h2 id="render-pipeline-and-editor">Render pipeline and editor<a class="headerlink" href="#render-pipeline-and-editor" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>HDRP is not supported.</strong> The dye shader is a sprite shader in the Built-in form; it renders in the Built-in pipeline and URP (including the 2D renderer), but not in HDRP.</li>
@@ -1262,9 +1284,13 @@
 <ul>
 <li><strong>The selective outline is export-only.</strong> Sheets, PNG sequences and GIFs soften the inner part outlines; the live rig keeps black inner contours. Only exports get the hand-made overlap look (<a href="../sheets-and-camera/#the-clean-pass">The clean pass</a>).</li>
 <li><strong>Clean rotation uses 15° angle steps.</strong> A turning part snaps to one of the pre-rotated sprites instead of rotating continuously, with hysteresis so a pose does not flicker at a boundary. Weapons with their own pre-rotated turn art keep using that art.</li>
-<li><strong>A 1.0 hero prefab has no clean rotation</strong> until it is re-saved in 1.1 or gets a <code>LegionCleanRotation</code> component on its root (<a href="../using-heroes/#clean-rotation-in-game">Clean rotation in game</a>).</li>
+<li><strong>A hero prefab saved before 1.2 needs Update Saved Heroes</strong> (<strong>Tools &gt; Pixel Legion Maker</strong>) once, to get the hair bone, the new part art and the clean rotation (<a href="../using-heroes/#clean-rotation-in-game">Clean rotation in game</a>).</li>
 <li><strong>Exports differ from 1.0 in pixels.</strong> The clean pass, the cleaned part art and the regenerated weapon turns change the frames, so an export is not byte-identical to a 1.0 sheet of the same hero. <code>-legionRaw</code> writes the frames without the clean pass for a comparison; it still uses the cleaned 1.1 part art (<a href="../batch-export/#clean-pass-and-legionraw">Clean pass and <code>-legionRaw</code></a>).</li>
 <li><strong>Parts under 12 pixels keep their own outline</strong> so studs and small marks stay readable, which can leave a black pixel inside the silhouette on very small details.</li>
+</ul>
+<h2 id="motions">Motions<a class="headerlink" href="#motions" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>A long weapon can dip a few pixels below the ground</strong> in the death motion and in the bow cast of some heroes.</li>
 </ul>
 <h2 id="export-and-import">Export and import<a class="headerlink" href="#export-and-import" title="Permanent link">&para;</a></h2>
 <ul>

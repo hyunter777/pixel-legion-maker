@@ -31,6 +31,21 @@ references:
   commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.BuildClips
   fullName: PixelUnitStudio.Editor.LegionAnimation.BuildClips
   nameWithType: LegionAnimation.BuildClips
+- uid: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
+  name: ClearSpecks(Color32[], int, int)
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ClearSpecks_UnityEngine_Color32___System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[],System.Int32,System.Int32)
+  name.vb: ClearSpecks(Color32(), Integer, Integer)
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32[], int, int)
+  fullName.vb: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks(UnityEngine.Color32(), Integer, Integer)
+  nameWithType: LegionAnimation.ClearSpecks(Color32[], int, int)
+  nameWithType.vb: LegionAnimation.ClearSpecks(Color32(), Integer, Integer)
+- uid: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks*
+  name: ClearSpecks
+  href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ClearSpecks_
+  commentId: Overload:PixelUnitStudio.Editor.LegionAnimation.ClearSpecks
+  fullName: PixelUnitStudio.Editor.LegionAnimation.ClearSpecks
+  nameWithType: LegionAnimation.ClearSpecks
 - uid: PixelUnitStudio.Editor.LegionAnimation.ControllerPath
   name: ControllerPath
   href: reference/PixelUnitStudio.Editor.LegionAnimation.html#PixelUnitStudio_Editor_LegionAnimation_ControllerPath
@@ -778,6 +793,48 @@ references:
   commentId: F:PixelUnitStudio.Editor.LegionGif.TransparentIndex
   fullName: PixelUnitStudio.Editor.LegionGif.TransparentIndex
   nameWithType: LegionGif.TransparentIndex
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate
+  name: LegionHeroUpdate
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html
+  commentId: T:PixelUnitStudio.Editor.LegionHeroUpdate
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate
+  nameWithType: LegionHeroUpdate
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  name: Refresh(GameObject, LegionCatalog)
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Refresh_UnityEngine_GameObject_PixelUnitStudio_LegionCatalog_
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog)
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh(UnityEngine.GameObject, PixelUnitStudio.LegionCatalog)
+  nameWithType: LegionHeroUpdate.Refresh(GameObject, LegionCatalog)
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh*
+  name: Refresh
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Refresh_
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.Refresh
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Refresh
+  nameWithType: LegionHeroUpdate.Refresh
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  name: Run()
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Run
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Run()
+  nameWithType: LegionHeroUpdate.Run()
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.Run*
+  name: Run
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_Run_
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.Run
+  nameWithType: LegionHeroUpdate.Run
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  name: RunFromMenu()
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_RunFromMenu
+  commentId: M:PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu()
+  nameWithType: LegionHeroUpdate.RunFromMenu()
+- uid: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu*
+  name: RunFromMenu
+  href: reference/PixelUnitStudio.Editor.LegionHeroUpdate.html#PixelUnitStudio_Editor_LegionHeroUpdate_RunFromMenu_
+  commentId: Overload:PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  fullName: PixelUnitStudio.Editor.LegionHeroUpdate.RunFromMenu
+  nameWithType: LegionHeroUpdate.RunFromMenu
 - uid: PixelUnitStudio.Editor.LegionImporter
   name: LegionImporter
   href: reference/PixelUnitStudio.Editor.LegionImporter.html
@@ -2125,6 +2182,18 @@ references:
   commentId: Overload:PixelUnitStudio.LegionBuilder.SetSkin
   fullName: PixelUnitStudio.LegionBuilder.SetSkin
   nameWithType: LegionBuilder.SetSkin
+- uid: PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
+  name: SetTurns(GameObject, Piece)
+  href: reference/PixelUnitStudio.LegionBuilder.html#PixelUnitStudio_LegionBuilder_SetTurns_UnityEngine_GameObject_PixelUnitStudio_LegionCatalog_Piece_
+  commentId: M:PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject,PixelUnitStudio.LegionCatalog.Piece)
+  fullName: PixelUnitStudio.LegionBuilder.SetTurns(UnityEngine.GameObject, PixelUnitStudio.LegionCatalog.Piece)
+  nameWithType: LegionBuilder.SetTurns(GameObject, LegionCatalog.Piece)
+- uid: PixelUnitStudio.LegionBuilder.SetTurns*
+  name: SetTurns
+  href: reference/PixelUnitStudio.LegionBuilder.html#PixelUnitStudio_LegionBuilder_SetTurns_
+  commentId: Overload:PixelUnitStudio.LegionBuilder.SetTurns
+  fullName: PixelUnitStudio.LegionBuilder.SetTurns
+  nameWithType: LegionBuilder.SetTurns
 - uid: PixelUnitStudio.LegionBuilder.Skin
   name: Skin
   href: reference/PixelUnitStudio.LegionBuilder.html#PixelUnitStudio_LegionBuilder_Skin
@@ -2353,6 +2422,12 @@ references:
   commentId: F:PixelUnitStudio.LegionCatalog.Piece.bone
   fullName: PixelUnitStudio.LegionCatalog.Piece.bone
   nameWithType: LegionCatalog.Piece.bone
+- uid: PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  name: carryTilt
+  href: reference/PixelUnitStudio.LegionCatalog.Piece.html#PixelUnitStudio_LegionCatalog_Piece_carryTilt
+  commentId: F:PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  fullName: PixelUnitStudio.LegionCatalog.Piece.carryTilt
+  nameWithType: LegionCatalog.Piece.carryTilt
 - uid: PixelUnitStudio.LegionCatalog.Piece.hold
   name: hold
   href: reference/PixelUnitStudio.LegionCatalog.Piece.html#PixelUnitStudio_LegionCatalog_Piece_hold
@@ -2371,6 +2446,12 @@ references:
   commentId: F:PixelUnitStudio.LegionCatalog.Piece.lift
   fullName: PixelUnitStudio.LegionCatalog.Piece.lift
   nameWithType: LegionCatalog.Piece.lift
+- uid: PixelUnitStudio.LegionCatalog.Piece.lows
+  name: lows
+  href: reference/PixelUnitStudio.LegionCatalog.Piece.html#PixelUnitStudio_LegionCatalog_Piece_lows
+  commentId: F:PixelUnitStudio.LegionCatalog.Piece.lows
+  fullName: PixelUnitStudio.LegionCatalog.Piece.lows
+  nameWithType: LegionCatalog.Piece.lows
 - uid: PixelUnitStudio.LegionCatalog.Piece.sortingOrder
   name: sortingOrder
   href: reference/PixelUnitStudio.LegionCatalog.Piece.html#PixelUnitStudio_LegionCatalog_Piece_sortingOrder
@@ -2608,6 +2689,21 @@ references:
   commentId: Overload:PixelUnitStudio.LegionCleanRotation.IsCore
   fullName: PixelUnitStudio.LegionCleanRotation.IsCore
   nameWithType: LegionCleanRotation.IsCore
+- uid: PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)
+  name: LegStep(float, bool)
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_LegStep_System_Single_System_Boolean_
+  commentId: M:PixelUnitStudio.LegionCleanRotation.LegStep(System.Single,System.Boolean)
+  name.vb: LegStep(Single, Boolean)
+  fullName: PixelUnitStudio.LegionCleanRotation.LegStep(float, bool)
+  fullName.vb: PixelUnitStudio.LegionCleanRotation.LegStep(Single, Boolean)
+  nameWithType: LegionCleanRotation.LegStep(float, bool)
+  nameWithType.vb: LegionCleanRotation.LegStep(Single, Boolean)
+- uid: PixelUnitStudio.LegionCleanRotation.LegStep*
+  name: LegStep
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_LegStep_
+  commentId: Overload:PixelUnitStudio.LegionCleanRotation.LegStep
+  fullName: PixelUnitStudio.LegionCleanRotation.LegStep
+  nameWithType: LegionCleanRotation.LegStep
 - uid: PixelUnitStudio.LegionCleanRotation.PixelMargin
   name: PixelMargin
   href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_PixelMargin
@@ -2671,6 +2767,78 @@ references:
   commentId: F:PixelUnitStudio.LegionCleanRotation.Step
   fullName: PixelUnitStudio.LegionCleanRotation.Step
   nameWithType: LegionCleanRotation.Step
+- uid: PixelUnitStudio.LegionCleanRotation.blink
+  name: blink
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_blink
+  commentId: F:PixelUnitStudio.LegionCleanRotation.blink
+  fullName: PixelUnitStudio.LegionCleanRotation.blink
+  nameWithType: LegionCleanRotation.blink
+- uid: PixelUnitStudio.LegionCleanRotation.cape
+  name: cape
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_cape
+  commentId: F:PixelUnitStudio.LegionCleanRotation.cape
+  fullName: PixelUnitStudio.LegionCleanRotation.cape
+  nameWithType: LegionCleanRotation.cape
+- uid: PixelUnitStudio.LegionCleanRotation.carry
+  name: carry
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_carry
+  commentId: F:PixelUnitStudio.LegionCleanRotation.carry
+  fullName: PixelUnitStudio.LegionCleanRotation.carry
+  nameWithType: LegionCleanRotation.carry
+- uid: PixelUnitStudio.LegionCleanRotation.eyes
+  name: eyes
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_eyes
+  commentId: F:PixelUnitStudio.LegionCleanRotation.eyes
+  fullName: PixelUnitStudio.LegionCleanRotation.eyes
+  nameWithType: LegionCleanRotation.eyes
+- uid: PixelUnitStudio.LegionCleanRotation.farArm
+  name: farArm
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_farArm
+  commentId: F:PixelUnitStudio.LegionCleanRotation.farArm
+  fullName: PixelUnitStudio.LegionCleanRotation.farArm
+  nameWithType: LegionCleanRotation.farArm
+- uid: PixelUnitStudio.LegionCleanRotation.floor
+  name: floor
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_floor
+  commentId: F:PixelUnitStudio.LegionCleanRotation.floor
+  fullName: PixelUnitStudio.LegionCleanRotation.floor
+  nameWithType: LegionCleanRotation.floor
+- uid: PixelUnitStudio.LegionCleanRotation.footL
+  name: footL
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_footL
+  commentId: F:PixelUnitStudio.LegionCleanRotation.footL
+  fullName: PixelUnitStudio.LegionCleanRotation.footL
+  nameWithType: LegionCleanRotation.footL
+- uid: PixelUnitStudio.LegionCleanRotation.footR
+  name: footR
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_footR
+  commentId: F:PixelUnitStudio.LegionCleanRotation.footR
+  fullName: PixelUnitStudio.LegionCleanRotation.footR
+  nameWithType: LegionCleanRotation.footR
+- uid: PixelUnitStudio.LegionCleanRotation.hemL
+  name: hemL
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_hemL
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemL
+  fullName: PixelUnitStudio.LegionCleanRotation.hemL
+  nameWithType: LegionCleanRotation.hemL
+- uid: PixelUnitStudio.LegionCleanRotation.hemR
+  name: hemR
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_hemR
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemR
+  fullName: PixelUnitStudio.LegionCleanRotation.hemR
+  nameWithType: LegionCleanRotation.hemR
+- uid: PixelUnitStudio.LegionCleanRotation.hemTrail
+  name: hemTrail
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_hemTrail
+  commentId: F:PixelUnitStudio.LegionCleanRotation.hemTrail
+  fullName: PixelUnitStudio.LegionCleanRotation.hemTrail
+  nameWithType: LegionCleanRotation.hemTrail
+- uid: PixelUnitStudio.LegionCleanRotation.lean
+  name: lean
+  href: reference/PixelUnitStudio.LegionCleanRotation.html#PixelUnitStudio_LegionCleanRotation_lean
+  commentId: F:PixelUnitStudio.LegionCleanRotation.lean
+  fullName: PixelUnitStudio.LegionCleanRotation.lean
+  nameWithType: LegionCleanRotation.lean
 - uid: PixelUnitStudio.LegionContentPack
   name: LegionContentPack
   href: reference/PixelUnitStudio.LegionContentPack.html
@@ -4285,6 +4453,21 @@ references:
   fullName.vb: PixelUnitStudio.LegionPixelCamera.New
   nameWithType: LegionPixelCamera.LegionPixelCamera
   nameWithType.vb: LegionPixelCamera.New
+- uid: PixelUnitStudio.LegionPixelCamera.ArtSize(System.Int32,System.Int32)
+  name: ArtSize(int, int)
+  href: reference/PixelUnitStudio.LegionPixelCamera.html#PixelUnitStudio_LegionPixelCamera_ArtSize_System_Int32_System_Int32_
+  commentId: M:PixelUnitStudio.LegionPixelCamera.ArtSize(System.Int32,System.Int32)
+  name.vb: ArtSize(Integer, Integer)
+  fullName: PixelUnitStudio.LegionPixelCamera.ArtSize(int, int)
+  fullName.vb: PixelUnitStudio.LegionPixelCamera.ArtSize(Integer, Integer)
+  nameWithType: LegionPixelCamera.ArtSize(int, int)
+  nameWithType.vb: LegionPixelCamera.ArtSize(Integer, Integer)
+- uid: PixelUnitStudio.LegionPixelCamera.ArtSize*
+  name: ArtSize
+  href: reference/PixelUnitStudio.LegionPixelCamera.html#PixelUnitStudio_LegionPixelCamera_ArtSize_
+  commentId: Overload:PixelUnitStudio.LegionPixelCamera.ArtSize
+  fullName: PixelUnitStudio.LegionPixelCamera.ArtSize
+  nameWithType: LegionPixelCamera.ArtSize
 - uid: PixelUnitStudio.LegionPixelCamera.Scale
   name: Scale
   href: reference/PixelUnitStudio.LegionPixelCamera.html#PixelUnitStudio_LegionPixelCamera_Scale
@@ -5410,6 +5593,12 @@ references:
   commentId: Overload:PixelUnitStudio.LegionTurns.ApplyAll
   fullName: PixelUnitStudio.LegionTurns.ApplyAll
   nameWithType: LegionTurns.ApplyAll
+- uid: PixelUnitStudio.LegionTurns.carryTilt
+  name: carryTilt
+  href: reference/PixelUnitStudio.LegionTurns.html#PixelUnitStudio_LegionTurns_carryTilt
+  commentId: F:PixelUnitStudio.LegionTurns.carryTilt
+  fullName: PixelUnitStudio.LegionTurns.carryTilt
+  nameWithType: LegionTurns.carryTilt
 - uid: PixelUnitStudio.LegionTurns.hold
   name: hold
   href: reference/PixelUnitStudio.LegionTurns.html#PixelUnitStudio_LegionTurns_hold
@@ -5428,6 +5617,12 @@ references:
   commentId: F:PixelUnitStudio.LegionTurns.lift
   fullName: PixelUnitStudio.LegionTurns.lift
   nameWithType: LegionTurns.lift
+- uid: PixelUnitStudio.LegionTurns.lows
+  name: lows
+  href: reference/PixelUnitStudio.LegionTurns.html#PixelUnitStudio_LegionTurns_lows
+  commentId: F:PixelUnitStudio.LegionTurns.lows
+  fullName: PixelUnitStudio.LegionTurns.lows
+  nameWithType: LegionTurns.lows
 - uid: PixelUnitStudio.LegionTurns.turns
   name: turns
   href: reference/PixelUnitStudio.LegionTurns.html#PixelUnitStudio_LegionTurns_turns

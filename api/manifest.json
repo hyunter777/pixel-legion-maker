@@ -167,6 +167,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionHeroUpdate.yml",
+      "output": {
+        ".html": {
+          "relative_path": "reference/PixelUnitStudio.Editor.LegionHeroUpdate.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "PixelUnitStudio.Editor.LegionHeroUpdate",
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.Editor.LegionHeroUpdate.yml\" sourcestartlinenumber=\"1\">Brings saved hero prefabs up to the current catalog: bones added since they were saved (the hair Tail of 1.2), part sprites, dyes and weapon data.\nEach prefab is changed in place, so colliders, scripts and other things added to it stay.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "../api-metadata/PixelUnitStudio.Editor.LegionImporter.yml",
       "output": {
         ".html": {
@@ -429,7 +443,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "PixelUnitStudio.LegionCleanRotation",
-      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionCleanRotation.yml\" sourcestartlinenumber=\"1\">Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines;\nthis component instead draws each rotated part with clean pre-rotated art (<xref href=\"PixelUnitStudio.LegionRotSprite\" data-throw-if-not-resolved=\"false\"></xref>) at 15° steps, held upright\non screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20°) so breathing and steps\ndo not wobble them. Weapons with turn art (<xref href=\"PixelUnitStudio.LegionTurns\" data-throw-if-not-resolved=\"false\"></xref>) are left to that component.\nAngle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the\nrounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.\nPut it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>\n"
+      "Summary": "<p sourcefile=\"../api-metadata/PixelUnitStudio.LegionCleanRotation.yml\" sourcestartlinenumber=\"1\">Keeps rotated body parts looking hand-placed. Rotating a pixel sprite on the GPU drops and doubles pixels and breaks outlines;\nthis component instead draws each rotated part with clean pre-rotated art (<xref href=\"PixelUnitStudio.LegionRotSprite\" data-throw-if-not-resolved=\"false\"></xref>) at 15° steps, held upright\non screen and snapped to whole pixels. Head, torso, pelvis and back stay upright for small swings (up to 20°) so breathing and steps\ndo not wobble them. Weapons with turn art (<xref href=\"PixelUnitStudio.LegionTurns\" data-throw-if-not-resolved=\"false\"></xref>) are left to that component.\nAngle steps and pixel positions have a little hysteresis: a part keeps its last step or pixel until the pose moves clearly past the\nrounding boundary, so a pose that only touches a boundary for one frame (the peak of a sway) does not flicker.\nLegs are drawn upright and turn only in 45° steps. The pose fields below are driven by the motion clips: they bend or re-sort parts in ways\nbones cannot (<xref href=\"PixelUnitStudio.LegionPoseArt\" data-throw-if-not-resolved=\"false\"></xref>).\nPut it on the rig root (the object with the Animator). It draws through hidden helper renderers and never changes the rig itself.</p>\n"
     },
     {
       "type": "ManagedReference",
